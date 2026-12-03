@@ -1,0 +1,20 @@
+{
+  "same60_source_split": {
+    "codd / test": 22,
+    "instseg / test": 23,
+    "glassdebris / test": 3,
+    "lab / test": 12
+  },
+  "val400_images": 238,
+  "test400_images": 247,
+  "same60_val400_common_images": 0,
+  "same60_test400_common_images": 13,
+  "val400_test400_common_images": 0,
+  "same60_test400_common_candidate_keys": 23,
+  "same60_VLM221_test400_common_candidate_keys": 23,
+  "max_confidence_difference_common": 0.0,
+  "overlap_sources": {
+    "codd": 2,
+    "instseg": 11
+  }
+}

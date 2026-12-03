@@ -1,0 +1,184 @@
+{
+  "scenario_id": "S2_01",
+  "target_instance_id": "ins_s2_01_01",
+  "final_task_status": "completed",
+  "events": [
+    {
+      "event_id": "evt_94d34266aad8",
+      "event_type": "DetectionEvent",
+      "event_time": "2026-09-26T06:57:41.011351+00:00",
+      "event_source": "yolo_detector",
+      "yolo_confidence": 0.44,
+      "bbox_2d": [
+        0.15,
+        0.2,
+        0.42,
+        0.58
+      ],
+      "mask_ref": "sim://S2_01/scn_s2_01_before/target.mask",
+      "crop_ref": "sim://S2_01/scn_s2_01_before/target.crop"
+    },
+    {
+      "event_id": "evt_efa02ee8f810",
+      "event_type": "VLMReviewEvent",
+      "event_time": "2026-09-26T06:57:41.011374+00:00",
+      "event_source": "vlm_service",
+      "protocol_version": "pure_qwen_top1_v3",
+      "model_name": "qwen3.8-max-s0-fixture",
+      "prompt_version": "pure_qwen_top1_v3",
+      "response_valid": true,
+      "top_1_class": "wood",
+      "top_2_class": "tile",
+      "evidence_for_top_1": [
+        "visible shape and surface evidence"
+      ],
+      "evidence_against_top_1": [],
+      "agreement": "agree",
+      "reason": "top1_agreement",
+      "latency_ms": 3801.0,
+      "input_tokens": 1601,
+      "output_tokens": 121,
+      "thresholds": {
+        "tp": 0.02,
+        "tr": 0.4,
+        "ta": 0.8
+      }
+    },
+    {
+      "event_id": "evt_8700922e9de1",
+      "event_type": "DepthUpdateEvent",
+      "event_time": "2026-09-26T06:57:41.011399+00:00",
+      "event_source": "depth_processor",
+      "center_xyz_camera": [
+        0.2,
+        -0.1,
+        0.75
+      ],
+      "depth_valid_ratio": 0.86,
+      "observed_extent_3d": [
+        0.2,
+        0.14,
+        0.08
+      ],
+      "occlusion_state": "none"
+    },
+    {
+      "event_id": "action_s2_01_01",
+      "event_type": "PlanningEvent",
+      "event_time": "2026-09-26T06:57:41.013819+00:00",
+      "event_source": "task_planner",
+      "planned_action": "robot_grasp",
+      "reason": "Selected by lexicographic order: depth validity, graspability, NEAR count, motion distance, then attempt count."
+    },
+    {
+      "event_id": "evt_dc51815b0231",
+      "event_type": "ExecutionEvent",
+      "event_time": "2026-09-26T06:57:41.015598+00:00",
+      "event_source": "robot_controller",
+      "action_id": "action_s2_01_01",
+      "physical_attempt_started": true,
+      "execution_result": "success",
+      "failure_reason": ""
+    },
+    {
+      "event_id": "evt_f30bd323560a",
+      "event_type": "SceneTransitionEvent",
+      "event_time": "2026-09-26T06:57:41.018701+00:00",
+      "event_source": "scene_comparator",
+      "transition_type": "robot_action",
+      "observed_outcome": "removed",
+      "matching_method": "track_id",
+      "change_summary": {
+        "target_present_after": false,
+        "geometry_source": "simulator_oracle"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "scn_s2_01_before",
+      "relation": "CONTAINS",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "evt_94d34266aad8",
+      "relation": "IN_SCENE",
+      "target_id": "scn_s2_01_before"
+    },
+    {
+      "source_id": "evt_94d34266aad8",
+      "relation": "DETECTED",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "evt_94d34266aad8",
+      "relation": "PROPOSED",
+      "target_id": "wood"
+    },
+    {
+      "source_id": "evt_efa02ee8f810",
+      "relation": "REVIEWS",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "evt_efa02ee8f810",
+      "relation": "CHECKS_AGAINST",
+      "target_id": "wood"
+    },
+    {
+      "source_id": "evt_8700922e9de1",
+      "relation": "IN_SCENE",
+      "target_id": "scn_s2_01_before"
+    },
+    {
+      "source_id": "evt_8700922e9de1",
+      "relation": "UPDATES",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "action_s2_01_01",
+      "relation": "IN_SCENE",
+      "target_id": "scn_s2_01_before"
+    },
+    {
+      "source_id": "action_s2_01_01",
+      "relation": "SELECTS",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "evt_dc51815b0231",
+      "relation": "EXECUTES_ON",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "evt_dc51815b0231",
+      "relation": "IN_SCENE",
+      "target_id": "scn_s2_01_before"
+    },
+    {
+      "source_id": "evt_f30bd323560a",
+      "relation": "FROM_SCENE",
+      "target_id": "scn_s2_01_before"
+    },
+    {
+      "source_id": "evt_f30bd323560a",
+      "relation": "TO_SCENE",
+      "target_id": "scn_s2_01_after"
+    },
+    {
+      "source_id": "evt_f30bd323560a",
+      "relation": "UPDATES",
+      "target_id": "ins_s2_01_01"
+    },
+    {
+      "source_id": "evt_f30bd323560a",
+      "relation": "VALIDATES",
+      "target_id": "evt_dc51815b0231"
+    },
+    {
+      "source_id": "scn_s2_01_before",
+      "relation": "NEXT_SCENE",
+      "target_id": "scn_s2_01_after"
+    }
+  ]
+}

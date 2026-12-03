@@ -1,0 +1,28 @@
+{
+  "framework": {
+    "language": "zh",
+    "canvas_mm": [
+      183,
+      184
+    ],
+    "outside_canvas": []
+  },
+  "detector": {
+    "outside_canvas": [],
+    "mask_prototype": "schematic only"
+  },
+  "svg_structure": [
+    {
+      "file": "01_选择性复核与知识图谱_原构图_zh.svg",
+      "text_elements": 69,
+      "embedded_images": 2,
+      "sha256": "3f37da5d3bb49b9c39e10900cc0a8255ab7baafea4e58225f3101eb597e70f2f"
+    },
+    {
+      "file": "02_YOLO机制与三阈值_原构图.svg",
+      "text_elements": 72,
+      "embedded_images": 1,
+      "sha256": "b364865187694f402efc0ac2718eb4e3ab1b9df4614100cbcdab495ed3df1601"
+    }
+  ]
+}

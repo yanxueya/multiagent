@@ -1,5 +1,8 @@
 # multiagent 工作区
 
+当前统一事实入口：[研究基线](subprojects/dynamic-waste-kg/docs/current_research_baseline_20260925_zh.md)；当前视觉与图谱逻辑见[YOLO—Qwen—KG统一逻辑](subprojects/dynamic-waste-kg/docs/vlm_system_logic_zh.md)。历史属性实验和旧11类结果不代表当前运行能力。
+
+
 这是一个多智能体与动态建筑废弃物知识图谱研究工作区。当前已实现知识图谱核心、LangGraph 4-agent 编排和前端工作台原型；ROS2 真实桥接、机械臂闭环和仿真仍待接入。
 
 ## 推荐阅读顺序
@@ -8,9 +11,9 @@
 2. [子项目结构说明](subprojects/README.md)
 3. [知识图谱项目总入口](subprojects/dynamic-waste-kg/README.md)
 4. [知识图谱文档索引](subprojects/dynamic-waste-kg/docs/README.md)
-5. [长期知识层种子说明](subprojects/dynamic-waste-kg/docs/knowledge_seed_zh.md)
-6. [数据集处理与感知流水线](subprojects/dynamic-waste-kg/docs/dataset_and_perception_pipeline_zh.md)
-7. [YOLO + 大模型接入指南](subprojects/dynamic-waste-kg/docs/yolo_llm_integration_zh.md)
+5. [当前研究基线](subprojects/dynamic-waste-kg/docs/current_research_baseline_20260925_zh.md)
+6. [长期知识层种子说明](subprojects/dynamic-waste-kg/docs/knowledge_seed_zh.md)
+7. [YOLO + Qwen接入指南](subprojects/dynamic-waste-kg/docs/yolo_llm_integration_zh.md)
 
 ## 当前项目结构
 
@@ -88,15 +91,4 @@ cd C:\Users\12279\Documents\multiagent
 git status --short --branch
 ```
 
-继续 YOLO-seg 训练时，请由用户在本机确认显存后手动运行，例如：
-
-```powershell
-.\.venv\Scripts\python.exe scripts\yolo\train_yolo_seg.py `
-  --data datasets\waste12_yolo\data.yaml `
-  --model outputs\yolo_runs\segment\runs\waste12_seg\yolo11n_seg_e50\weights\best.pt `
-  --epochs 50 `
-  --imgsz 640 `
-  --batch 4 `
-  --device 0 `
-  --name yolo11n_seg_next
-```
+当前模型A与C均已训练完成，不在根README保留可能误启动旧数据或旧类别的示例命令。若开展新训练，应先在对应数据版本文档中固定数据、初始化权重、run名称和显存配置，再由用户在VS Code终端执行。

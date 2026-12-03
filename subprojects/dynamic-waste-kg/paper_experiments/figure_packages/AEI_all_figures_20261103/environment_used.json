@@ -1,0 +1,7 @@
+{
+  "matplotlib": "3.11.0",
+  "numpy": "2.4.6",
+  "Pillow": "12.2.0",
+  "opencv-python": "4.13.0.92",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]"
+}

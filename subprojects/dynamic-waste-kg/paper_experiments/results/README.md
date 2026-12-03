@@ -1,5 +1,7 @@
 # 小论文实验结果索引
 
+E4数据解释修订：目标判定已从事后贪心未匹配改为直接最大IoU，修正结果为16/17（移除15/16、出现1/1）；12/14依赖重复候选选取及助手目检参考，不能作为独立自动性能。见[2026-09-26研究范式审查](../docs/research_paradigm_audit_20260926_zh.md)。
+
 ## 人工标注知识图谱示例
 
 `annotated_kg_examples/` 由 `scripts/graph/build_annotated_kg_examples.py` 生成，包含三张人工标注图片的说明性 KG 快照、事件流、Neo4j Cypher 和假设清单。该目录中的置信度和执行事件属于流程夹具，不是模型测量或真实机器人验证结果。
@@ -14,6 +16,9 @@
 - E3 保守任务路由：`artifacts/paper/e3_policy_routing`
 - E4 软件事件回放：`artifacts/paper/e4_event_replay`
 - E4 严格图片序列候选审查：`artifacts/paper/e4_image_sequence_candidates`
+- E4 Windows原始采集审计：`e4_windows_capture_audit_20260926.csv`
+- E4 Windows动作目标对应表：`e4_windows_target_assignments_20260926.csv`
+- E4 Windows模型C结果与KG事件证据：`artifacts/e4_windows_capture_model_c_20260926/`
 
 ## E3 分层知识状态与保守路由
 
@@ -40,9 +45,9 @@
 - 输出目录：`artifacts/paper/e4_image_sequence_candidates`
 - 候选审查图：`label_subset_strict_candidates.jpg`
 - 放大候选图：`top_label_strict_candidates_large.jpg`
-- 当前严格 before/after 移除对：未确认
+- 旧数据严格 before/after 移除对：未确认
 
-解释：重新核实后，现有数据中的候选图片不能作为严格“移除前/移除后”论文证据。多数候选虽然满足标注数量减少，但视觉上存在物体替换、摆放变化、视角变化或形态变化。当前 E4 图片序列部分应标记为待补拍；已完成的 E4 证据仅限软件事件回放。
+解释：该结论只适用于此前从普通数据集筛出的旧候选。2026-09-26重新扫描原始`windows_e4_capture`后，另确认17组专门采集的图像对，其中16组按保存顺序为单对象移除，1组为单对象出现。冻结模型C的目标级诊断经直接最大IoU修正后为16/17，其中移除15/16、出现1/1；14个暂定类别参考目标中12个类别一致。详见`../docs/e4_windows_capture_audit_20260926_zh.md`与`../docs/e4_windows_model_c_target_transition_results_20260926_zh.md`。
 
 ## E2 GLM-4.5V 20 图小批量复核
 

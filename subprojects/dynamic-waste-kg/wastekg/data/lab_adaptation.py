@@ -8,7 +8,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any, Sequence
 
-from wastekg.core.taxonomy import CLASS_TO_ID, KNOWN_VISUAL_CLASSES
+from wastekg.core.taxonomy import CLASS_TO_ID, KNOWN_VISUAL_CLASSES, canonicalize_category_name
 from wastekg.data.audit import audit_dataset
 
 
@@ -32,10 +32,14 @@ def prepare_lab_adaptation_dataset(
         raise ValueError(f"存在同一 polygon 的类别冲突，必须先修正：{files}")
 
     source_classes = list(audit["class_names"])
-    unsupported = sorted(set(source_classes) - set(KNOWN_VISUAL_CLASSES))
+    canonical_source_classes = [canonicalize_category_name(name) for name in source_classes]
+    unsupported = sorted(set(canonical_source_classes) - set(KNOWN_VISUAL_CLASSES))
     if unsupported:
-        raise ValueError(f"源数据包含当前 11 类体系外的类别：{unsupported}")
-    class_id_map = {source_id: CLASS_TO_ID[class_name] for source_id, class_name in enumerate(source_classes)}
+        raise ValueError(f"源数据包含当前 mineral10 体系外的类别：{unsupported}")
+    class_id_map = {
+        source_id: CLASS_TO_ID[class_name]
+        for source_id, class_name in enumerate(canonical_source_classes)
+    }
     normalized_prefixes = tuple(prefix.lower() for prefix in holdout_prefixes)
 
     for role in ("train_pool", "e4_holdout"):
@@ -57,7 +61,12 @@ def prepare_lab_adaptation_dataset(
         if destination_image.exists() or destination_label.exists():
             raise ValueError(f"导入后文件名冲突：{source_image.name}")
         shutil.copy2(source_image, destination_image)
-        remapped_counts = _remap_label(source_label, destination_label, source_classes, class_id_map)
+        remapped_counts = _remap_label(
+            source_label,
+            destination_label,
+            canonical_source_classes,
+            class_id_map,
+        )
         class_counts.update(remapped_counts)
         role_counts[role] += 1
         records.append(
@@ -75,6 +84,7 @@ def prepare_lab_adaptation_dataset(
         "output_root": str(output_root),
         "canonical_class_names": list(KNOWN_VISUAL_CLASSES),
         "source_class_names": source_classes,
+        "canonical_source_class_names": canonical_source_classes,
         "class_id_map": {str(source_id): target_id for source_id, target_id in class_id_map.items()},
         "holdout_prefixes": list(holdout_prefixes),
         "role_image_counts": dict(role_counts),

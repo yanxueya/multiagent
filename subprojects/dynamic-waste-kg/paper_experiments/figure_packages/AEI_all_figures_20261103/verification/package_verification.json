@@ -1,0 +1,381 @@
+{
+  "numeric_checks": [
+    {
+      "check": "development candidates",
+      "actual": 700,
+      "expected": 700,
+      "pass": true
+    },
+    {
+      "check": "development localization valid",
+      "actual": 408,
+      "expected": 408,
+      "pass": true
+    },
+    {
+      "check": "chosen Tr/Ta",
+      "actual": [
+        0.4,
+        0.8
+      ],
+      "expected": [
+        0.4,
+        0.8
+      ],
+      "pass": true
+    },
+    {
+      "check": "chosen accepted/correct",
+      "actual": [
+        282,
+        269
+      ],
+      "expected": [
+        282,
+        269
+      ],
+      "pass": true
+    },
+    {
+      "check": "public val 0.01",
+      "actual": [
+        20608,
+        19272,
+        40245
+      ],
+      "expected": [
+        20608,
+        19272,
+        40245
+      ],
+      "pass": true
+    },
+    {
+      "check": "public val 0.02",
+      "actual": [
+        20608,
+        19133,
+        35424
+      ],
+      "expected": [
+        20608,
+        19133,
+        35424
+      ],
+      "pass": true
+    },
+    {
+      "check": "public val 0.03",
+      "actual": [
+        20608,
+        19052,
+        32982
+      ],
+      "expected": [
+        20608,
+        19052,
+        32982
+      ],
+      "pass": true
+    },
+    {
+      "check": "integer 1pp budget",
+      "actual": 206,
+      "expected": 206,
+      "pass": true
+    },
+    {
+      "check": "Test400 N",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "check": "Test400 localized",
+      "actual": 237,
+      "expected": 237,
+      "pass": true
+    },
+    {
+      "check": "Test400 accepted/correct",
+      "actual": [
+        194,
+        122
+      ],
+      "expected": [
+        194,
+        122
+      ],
+      "pass": true
+    },
+    {
+      "check": "Test400 localized accepted",
+      "actual": 130,
+      "expected": 130,
+      "pass": true
+    },
+    {
+      "check": "same60 all candidates",
+      "actual": 1566,
+      "expected": 1566,
+      "pass": true
+    },
+    {
+      "check": "same60 reviewed/localized",
+      "actual": [
+        221,
+        135
+      ],
+      "expected": [
+        221,
+        135
+      ],
+      "pass": true
+    },
+    {
+      "check": "same60 VLM accepted correct/wrong",
+      "actual": [
+        78,
+        29
+      ],
+      "expected": [
+        78,
+        29
+      ],
+      "pass": true
+    },
+    {
+      "check": "same60 original correct/wrong",
+      "actual": [
+        115,
+        106
+      ],
+      "expected": [
+        115,
+        106
+      ],
+      "pass": true
+    },
+    {
+      "check": "P16 data-derived panel labels",
+      "actual": [
+        "correct_accept",
+        "correct_withhold",
+        "wrong_withhold",
+        "wrong_accept"
+      ],
+      "expected": [
+        "correct_accept",
+        "correct_withhold",
+        "wrong_withhold",
+        "wrong_accept"
+      ],
+      "pass": true
+    },
+    {
+      "check": "API requests",
+      "actual": 281,
+      "expected": 281,
+      "pass": true
+    },
+    {
+      "check": "whole request count",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "check": "whole tokens",
+      "actual": [
+        92020,
+        127781
+      ],
+      "expected": [
+        92020,
+        127781
+      ],
+      "pass": true
+    },
+    {
+      "check": "whole time",
+      "actual": 2208.17,
+      "expected": 2208.17,
+      "pass": true
+    },
+    {
+      "check": "whole usage count",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "check": "target request count",
+      "actual": 221,
+      "expected": 221,
+      "pass": true
+    },
+    {
+      "check": "target tokens",
+      "actual": [
+        336437,
+        31907
+      ],
+      "expected": [
+        336437,
+        31907
+      ],
+      "pass": true
+    },
+    {
+      "check": "target time",
+      "actual": 1155.11,
+      "expected": 1155.11,
+      "pass": true
+    },
+    {
+      "check": "target usage count",
+      "actual": 220,
+      "expected": 220,
+      "pass": true
+    },
+    {
+      "check": "API per image",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "check": "same60/Test400 overlap images",
+      "actual": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "check": "same60/Test400 overlap candidates",
+      "actual": 23,
+      "expected": 23,
+      "pass": true
+    },
+    {
+      "check": "Word embedded images",
+      "actual": 24,
+      "expected": 24,
+      "pass": true
+    },
+    {
+      "check": "Word all images used",
+      "actual": 24,
+      "expected": 24,
+      "pass": true
+    },
+    {
+      "check": "source Word unchanged",
+      "actual": "b14754c51fe888441a7e1424dea39535ce51d58ead106651070c1e0b2492c91c",
+      "expected": "b14754c51fe888441a7e1424dea39535ce51d58ead106651070c1e0b2492c91c",
+      "pass": true
+    },
+    {
+      "check": "missing catalog outputs or scripts",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    }
+  ],
+  "score_ties": {
+    "Test400": {
+      "unique_scores": 400,
+      "tied_score_groups": 0,
+      "candidates_in_ties": 0
+    },
+    "Val700": {
+      "unique_scores": 700,
+      "tied_score_groups": 0,
+      "candidates_in_ties": 0
+    },
+    "Same60_VLM221": {
+      "unique_scores": 221,
+      "tied_score_groups": 0,
+      "candidates_in_ties": 0
+    }
+  },
+  "catalog_entries": 23,
+  "data_files_indexed": 40,
+  "embedded_images": 24,
+  "render_runs": [
+    {
+      "module": "01_framework",
+      "script": "build_figures.py",
+      "returncode": 0,
+      "seconds": 35.65,
+      "log": "verification\\01_framework__build_figures.log"
+    },
+    {
+      "module": "02_thresholds",
+      "script": "draw_figures.py",
+      "returncode": 0,
+      "seconds": 26.47,
+      "log": "verification\\02_thresholds__draw_figures.log"
+    },
+    {
+      "module": "03_quantitative",
+      "script": "scripts/draw_figures.py",
+      "returncode": 0,
+      "seconds": 56.93,
+      "log": "verification\\03_quantitative__draw_figures.log"
+    },
+    {
+      "module": "04_selected",
+      "script": "draw_figures.py",
+      "returncode": 0,
+      "seconds": 31.26,
+      "log": "verification\\04_selected__draw_figures.log"
+    },
+    {
+      "module": "04_selected",
+      "script": "draw_kg_history_compact.py",
+      "returncode": 0,
+      "seconds": 3.13,
+      "log": "verification\\04_selected__draw_kg_history_compact.log"
+    },
+    {
+      "module": "05_color_masks",
+      "script": "draw_color_masks.py",
+      "returncode": 0,
+      "seconds": 104.55,
+      "log": "verification\\05_color_masks__draw_color_masks.log"
+    },
+    {
+      "module": "06_execution_contract",
+      "script": "draw_mechanisms.py",
+      "returncode": 0,
+      "seconds": 16.71,
+      "log": "verification\\06_execution_contract__draw_mechanisms.log"
+    },
+    {
+      "module": "07_manuscript_support",
+      "script": "make_figures.py",
+      "returncode": 0,
+      "seconds": 190.23,
+      "log": "verification\\07_manuscript_support__make_figures.log"
+    },
+    {
+      "module": "08_risk_retention",
+      "script": "draw_risk_retention.py",
+      "returncode": 0,
+      "seconds": 41.57,
+      "log": "verification\\08_risk_retention__draw_risk_retention.log"
+    },
+    {
+      "module": "09_kg_network",
+      "script": "draw_kg_network.py",
+      "returncode": 0,
+      "seconds": null,
+      "log": "modules/09_kg_network/QA.json",
+      "note": "Direct rendering and source-edge assertions passed; duration not recorded."
+    }
+  ],
+  "render_all_pass": true,
+  "new_model_inference": 0,
+  "new_api_requests": 0,
+  "source_document_modified": false
+}

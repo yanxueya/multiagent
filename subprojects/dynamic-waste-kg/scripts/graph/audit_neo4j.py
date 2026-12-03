@@ -43,7 +43,7 @@ def main() -> int:
     try:
         with driver.session(database=os.environ.get("WASTEKG_NEO4J_DATABASE", "neo4j")) as session:
             label_counts = _records(session, "MATCH (n) UNWIND labels(n) AS label RETURN label, count(*) AS count ORDER BY label")
-            relation_counts = _records(session, "MATCH ()-[r]->() RETURN type(r) AS relation, count(*) AS count ORDER BY relation")
+            relation_counts = _records(session, "MATCH ()-[r]->() WHERE NOT type(r) STARTS WITH 'SCHEMA_' RETURN type(r) AS relation, count(*) AS count ORDER BY relation")
             event_counts = _records(session, "MATCH (e:Event) RETURN e.event_type AS event_type, count(*) AS count ORDER BY event_type")
             categories = _records(session, "MATCH (c:WasteCategory) RETURN properties(c) AS properties ORDER BY c.category_name")
             events = _records(session, "MATCH (e:Event) RETURN properties(e) AS properties ORDER BY e.event_time")

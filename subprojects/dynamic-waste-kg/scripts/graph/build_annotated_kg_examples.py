@@ -88,20 +88,9 @@ def build_examples(dataset_root: Path) -> tuple[KnowledgeGraph, dict[str, object
     before_summary = graph.apply_observation(vision_packet_to_observation(before_packet))
 
     action_target_id = before_summary["resolved_ids"]["hard_plastic_action_target"]
-    graph.record_planning_event(
-        "scn_action_before",
-        action_target_id,
-        planned_action="robot_grasp",
-        reason="Illustrative transition: hard_plastic selected from the author-confirmed before/after pair.",
-        action_id="plan_demo_hard_plastic",
-    )
-    graph.record_execution_event(
-        "scn_action_before",
-        action_target_id,
-        action_id="demo_robot_hard_plastic_01",
-        physical_attempt_started=True,
-        execution_result="success",
-    )
+    # 当前只有人工拿取前后的图像，没有机器人控制器遥测。
+    # 因此不能创建 PlanningEvent 或 ExecutionEvent；目标变化由独立的
+    # SceneTransitionEvent 保存，且不会增加机械臂 attempt_count。
 
     after_records = _records(
         dataset_root, AFTER_STEM, class_names, AFTER_TRACKS,
@@ -114,6 +103,20 @@ def build_examples(dataset_root: Path) -> tuple[KnowledgeGraph, dict[str, object
         metadata={"rgb_ref": str(_paths(dataset_root, AFTER_STEM)[0])},
     )
     after_summary = graph.apply_observation(vision_packet_to_observation(after_packet))
+    transition_event = graph.record_scene_transition(
+        "scn_action_before",
+        "scn_action_after",
+        action_target_id,
+        transition_type="manual_removal",
+        observed_outcome="removed",
+        matching_method="manual_correspondence",
+        change_summary={
+            "target_present_before": True,
+            "target_present_after": False,
+            "operator_reported_target": action_target_id,
+            "other_unattributed_disappearances": 2,
+        },
+    )
 
     review_records = _records(
         dataset_root, REVIEW_STEM, class_names, REVIEW_TRACKS,
@@ -137,15 +140,20 @@ def build_examples(dataset_root: Path) -> tuple[KnowledgeGraph, dict[str, object
 
     stabilize_event_ids(graph, namespace="annotated_kg_examples_v1")
     manifest: dict[str, object] = {
-        "evidence_level": "illustrative_scenario_not_robot_validation",
+        "evidence_level": "human_before_after_observation_not_robot_execution",
         "model_inference_used": False,
         "training_used": False,
         "confidence_assumptions": {"accepted_annotations": 0.90, "low_confidence_paperboard": 0.50},
         "action_pair": {
             "before_scene": "scn_action_before",
             "after_scene": "scn_action_after",
-            "attributed_execution_target": action_target_id,
-            "execution_interpretation": "Illustrative only; no real robot telemetry is present.",
+            "reported_human_removed_target": action_target_id,
+            "scene_transition_event_id": transition_event.event_id,
+            "state_change_interpretation": (
+                "The author reports that this target was manually removed between the two images. "
+                "A SceneTransitionEvent records the observed scene change. No PlanningEvent or "
+                "ExecutionEvent is created because robot telemetry is absent."
+            ),
             "unattributed_disappearances": [
                 before_summary["resolved_ids"]["glass_removed_unattributed"],
                 before_summary["resolved_ids"]["paperboard_not_observed_after"],

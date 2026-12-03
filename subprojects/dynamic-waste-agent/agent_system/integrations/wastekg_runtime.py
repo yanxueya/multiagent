@@ -10,7 +10,7 @@ from typing import Any
 
 @dataclass(slots=True)
 class WasteKgRuntimeAdapter:
-    """为候选读取、人工复核和四类受控写入提供统一 KG 后端。"""
+    """为候选读取、人工复核和受控事件写入提供统一 KG 后端。"""
 
     graph: Any
     transient_objects: dict[str, Any]
@@ -66,6 +66,8 @@ class WasteKgRuntimeAdapter:
             return self._write_human_review(payload)
         if write_type == "execution":
             return self._write_execution(payload)
+        if write_type == "scene_transition":
+            return self._write_scene_transition(payload)
         raise ValueError(f"Unsupported KG write_type: {write_type}")
 
     def _write_perception(self, payload: dict[str, Any]) -> dict[str, Any]:
@@ -74,14 +76,33 @@ class WasteKgRuntimeAdapter:
             raise ValueError("Perception KG write requires a resolvable observation_ref")
         observation = self.transient_objects.pop(observation_ref)
         applied = self.graph.apply_observation(observation)
+        transition_payload = payload.get("scene_transition")
+        transition_event = None
+        if transition_payload:
+            transition = dict(transition_payload)
+            if str(transition.get("after_scene_id", applied["scene_id"])) != str(applied["scene_id"]):
+                raise ValueError("scene_transition.after_scene_id must match the committed perception scene")
+            transition_event = self.graph.record_scene_transition(
+                str(transition["before_scene_id"]),
+                str(applied["scene_id"]),
+                str(transition["target_instance_id"]),
+                transition_type=str(transition["transition_type"]),
+                observed_outcome=str(transition["observed_outcome"]),
+                matching_method=str(transition["matching_method"]),
+                change_summary=dict(transition.get("change_summary", {})),
+                execution_event_id=str(transition.get("execution_event_id", "")),
+            )
         context = self._planning_context({}, scene_id=str(applied["scene_id"]))
         return self._publish_after_commit({
             "status": "committed",
             "kg_summary_ref": f"kg://scene/{applied['scene_id']}",
             "eligible_instance_ids": list(context["eligible_instance_ids"]),
             "review_instance_ids": [item["instance_id"] for item in context["review_required"]],
+            "active_instance_ids": [item["instance_id"] for item in context["candidates"]],
             "created_instance_ids": list(applied["created_instances"]),
             "updated_instance_ids": list(applied["updated_instances"]),
+            "post_action_verified": transition_event is not None,
+            "scene_transition_event_id": transition_event.event_id if transition_event is not None else "",
         })
 
     def _write_planning(self, payload: dict[str, Any]) -> dict[str, Any]:
@@ -108,6 +129,7 @@ class WasteKgRuntimeAdapter:
             "status": "committed",
             "remaining_review_instance_ids": [item["instance_id"] for item in context["review_required"]],
             "eligible_instance_ids": list(context["eligible_instance_ids"]),
+            "active_instance_ids": [item["instance_id"] for item in context["candidates"]],
         })
 
     def _write_execution(self, payload: dict[str, Any]) -> dict[str, Any]:
@@ -121,6 +143,24 @@ class WasteKgRuntimeAdapter:
             failure_reason=str(result.get("failure_reason", "")),
         )
         return self._publish_after_commit({"status": "committed", "event_id": event.event_id})
+
+    def _write_scene_transition(self, payload: dict[str, Any]) -> dict[str, Any]:
+        event = self.graph.record_scene_transition(
+            str(payload["before_scene_id"]),
+            str(payload["after_scene_id"]),
+            str(payload["target_instance_id"]),
+            transition_type=str(payload["transition_type"]),
+            observed_outcome=str(payload["observed_outcome"]),
+            matching_method=str(payload["matching_method"]),
+            change_summary=dict(payload.get("change_summary", {})),
+            execution_event_id=str(payload.get("execution_event_id", "")),
+        )
+        return self._publish_after_commit({
+            "status": "committed",
+            "event_id": event.event_id,
+            "observed_outcome": event.attributes["observed_outcome"],
+            "task_status": self.graph.instances[str(payload["target_instance_id"])].task_status,
+        })
 
     def _publish_after_commit(self, result: dict[str, Any]) -> dict[str, Any]:
         """内存提交成功后刷新外部镜像；失败状态显式返回而不伪装成功。"""

@@ -1,0 +1,20 @@
+[
+  {
+    "figure": "01_视觉复核与三层知识图谱",
+    "editable_text_elements": 44,
+    "embedded_raster_images": 0,
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "02_YOLO候选生成与阈值路由",
+    "editable_text_elements": 39,
+    "embedded_raster_images": 0,
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "03_事件驱动知识状态与执行扩展",
+    "editable_text_elements": 79,
+    "embedded_raster_images": 0,
+    "text_outside_canvas": []
+  }
+]

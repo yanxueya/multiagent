@@ -1,0 +1,18 @@
+{
+  "routing_boundary_checks": {
+    "0.019": "discarded",
+    "0.02": "review_required",
+    "0.399": "review_required",
+    "0.4": "vlm_review",
+    "0.799": "vlm_review",
+    "0.8": "accepted"
+  },
+  "decision_checks": "3 passed",
+  "source_sha256": {
+    "wastekg/core/schema.py": "149647941d90f81dcefa437f2079b018c1d2b866eaccae54f42dcba060afee4c",
+    "wastekg/graph/store.py": "8bf96d276527dfa333fff009cc0b7e7ac5611ac1f16ca39fdb3d3beafc1dec2b",
+    "wastekg/graph/constraints.py": "e6409c6f134baf9244b00d007ba9484fa2703fce8674f73ce6ee95442b8d45bc",
+    "wastekg/perception/pure_qwen_verifier.py": "0ee4b4cc69d7f862bda821091f45f2d8d783573aad40885a1e4736100c70326d",
+    "scripts/llm/run_pure_qwen_verifier.py": "2ffaaf02a839a59aef0aa324e4f01cab246b0f90f088494c1bd95eefd9fd4b11"
+  }
+}

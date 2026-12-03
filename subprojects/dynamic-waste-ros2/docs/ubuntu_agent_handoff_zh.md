@@ -1,5 +1,7 @@
 # 给 Ubuntu 22.04 配置代理的任务交接书
 
+> **历史交接稿，禁止作为当前类别、权重或阈值依据。** 本文保留的是旧11类YOLO11s-seg迁移方案和旧阈值，仅用于追溯。当前正式运行时为10个明确类别加系统逻辑生成的`unknown`，冻结视觉前端、三阈值和接口应以仓库根`AGENTS.md`、`dynamic-waste-kg/docs/current_research_baseline_20260925_zh.md`及[当前Ubuntu迁移与硬件接入指南](ubuntu_migration_and_hardware_integration_zh.md)为准。仿真实验不得复用本文的11类名称、旧权重哈希或`0.05/0.30`阈值。
+
 > 使用方式：把本文件和整个 `0711try` 目录复制到 Ubuntu，然后把本文件完整交给 Ubuntu 系统上的编码代理。代理应先阅读仓库 `AGENTS.md`，再严格按本文分阶段工作。
 
 ## 一、任务目标

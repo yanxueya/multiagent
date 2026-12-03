@@ -25,7 +25,7 @@
 <rect x="638" y="403" width="164" height="32" rx="8" fill="#F7F9FC" opacity="0.94"/>
 <text x="720" y="427" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#26734D">CANDIDATE_OF / CONFIRMED_AS</text>
 <rect x="130" y="210" width="680" height="165" rx="18" fill="#DDF3E4" stroke="#26734D" stroke-width="3" filter="url(#shadow)"/>
-<text x="470" y="252" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#26734D">WasteCategory（11类）</text>
+<text x="470" y="252" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#26734D">WasteCategory（10类）</text>
 <text x="152" y="288" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#172033">主键 category_name</text>
 <text x="152" y="319" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#172033">risk / fragility / graspability_prior</text>
 <text x="152" y="350" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#172033">VLM policy / handling policy / visual prototype</text>

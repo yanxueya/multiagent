@@ -14,6 +14,7 @@ class VisionBridgeTests(unittest.TestCase):
             detections=[
                 {
                     "temp_id": "d1",
+                    "stable_track_id": "track_glass_001",
                     "yolo_class_name": "glass",
                     "yolo_confidence": 0.73,
                     "llm_class_name": "glass",
@@ -42,6 +43,7 @@ class VisionBridgeTests(unittest.TestCase):
 
         observation = vision_packet_to_observation(packet)
         self.assertEqual(observation.objects[0].class_name, "glass")
+        self.assertEqual(observation.objects[0].stable_track_id, "track_glass_001")
         self.assertEqual(observation.objects[0].confidence, 0.73)
         self.assertEqual(observation.relations[0].relation, "near")
         self.assertEqual(observation.objects[0].metadata["source"], "unit_test")
@@ -59,16 +61,16 @@ class VisionBridgeTests(unittest.TestCase):
             detections=[
                 {
                     "temp_id": "d1",
-                    "yolo_class_name": "brick",
+                    "yolo_class_name": "mineral_aggregate",
                     "yolo_confidence": 0.91,
                     "center_xyz": [0.0, 0.0, 0.0],
                 }
             ],
         )
         graph.apply_observation(vision_packet_to_observation(packet))
-        self.assertIn("brick_01", graph.instances)
-        self.assertEqual(graph.instances["brick_01"].current_handling_policy, "auto_allowed")
-        self.assertEqual(graph.resolve_instance_category("brick_01"), "brick")
+        self.assertIn("mineral_aggregate_01", graph.instances)
+        self.assertEqual(graph.instances["mineral_aggregate_01"].current_handling_policy, "human_confirmation_required")
+        self.assertEqual(graph.resolve_instance_category("mineral_aggregate_01"), "mineral_aggregate")
 
     def test_rgb_only_detection_does_not_create_depth_event(self) -> None:
         graph = KnowledgeGraph()
@@ -137,7 +139,7 @@ class VisionBridgeTests(unittest.TestCase):
         )
         graph.apply_observation(vision_packet_to_observation(packet))
 
-        self.assertIn("concrete_01", graph.instances)
+        self.assertIn("mineral_aggregate_01", graph.instances)
         self.assertIn("hard_plastic_01", graph.instances)
         self.assertIn("paperboard_01", graph.instances)
 

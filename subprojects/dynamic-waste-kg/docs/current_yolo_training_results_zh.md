@@ -1,10 +1,14 @@
-# 当前 YOLO 模型训练结果图文说明
+# 历史11类 YOLO 模型训练结果图文说明
+
+> 本文保留旧11类实验结果。当前正式10类模型A及其公开/实验室结果见[完整标注模型A训练与迁移结果](../paper_experiments/docs/waste10_full_A_training_and_transfer_20260923_zh.md)，两套类别口径不能直接横向比较。
+
+> 历史版本提示：本页对应旧数据视图上的容量与训练轮数比较，其中“当前推荐”是当时结论。当前统一数据与 A/B/C、两轮结构实验请读[完整阶段总报告](../paper_experiments/docs/yolo_training_complete_review_20260904_zh.md)，不要将本页890张测试成绩与当前831张成绩直接相减。
 
 > 作用：用一份可读说明，把当前建筑废弃物 YOLO 实例分割模型的训练、测试、模型选择和大模型复核位置讲清楚。本文档不启动训练，只整理已有训练产物和评估产物。
 
 ## 1. 当前结论
 
-当前项目已经完成 11 类建筑废弃物实例分割模型的训练与独立 test split 对比。综合掩膜质量、推理耗时和后续知识图谱/机器人任务规划需求，当前推荐：
+该历史项目阶段完成了11类建筑废弃物实例分割模型的训练与独立test split对比。下表中的“推荐”只表示当时基于旧11类数据得到的结论：
 
 | 用途 | 推荐模型 | 原因 |
 |---|---|---|
@@ -37,7 +41,7 @@ metal, soft_plastic, hard_plastic, paperboard, glass
 
 ## 3. 训练曲线怎么看
 
-下图是当前推荐主模型 YOLO11s-seg 50 epoch 的训练结果图。它来自 Ultralytics 自动生成的 `results.png`，用于观察训练损失、验证损失和验证指标随 epoch 的变化。
+下图是该历史阶段推荐的YOLO11s-seg 50 epoch训练结果图。它来自Ultralytics自动生成的`results.png`，用于观察训练损失、验证损失和验证指标随epoch的变化。
 
 ![YOLO11s 训练曲线](../outputs/yolo_runs/paper_e1/yolo11s_seg_waste11_grouped_e50_v1/results.png)
 

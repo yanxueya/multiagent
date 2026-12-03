@@ -1,0 +1,16 @@
+{
+  "version": "attribute_prompt_review_v1_2",
+  "status": "user_approved_text_runtime_integrated_remote_pilot_pending",
+  "response_schema": "attribute_evidence_v1",
+  "remote_calls": 0,
+  "files": {
+    "attribute_system_review_v1_2.txt": {
+      "sha256": "31396685ca764d76299cb23243eeba3413b811eabdbed6eec2107b9fdfab581a",
+      "characters": 106
+    },
+    "attribute_user_review_v1_2.txt": {
+      "sha256": "5c731d1ccee37d4d2d7b70a7e77eccb9ce4a5edca50b457d8fb8e260f8bf5617",
+      "characters": 2404
+    }
+  }
+}

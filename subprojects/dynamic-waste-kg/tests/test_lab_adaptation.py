@@ -37,8 +37,8 @@ class LabAdaptationTests(unittest.TestCase):
             self.assertEqual(result["role_image_counts"], {"train_pool": 1, "e4_holdout": 1})
             self.assertTrue((output / "train_pool/images/lab_scene_jpg.rf.a.jpg").exists())
             self.assertTrue((output / "e4_holdout/images/image_1-before_jpg.rf.b.jpg").exists())
-            self.assertTrue((output / "train_pool/labels/lab_scene_jpg.rf.a.txt").read_text(encoding="utf-8").startswith("1 "))
-            self.assertTrue((output / "e4_holdout/labels/image_1-before_jpg.rf.b.txt").read_text(encoding="utf-8").startswith("3 "))
+            self.assertTrue((output / "train_pool/labels/lab_scene_jpg.rf.a.txt").read_text(encoding="utf-8").startswith("0 "))
+            self.assertTrue((output / "e4_holdout/labels/image_1-before_jpg.rf.b.txt").read_text(encoding="utf-8").startswith("2 "))
 
     def test_rejects_conflicting_class_masks_before_copying(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

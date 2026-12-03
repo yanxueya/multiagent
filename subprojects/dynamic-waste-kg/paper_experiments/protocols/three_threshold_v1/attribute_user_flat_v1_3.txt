@@ -1,0 +1,33 @@
+请观察两张图中的同一个指定目标。两图范围相同：图1无标记，用于读取真实外观；图2的洋红色轮廓或矩形只用于定位。只描述标记对应的目标，不把背景、邻物或标记线当成目标属性。标记不一定准确；无法确定目标时不要自行选择。
+
+输出一个JSON对象。顶层仅含schema_version、target_status、target_reason、visual_attributes、structure_cues。
+schema_version固定为attribute_evidence_flat_v1_3。
+target_status只允许clear、ambiguous、unobservable；分别表示目标明确、多个目标难区分、目标不可观察。target_reason用不超过60字的中文说明。
+
+每项均使用三元数组：[value, observability, evidence]。
+- value：从该字段词表选择一个值。
+- observability：high=清楚可见，medium=可辨但受遮挡/反光/分辨率影响，low=弱线索，unknown=证据不足。
+- evidence：不超过30字的中文，说明目标部位及可见现象；不写材料名称。
+value和observability必须同时为unknown或同时非unknown。target_status不是clear时，13项均填写["unknown","unknown","原因"]。目标明确不代表所有属性都可见。
+
+visual_attributes必须包含以下7项，每项单值，均另允许unknown：
+- dominant_color：white|light_gray|gray|dark_gray|black|brown|red_brown|yellow_brown|red|yellow|green|blue|beige|mixed|colorless。mixed=多色无主色；colorless=近无色；记录可见颜色，不猜涂层下本体。
+- transparency：transparent|translucent|opaque。分别表示透过连续材料看清背景、透光但背景不清、明确遮挡背景；孔洞或亮斑不算透光证据。
+- glossiness：low|medium|high。分别表示漫反射、柔和局部反光、清晰近镜面高光；不把亮色或过曝当高光。
+- surface_texture：smooth|rough|powdery|granular|fibrous|porous|wrinkled|layered|grooved。分别表示平整、粗糙起伏、本体粉状、颗粒、纤维、孔隙、褶皱、叠层、沟槽。浮尘不是本体粉状，条纹不是纤维，阴影不是孔隙。
+- edge_fracture：smooth_edge|sharp_edge|flat_edge|broken_edge|torn_edge|folded_edge|layered_edge。观察真实边缘，不照抄mask，不推断形成原因或实际锋利程度。
+- shape_form：block_like|thin_plate|sheet_like|film_like|irregular_chunk|rod_like|fragment。分别表示厚块、平展薄板、难细分片状、极薄且垂落/折叠膜状、不规则块、细长杆、难细分残片；外形不证明柔硬。
+- contamination_hint：clean|dusty|paint_residue|soil_contaminated|oil_like|mixed_contamination。分别表示无明显附着、浮尘、涂层残留、泥土状、油膜样、多种附着；不确认化学成分。
+
+structure_cues必须包含以下6项，value只允许present或unknown，不使用absent：
+- parallel_grain：连续走向或纹理条带，不判断天然或印刷。
+- corrugated_core：暴露截面可见周期波纹夹芯及面层。
+- facing_core_layers：暴露截面可见薄面层包覆较厚且外观不同的芯层。
+- bead_or_cell_structure：可见结合珠粒或连续泡孔，不是普通单孔。
+- embedded_aggregate：可见粒块嵌在连续基体内，不是表面散落颗粒。
+- surface_body_contrast：同一目标的表面薄层与暴露本体在纹理或光泽上不同，不是光照差。
+只有直接看到定义结构才填present；没看到、部位未暴露或看不清均填unknown。不要推断隐藏结构，不拼接邻物线索。
+
+13项全部必填，不增加字段。格式示例中的内容不是当前图片答案：
+{"schema_version":"attribute_evidence_flat_v1_3","target_status":"clear","target_reason":"轮廓对应单一目标","visual_attributes":{"dominant_color":["white","high","整体呈白色"],"transparency":["unknown","unknown","无法判断透光"],"glossiness":["low","medium","表面未见明显高光"],"surface_texture":["porous","high","表面可见孔隙"],"edge_fracture":["smooth_edge","medium","可见边缘较圆滑"],"shape_form":["rod_like","high","整体呈细长条状"],"contamination_hint":["clean","medium","未见明显附着"]},"structure_cues":{"parallel_grain":["unknown","unknown","没有足够证据"],"corrugated_core":["unknown","unknown","截面未暴露"],"facing_core_layers":["unknown","unknown","截面未暴露"],"bead_or_cell_structure":["present","high","表面可见连续泡孔"],"embedded_aggregate":["unknown","unknown","没有足够证据"],"surface_body_contrast":["unknown","unknown","本体未暴露"]}}
+仅返回JSON对象，不附Markdown。

@@ -1,0 +1,25 @@
+{
+  "passed": 17,
+  "checks": [
+    "Overview shows every business node once",
+    "Overview renders exactly the 10 stored business relationships",
+    "All 10 category names are visible",
+    "Node inspector exposes current state",
+    "Category view has 10 detailed cards",
+    "Search narrows category cards",
+    "All eight event types and fourteen actions are accessible",
+    "Action click opens action rather than parent event",
+    "Zero recorded event types remain visibly zero",
+    "Recorded case preserves all business edges",
+    "Two case-bound RGB images are embedded",
+    "Event network contains all 8 types and 14 action nodes",
+    "Event network edges exactly reproduce SCHEMA_ACTION",
+    "Six focused Neo4j query panels",
+    "No external scripts or stylesheet dependencies",
+    "English display text",
+    "No runtime script errors"
+  ],
+  "dom_engine": "jsdom",
+  "svg_renderer": "resvg",
+  "browser_visual_qa": false
+}

@@ -1,5 +1,7 @@
 # 单张实验室图片接入 KG 与 Neo4j 示例
 
+> **历史11类与旧模型示例。** 本文用于说明“真实YOLO输出不能被GT伪装”和事件来源边界，示例类别、权重与统计不代表当前10类模型C。当前运行语义见[选择性Qwen—KG接口](selective_qwen_kg_integration_zh.md)。
+
 本文以以下自采图片为例，说明“人工标注审计、旧模型推理、KG 状态生成、Neo4j 同步和 UI 查看”的完整顺序：
 
 ```text
@@ -74,7 +76,7 @@ artifacts/single_image_graph/image_3_after_old_model/
 
 ## 5. 同步示例图到 Neo4j
 
-首先导入 11 类、4 个备用实例、8 个事件和 38 条关系：
+首先导入10类、4个备用实例、8个事件和相应关系：
 
 ```powershell
 cd C:\Users\12279\Documents\multiagent\subprojects\dynamic-waste-kg
@@ -134,7 +136,7 @@ cd ..\dynamic-waste-ui
 npm.cmd run dev
 ```
 
-打开 `http://127.0.0.1:5173/?view=kg`。长期知识层显示 11 类，短期记忆层显示当前 Scene 和实例，事件层显示候选如何写入和关联。
+打开 `http://127.0.0.1:5173/?view=kg`。长期知识层显示10类，短期记忆层显示当前 Scene 和实例，事件层显示候选如何写入和关联。
 
 ## 8. 后续实验顺序
 

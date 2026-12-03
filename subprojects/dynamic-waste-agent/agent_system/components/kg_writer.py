@@ -7,10 +7,14 @@ from typing import Any, Callable
 KGWriterBackend = Callable[[dict[str, Any]], dict[str, Any]]
 
 _ALLOWED_PAYLOAD_FIELDS = {
-    "perception": {"scene_id", "observation_ref", "updated_instance_ids", "accepted_instance_ids", "review_instance_ids", "unknown_instance_ids", "events", "perception_completed"},
+    "perception": {"scene_id", "observation_ref", "updated_instance_ids", "accepted_instance_ids", "review_instance_ids", "unknown_instance_ids", "events", "perception_completed", "scene_transition"},
     "planning": {"action_plan", "planned_action", "reason"},
     "human_review": {"scene_id", "review_results", "events"},
     "execution": {"execution_result"},
+    "scene_transition": {
+        "before_scene_id", "after_scene_id", "target_instance_id", "transition_type",
+        "observed_outcome", "matching_method", "change_summary", "execution_event_id",
+    },
 }
 
 

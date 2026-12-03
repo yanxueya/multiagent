@@ -15,11 +15,11 @@ class LearningRelationTests(unittest.TestCase):
             Observation(
                 frame_id="scene_001",
                 source="depth_processor",
-                objects=[DetectedObject("a", "brick", 0.95, center_xyz=(0.0, 0.0, 0.0)), DetectedObject("b", "glass", 0.90, center_xyz=(0.1, 0.0, 0.0))],
+                objects=[DetectedObject("a", "mineral_aggregate", 0.95, center_xyz=(0.0, 0.0, 0.0)), DetectedObject("b", "glass", 0.90, center_xyz=(0.1, 0.0, 0.0))],
                 relations=[DetectedRelation("a", "near", "b", confidence=0.2)],
             )
         )
-        edge = graph.edges[("brick_01", "NEAR", "glass_01")]
+        edge = graph.edges[("mineral_aggregate_01", "NEAR", "glass_01")]
         self.assertEqual(set(edge.to_dict()), {"source_id", "relation", "target_id"})
 
     def test_unsupported_legacy_relation_is_rejected(self) -> None:

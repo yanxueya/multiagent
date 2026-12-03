@@ -79,6 +79,23 @@ class DecisionLayerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "undefined fields"):
             validate_kg_write({"write_type": "planning", "payload": {}, "cypher": "MATCH (n) RETURN n"})
 
+        transition = validate_kg_write(
+            {
+                "write_type": "scene_transition",
+                "payload": {
+                    "before_scene_id": "s1",
+                    "after_scene_id": "s2",
+                    "target_instance_id": "i1",
+                    "transition_type": "manual_removal",
+                    "observed_outcome": "removed",
+                    "matching_method": "manual_correspondence",
+                    "change_summary": {},
+                    "execution_event_id": "",
+                },
+            }
+        )
+        self.assertEqual(transition["write_type"], "scene_transition")
+
 
 if __name__ == "__main__":
     unittest.main()

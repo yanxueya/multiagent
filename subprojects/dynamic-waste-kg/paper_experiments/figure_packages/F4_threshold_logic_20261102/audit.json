@@ -1,0 +1,87 @@
+{
+  "source_files": {
+    "calibration.json": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f",
+    "public_threshold_curve.csv": "d1608ac046f743b56c735171ca5f5d106f908753333a0c6620a3bc9ffb27a57b",
+    "lab_threshold_curve.csv": "806a9806ddcbc6f4bc165c882b8e9798b961d7944451e05321f08b300fcb060f"
+  },
+  "budget_gt": 206,
+  "gt": 20608,
+  "baseline_matched": 19272,
+  "baseline_candidates": 40245,
+  "selected": {
+    "tr": 0.4,
+    "ta": 0.8,
+    "all_calls": 400,
+    "localized_calls": 203,
+    "high_n": 172,
+    "high_t": 164,
+    "high_precision": 0.9534883720930233,
+    "review_n": 110,
+    "review_t": 105,
+    "review_precision": 0.9545454545454546,
+    "feasible": true,
+    "combined": {
+      "N": 408,
+      "a": 269,
+      "b": 13,
+      "c": 82,
+      "d": 44,
+      "accepted": 282,
+      "precision": 0.9539007092198581,
+      "risk": 0.04609929078014184,
+      "coverage": 0.6911764705882353,
+      "correct_retention": 0.7663817663817664,
+      "wrong_interception": 0.7719298245614035,
+      "same_correct_retention_yolo": {
+        "N": 408,
+        "a": 269,
+        "b": 29,
+        "c": 82,
+        "d": 28,
+        "accepted": 298,
+        "precision": 0.9026845637583892,
+        "risk": 0.09731543624161074,
+        "coverage": 0.7303921568627451,
+        "correct_retention": 0.7663817663817664,
+        "wrong_interception": 0.49122807017543857
+      },
+      "wrong_reduction_equal_correct": 16,
+      "same_output_count_yolo": {
+        "N": 408,
+        "a": 256,
+        "b": 26,
+        "c": 95,
+        "d": 31,
+        "accepted": 282,
+        "precision": 0.9078014184397163,
+        "risk": 0.09219858156028368,
+        "coverage": 0.6911764705882353,
+        "correct_retention": 0.7293447293447294,
+        "wrong_interception": 0.543859649122807
+      }
+    }
+  },
+  "new_api_calls": 0,
+  "budget_sensitivity": [
+    {
+      "budget_percent": 0.5,
+      "budget_gt": 103,
+      "largest_feasible_tested_tp": 0.01
+    },
+    {
+      "budget_percent": 1,
+      "budget_gt": 206,
+      "largest_feasible_tested_tp": 0.02
+    },
+    {
+      "budget_percent": 1.5,
+      "budget_gt": 309,
+      "largest_feasible_tested_tp": 0.04
+    },
+    {
+      "budget_percent": 2,
+      "budget_gt": 412,
+      "largest_feasible_tested_tp": 0.05
+    }
+  ]
+}

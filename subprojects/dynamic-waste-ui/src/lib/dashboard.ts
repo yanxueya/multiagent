@@ -2,7 +2,9 @@
 export type RecognitionStatus = "accepted" | "review_required" | "unknown";
 export type HandlingPolicy = "auto_allowed" | "human_confirmation_required" | "human_review_required" | "robot_forbidden";
 export type TaskStatus = "pending" | "processing" | "completed" | "failed";
-export type VlmConsistencyStatus = "support" | "conflict" | "not_checked";
+export type VlmConsistencyStatus =
+  | "agree" | "disagree" | "unknown" | "invalid" | "not_checked"
+  | "support" | "conflict"; // 最后两项仅兼容旧属性融合快照。
 export type OperationMode = "exploration" | "supervised_execution" | "human_collaboration";
 
 export interface WasteInstance {
@@ -141,6 +143,9 @@ function getReviewReasons(instance: WasteInstance): string[] {
   const reasons: string[] = [];
   if (instance.recognition_status !== "accepted") reasons.push(`recognition_status=${instance.recognition_status}`);
   if (instance.current_handling_policy !== "auto_allowed") reasons.push(`handling_policy=${instance.current_handling_policy}`);
+  if (instance.vlm_consistency === "disagree") reasons.push("vlm_disagree");
+  if (instance.vlm_consistency === "unknown") reasons.push("vlm_unknown");
+  if (instance.vlm_consistency === "invalid") reasons.push("vlm_invalid_response");
   if (instance.vlm_consistency === "conflict") reasons.push("vlm_conflict");
   if (instance.occlusion_state === "partial") reasons.push("occlusion_partial");
   if (instance.attempt_count >= 2) reasons.push("attempt_count_limit");

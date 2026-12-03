@@ -28,6 +28,11 @@ describe("dashboard logic", () => {
     expect(queue[1].review_reasons).toContain("vlm_conflict");
   });
 
+  it("surfaces current Top-1 disagreement as a review reason", () => {
+    const queue = deriveReviewQueue([{ ...autoBrick, recognition_status: "review_required", vlm_consistency: "disagree" }]);
+    expect(queue[0].review_reasons).toContain("vlm_disagree");
+  });
+
   it("builds ROS2 preview with document-defined gates", () => {
     expect(buildRos2CommandPreview(autoBrick).status).toBe("ready_for_ros2_bridge");
     expect(buildRos2CommandPreview(reviewGlass).status).toBe("blocked_by_policy");

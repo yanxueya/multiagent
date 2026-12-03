@@ -1,0 +1,26 @@
+{
+  "source_unchanged": true,
+  "tables": [
+    22,
+    22
+  ],
+  "images": [
+    12,
+    12
+  ],
+  "math_objects": [
+    7,
+    7
+  ],
+  "main_removed": {
+    "24/24": true,
+    "83项": true,
+    "图11": true,
+    "抗干扰": true
+  },
+  "changes": 41,
+  "docx_sha256": "e248fcbdee19fcfae8f7880606d71f3ecb3997266b4fc1fdfebe3d078944f115",
+  "pages": 31,
+  "render_method": "Word COM PDF export and pypdfium2; LibreOffice unavailable",
+  "visual_qa": "31-page Word PDF rendered. Page images inspected, with detailed review of revised sections, tables and appendix. Existing source figures retained; no new figure redrawing."
+}

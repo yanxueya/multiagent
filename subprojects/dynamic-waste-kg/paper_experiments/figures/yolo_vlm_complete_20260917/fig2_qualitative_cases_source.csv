@@ -1,0 +1,3 @@
+﻿case,gt,yolo,yolo_confidence,direct_vlm_boxes,qwen,qwen_decision,verifier_outcome
+S02,foam,wood,0.7892024517059326,20,foam,supported,REVIEW REQUIRED
+S04,foam,foam,0.5299155712127686,19,foam,supported,ACCEPT YOLO

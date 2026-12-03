@@ -1,0 +1,66 @@
+[
+  {
+    "id": "01_framework",
+    "scripts": [
+      "build_figures.py"
+    ],
+    "description": "最新参考构图：总体框架、YOLO机制"
+  },
+  {
+    "id": "02_thresholds",
+    "scripts": [
+      "draw_figures.py"
+    ],
+    "description": "三阈值开发、组合比较与计数解释"
+  },
+  {
+    "id": "03_quantitative",
+    "scripts": [
+      "scripts/draw_figures.py"
+    ],
+    "description": "ABC、测试风险、同图对比、归因和资源；部分版式已被后续版本替代"
+  },
+  {
+    "id": "04_selected",
+    "scripts": [
+      "draw_figures.py",
+      "draw_kg_history_compact.py"
+    ],
+    "description": "最新历史节点、双轴阈值、同图对比、API资源"
+  },
+  {
+    "id": "05_color_masks",
+    "scripts": [
+      "draw_color_masks.py"
+    ],
+    "description": "I026、I045真实几何与三方法彩色对照"
+  },
+  {
+    "id": "06_execution_contract",
+    "scripts": [
+      "draw_mechanisms.py"
+    ],
+    "description": "事件驱动执行扩展；图1/2为旧版式，图3为已校核扩展图"
+  },
+  {
+    "id": "07_manuscript_support",
+    "scripts": [
+      "make_figures.py"
+    ],
+    "description": "原稿支持图：221项风险、RGB案例、界面及状态序列"
+  },
+  {
+    "id": "08_risk_retention",
+    "scripts": [
+      "draw_risk_retention.py"
+    ],
+    "description": "同一批val开发与冻结Test400四联风险图"
+  },
+  {
+    "id": "09_kg_network",
+    "scripts": [
+      "draw_kg_network.py"
+    ],
+    "description": "实体、关系和三层节点属性展示"
+  }
+]

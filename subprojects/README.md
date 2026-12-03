@@ -1,5 +1,9 @@
 # 子项目结构
 
+<!-- vlm-consistency-20260904 -->
+VLM 当前统一入口：[运行主线与实验基线](dynamic-waste-kg/docs/vlm_system_logic_zh.md)。在线属性假设检验与离线直接分类分开；未实现的实验方案不代表当前运行能力。
+
+
 本目录按系统边界拆分。知识图谱核心、LangGraph 编排和 UI 原型已经实现；ROS2 与仿真仍是待接入边界。
 
 ## 目录

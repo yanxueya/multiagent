@@ -1,0 +1,74 @@
+{
+  "schema_version": "attribute_evidence_v1",
+  "target_status": "unobservable",
+  "target_reason": "目标区域无法清楚观察",
+  "visual_attributes": {
+    "dominant_color": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "transparency": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "glossiness": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "surface_texture": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "edge_fracture": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "shape_form": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "contamination_hint": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    }
+  },
+  "structure_cues": {
+    "parallel_grain": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "corrugated_core": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "facing_core_layers": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "bead_or_cell_structure": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "embedded_aggregate": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    },
+    "surface_body_contrast": {
+      "value": "unknown",
+      "observability": "unknown",
+      "evidence": "目标区域无法清楚观察"
+    }
+  }
+}

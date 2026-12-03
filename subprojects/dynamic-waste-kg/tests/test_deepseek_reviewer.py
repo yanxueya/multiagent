@@ -2,7 +2,9 @@
 
 import json
 import os
+import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 from wastekg.llm.deepseek_reviewer import DeepSeekReviewer
@@ -24,7 +26,7 @@ class FakeHTTPResponse:
 
 class DeepSeekReviewerTests(unittest.TestCase):
     def test_requires_api_key(self) -> None:
-        with patch.dict(os.environ, {}, clear=True):
+        with patch.dict(os.environ, {}, clear=True), patch('wastekg.llm.reviewer._env_file_values', return_value={}), patch('wastekg.llm.reviewer._local_config_value', side_effect=lambda name, default=None: default):
             reviewer = DeepSeekReviewer(api_key=None)
             with self.assertRaises(RuntimeError):
                 reviewer.review(
@@ -65,13 +67,19 @@ class DeepSeekReviewerTests(unittest.TestCase):
         with patch.dict(os.environ, {"LLM_ENV_FILE": "missing-test-env-file"}, clear=True):
             reviewer = DeepSeekReviewer(api_key="test-key", timeout=12)
 
-        with patch("urllib.request.urlopen", fake_urlopen):
-            result = reviewer.review(
-                "crop_001.jpg",
-                yolo_class_name="gypsum_board",
-                yolo_confidence=0.72,
-                allowed_classes=["gypsum_board", "unknown"],
-            )
+        with tempfile.TemporaryDirectory() as temp_dir:
+            evidence_paths = {}
+            for name in ("original_image", "crop_image", "mask_overlay_image"):
+                path = Path(temp_dir) / f"{name}.jpg"
+                path.write_bytes(b"jpeg-bytes")
+                evidence_paths[name] = str(path)
+            with patch("urllib.request.urlopen", fake_urlopen):
+                result = reviewer.review(
+                    {"visual_evidence": evidence_paths},
+                    yolo_class_name="gypsum_board",
+                    yolo_confidence=0.72,
+                    allowed_classes=["gypsum_board", "unknown"],
+                )
 
         self.assertEqual(captured["url"], "https://api.deepseek.com/chat/completions")
         self.assertEqual(captured["headers"]["Authorization"], "Bearer test-key")

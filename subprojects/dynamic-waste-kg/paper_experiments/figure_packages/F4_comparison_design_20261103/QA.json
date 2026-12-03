@@ -1,0 +1,40 @@
+{
+  "data_checks": "passed",
+  "figures": 3,
+  "exports_per_figure": [
+    "PNG 400 dpi",
+    "SVG editable text",
+    "PDF vector"
+  ],
+  "conditional_N": 408,
+  "development_panel_N": 700,
+  "selected": {
+    "Tp": 0.02,
+    "Tr": 0.4,
+    "Ta": 0.8
+  },
+  "source_sha256": {
+    "calibration.json": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f",
+    "public_source.csv": "6078ff277becbc91769fc3b4ad5651dfd59c76883b5495f87c1c041f93850df2"
+  },
+  "visual_QA": "All three previews inspected; corrected A footer overlap and C legend overlap; no remaining visible clipping.",
+  "PNG_dimensions": {
+    "A_三阈值依据四联图.png": [
+      4720,
+      3479
+    ],
+    "B_组合阈值精度覆盖图.png": [
+      3679,
+      2520
+    ],
+    "C_复核下界计数与调用对照.png": [
+      4800,
+      2080
+    ]
+  },
+  "export_check": {
+    "png": 6,
+    "pdf": 3,
+    "svg": 3
+  }
+}

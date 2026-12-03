@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import Any, Dict, Optional
 
 from wastekg.core.models import ObjectInstance
+from wastekg.core.taxonomy import canonicalize_category_name
 from wastekg.graph.store import KnowledgeGraph
 
 
@@ -12,7 +13,10 @@ def build_planning_context(graph: KnowledgeGraph, task: Optional[Dict[str, Any]]
     """返回只读 graph_state；动态优先级必须由 action planning agent 计算。"""
 
     task = task or {}
-    target_categories = {str(item) for item in task.get("target_categories", [])}
+    target_categories = {
+        canonicalize_category_name(str(item))
+        for item in task.get("target_categories", [])
+    }
     scene_id = str(task.get("scene_id") or task.get("current_scene_id") or "")
     max_candidates = int(task.get("max_candidates", 10))
     active = [instance for instance in graph.instances.values() if instance.task_status != "completed"]

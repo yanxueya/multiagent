@@ -13,7 +13,7 @@ class ModelTests(unittest.TestCase):
         sample = UnknownSample(sample_id="sample_001")
         cluster = UnknownCluster(cluster_id="cluster_001")
 
-        self.assertEqual(set(category.to_dict()), {"category_name", "risk_level", "fragility", "graspability_prior", "vlm_review_policy", "default_handling_policy", "visual_prototype"})
+        self.assertEqual(set(category.to_dict()), {"category_name", "risk_level", "fragility", "graspability_prior", "vlm_review_policy", "default_handling_policy", "visual_prototype", "visual_conflicts"})
         self.assertNotIn("class_name", instance.to_dict())
         self.assertNotIn("task_value", category.to_dict())
         self.assertEqual(scene.to_dict()["scene_id"], "scene_001")

@@ -1,0 +1,74 @@
+{
+  "display_conf": 0.25,
+  "cases": {
+    "S01": {
+      "mask_count": 34,
+      "image": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figures\\yolo_vlm_complete_20260917\\full_yolo_cases\\S01_yolo.png"
+    },
+    "S03": {
+      "mask_count": 56,
+      "image": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figures\\yolo_vlm_complete_20260917\\full_yolo_cases\\S03_yolo.png"
+    },
+    "S07": {
+      "mask_count": 57,
+      "image": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figures\\yolo_vlm_complete_20260917\\full_yolo_cases\\S07_yolo.png"
+    }
+  },
+  "class_legend": {
+    "concrete": [
+      4,
+      42,
+      255
+    ],
+    "brick": [
+      11,
+      219,
+      235
+    ],
+    "tile": [
+      243,
+      243,
+      243
+    ],
+    "wood": [
+      0,
+      223,
+      183
+    ],
+    "gypsum_board": [
+      17,
+      31,
+      104
+    ],
+    "foam": [
+      255,
+      111,
+      221
+    ],
+    "metal": [
+      255,
+      68,
+      79
+    ],
+    "soft_plastic": [
+      204,
+      237,
+      0
+    ],
+    "hard_plastic": [
+      0,
+      243,
+      68
+    ],
+    "paperboard": [
+      189,
+      0,
+      255
+    ],
+    "glass": [
+      0,
+      180,
+      255
+    ]
+  }
+}

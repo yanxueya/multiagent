@@ -80,7 +80,7 @@ class Neo4jStoreTests(unittest.TestCase):
         self.assertIn("WasteCategory", joined)
         self.assertIn("ObjectInstance", joined)
         self.assertIn("DetectionEvent", joined)
-        self.assertEqual(counts["categories"], 11)
+        self.assertEqual(counts["categories"], 10)
         self.assertEqual(counts["events"], len(graph.events))
         self.assertNotIn("task_value", joined)
 

@@ -1,0 +1,29 @@
+观察图2标记在图1中对应的同一个目标。
+
+输出一个JSON对象，顶层仅含：
+schema_version="attribute_evidence_v1"；
+target_status=clear|ambiguous|unobservable（能对应一个目标|多目标难区分|目标不可观察）；
+target_reason=简短中文，不超过60字符；
+visual_attributes=以下7项；structure_cues=以下6项。
+每项固定为{"value":"合法值","observability":"high|medium|low|unknown","evidence":"部位及现象，建议12字符以内，最多30字符"}。不照抄占位词。
+high=现象清楚可见；medium=可辨但受遮挡/反光/分辨率影响；low=仅有弱线索；unknown=无足够证据。value与observability中的unknown必须同时出现。目标状态不是clear时13项全部unknown，evidence说明原因。目标clear不代表每项都high。
+
+七维词表（每项单值，均另允许unknown；按主要可见状态填写，无明确主状态则unknown）：
+dominant_color: white|light_gray|gray|dark_gray|black|brown|red_brown|yellow_brown|red|yellow|green|blue|beige|mixed|colorless。mixed=多色无主色，colorless=近无色。记录可见涂层颜色，不猜本体。
+transparency: transparent|translucent|opaque（透过连续材料看清背景|透光但不清晰|明确遮挡背景）。孔洞不算透明，只有亮斑不能判断透光。
+glossiness: low|medium|high（漫反射|柔和局部反光|清晰近镜面高光）。不把亮色/过曝当高光；光照不足则unknown。该值high不等于观察等级high。
+surface_texture: smooth|rough|powdery|granular|fibrous|porous|wrinkled|layered|grooved（平整|粗糙起伏|本体粉状|颗粒|纤维|孔隙|褶皱|叠层|沟槽）。浮尘不是本体粉状，条纹不是纤维，阴影不是孔隙，低分辨率不是光滑。
+edge_fracture: smooth_edge|sharp_edge|flat_edge|broken_edge|torn_edge|folded_edge|layered_edge（圆滑|尖薄/尖角|平直|不规则缺口|拉裂状|翻折|分层）。看真实边缘，不照抄mask；不推断形成原因或实际锋利程度。
+shape_form: block_like|thin_plate|sheet_like|film_like|irregular_chunk|rod_like|fragment（厚块|有可辨厚度的平展薄板|难细分的片状|极薄且垂落/折叠的膜状|不规则块|细长杆|难细分的残片）。形状不证明柔硬，不补全遮挡区域。
+contamination_hint: clean|dusty|paint_residue|soil_contaminated|oil_like|mixed_contamination（无明显附着|浮尘|涂层残留|泥土状|油膜样|多种附着）。不确认化学成分；本体与附着难区分则unknown。
+
+六项结构线索（每项value=present|absent|unknown）：
+parallel_grain: 连续走向或纹理条带，不推断天然/印刷。
+corrugated_core: 暴露截面有周期波纹夹芯及面层。
+facing_core_layers: 暴露截面有薄面层包覆较厚异质外观芯层。
+bead_or_cell_structure: 结合珠粒或连续泡孔，不是普通单孔。
+embedded_aggregate: 粒块嵌在连续基体内，不是表面散落颗粒。
+surface_body_contrast: 表面薄层与暴露本体纹理/光泽不同，不是光照明暗差。
+present须有直接证据；absent仅用于相关部位清楚暴露而未见该结构；部位未露或看不清用unknown，不能推断隐藏结构。局部结构单独记录，不强行覆盖主要表面属性。所有证据必须来自同一目标，不能拼接邻物。
+
+13项均必填；evidence只写简短部位/现象或缺失原因，不写材料名称。仅输出JSON，不附Markdown或多余字段。

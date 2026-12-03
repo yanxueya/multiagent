@@ -1,8 +1,12 @@
 # dynamic-waste-ui
 
+<!-- vlm-consistency-20260904 -->
+VLM 当前统一入口：[运行主线与实验基线](../dynamic-waste-kg/docs/vlm_system_logic_zh.md)。在线属性假设检验与离线直接分类分开；未实现的实验方案不代表当前运行能力。
+
+
 `dynamic-waste-ui` 是建筑废弃物机器人分拣系统的人工复核、状态监控、知识图谱可视化、LangGraph trace 和后续仿真接入界面子项目。
 
-当前状态：已有 Vite + React + TypeScript 工作台原型。UI 已接入 `dynamic-waste-kg` 导出的 JSON snapshot；LangGraph trace、仿真和 ROS2 bridge 仍是前端预览/占位数据，尚未连接真实后端服务或真实硬件。
+当前状态：已有 Vite + React + TypeScript 工作台原型。知识图谱页默认读取已保存的 E4 实测单目标快照，显示 10 类长期知识、1 个目标实例、2 个实际事件及人工移除前后 RGB 图像；这不是整场景跟踪或机械臂执行。LangGraph trace、仿真和 ROS2 bridge 仍是前端预览/占位数据，尚未连接真实后端服务或真实硬件。
 
 ## 已实现原型
 
@@ -40,7 +44,14 @@ UI 默认读取：
 subprojects/dynamic-waste-ui/public/data/kg-snapshot.json
 ```
 
-由 KG 子项目导出：
+重建当前 E4 单目标图谱页面（需要原始 E4 RGB 图像仍在本机 E 盘）：
+
+```powershell
+cd C:\Users\12279\Documents\multiagent\subprojects\dynamic-waste-kg
+.\.venv\Scripts\python.exe scripts\graph\export_e4_ui_case.py --case-dir artifacts\e4_windows_capture_model_c_20260926\kg_demo_003218 --capture-root E:\博论相关\test_my\windows_e4_capture --output ..\dynamic-waste-ui\public\data\kg-snapshot.json
+```
+
+若要改为一般示例图谱，可由 KG 子项目另行导出（会覆盖当前默认快照）：
 
 ```powershell
 cd C:\Users\12279\Documents\multiagent\subprojects\dynamic-waste-kg
@@ -48,6 +59,8 @@ cd C:\Users\12279\Documents\multiagent\subprojects\dynamic-waste-kg
 ```
 
 注意：`unknown` 不会作为长期类别导出；它只作为短期实例状态进入 UI。
+
+本页是任务监控工作台，不等于 Neo4j Browser。需要查看图谱数据库自己的节点与关系时，参见 [E4 Neo4j Browser 可视化步骤](../dynamic-waste-kg/docs/neo4j_beginner_visualization_zh.md)；论文图和受限查询见 [KG 论文图目录](../dynamic-waste-kg/paper_experiments/figures/kg_paper_20260929/README.md)。
 
 ## 如何测试和构建
 

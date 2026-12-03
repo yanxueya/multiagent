@@ -18,8 +18,10 @@ class WasteAgentState(TypedDict, total=False):
     current_scene_id: str
     scene_is_fresh: bool
     perception_completed: bool
+    post_action_observation_pending: bool
     review_instance_ids: list[str]
     eligible_instance_ids: list[str]
+    unresolved_instance_ids: list[str]
     current_plan: dict[str, Any]
     plan_validated: bool
     last_execution_result: dict[str, Any]

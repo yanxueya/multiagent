@@ -1,5 +1,9 @@
 # dynamic-waste-agent
 
+<!-- vlm-consistency-20260904 -->
+VLM 当前统一入口：[运行主线与实验基线](../dynamic-waste-kg/docs/vlm_system_logic_zh.md)。在线属性假设检验与离线直接分类分开；未实现的实验方案不代表当前运行能力。
+
+
 本子项目实现建筑废弃物系统的三模式 LangGraph 编排。它不维护 KG 领域事实、不训练模型，也不发送自由文本 ROS2 命令。
 
 ## 节点边界
@@ -47,7 +51,9 @@ LangGraph State 只保存 `operation_mode`、`user_goal`、`current_scene_id`、
 
 一个完整任务使用一个稳定 `thread_id`。当前默认使用 `InMemorySaver` 便于原型测试；接真实 UI/ROS2 前应换成持久化 checkpointer。
 
-`agent_system.integrations.WasteKgRuntimeAdapter` 已把候选读取、历史查询、人工复核以及 perception/planning/human_review/execution 四类写入映射到真实内存 `KnowledgeGraph`。感知通过一次性 `observation_ref` 传递 Observation，写入后立即释放，不把完整 KG 或 Observation 放入 checkpoint。
+`agent_system.integrations.WasteKgRuntimeAdapter` 已把候选读取、历史查询、人工复核以及 `perception / planning / human_review / execution / scene_transition` 五类受控写入映射到真实内存 `KnowledgeGraph`。感知通过一次性 `observation_ref` 传递 Observation，写入后立即释放，不把完整 KG 或 Observation 放入 checkpoint。
+
+真实物理尝试后，线程设置 `post_action_observation_pending=true`。下一次感知结果必须同时提交结构化 `scene_transition`；缺失时流程停在 `pending_scene_transition_verification`，不能因新场景中没有候选而直接宣布任务完成。控制器成功只记录执行事实，目标被移除必须由新场景确认。
 
 ## 规划规则
 

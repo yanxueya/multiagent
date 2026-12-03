@@ -9,7 +9,8 @@ from typing import Dict, Iterable, List, Mapping
 
 
 IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
-DECISION_KEYS = ("agree", "change", "uncertain", "review_error", "not_reviewed", "invalid")
+DECISION_KEYS = ("support", "conflict", "insufficient", "review_required", "not_checked",
+                 "evidence_only", "agree", "change", "uncertain", "review_error", "not_reviewed", "invalid")
 
 
 def select_image_paths(image_dir: Path, *, limit: int) -> List[Path]:
@@ -34,9 +35,11 @@ def summarize_review_rows(rows: Iterable[Mapping[str, object]]) -> Dict[str, obj
         if decision not in decision_counts:
             decision = "invalid"
         decision_counts[decision] += 1
-        if decision != "not_reviewed":
+        called = bool(row.get("actual_vlm_called")) if "actual_vlm_called" in row else decision not in {"not_reviewed", "not_checked"}
+        if called:
             reviewed += 1
-        if decision in {"agree", "change", "uncertain"}:
+        valid = bool(row.get("vlm_response_valid")) if "vlm_response_valid" in row else decision in {"agree", "change", "uncertain", "support", "conflict", "insufficient", "evidence_only"}
+        if called and valid:
             valid_vlm += 1
         review_status = str(row.get("review_status") or "")
         if review_status == "human_review_required" or bool(row.get("need_human_review")):
@@ -71,6 +74,9 @@ def write_batch_outputs(output_dir: Path, rows: List[Mapping[str, object]], summ
         "review_error_type",
         "review_error_message",
         "latency_seconds",
+        "actual_vlm_called",
+        "vlm_response_valid",
+        "vlm_latency_seconds",
     ]
     with detail_path.open("w", newline="", encoding="utf-8") as file:
         writer = csv.DictWriter(file, fieldnames=fieldnames)
@@ -103,6 +109,7 @@ def _report(summary: Mapping[str, object]) -> str:
         "valid_vlm_response_rate",
         "human_review_required_rate",
         "mean_latency_seconds",
+        "mean_vlm_latency_seconds",
     ]:
         if key in summary:
             value = summary[key]

@@ -1,5 +1,7 @@
 # 补拍后模型训练、LLM 复核与动作前后知识图谱更新操作手册
 
+> **历史11类操作手册。** 当前正式运行时已经切换为10类mineral10，历史 `concrete/brick` 统一为 `mineral_aggregate`。不要直接执行本文中的旧11类训练命令；当前模型、数据和阈值以[完整标注模型A结果](../paper_experiments/docs/waste10_full_A_training_and_transfer_20260923_zh.md)为准。
+
 本文档面向后续真实操作：你先用 Windows 或 Ubuntu 拍图，然后自己在 Roboflow 做 YOLO 分割标注并下载数据集，最后用本项目完成模型微调、LLM 复核、动作前后场景变化识别和知识图谱更新。
 
 当前项目的安全边界要先说清楚：本仓库当前验证范围是“受控二维实例分割 -> 可审计知识状态原型”。下面的流程可以帮助你做图像识别、知识图谱状态更新和后续 ROS2 接入准备，但不能直接声称已经完成真实机械臂闭环抓取。
@@ -27,7 +29,7 @@ subprojects/dynamic-waste-kg/
   wastekg/                   # 核心 Python 代码
 ```
 
-当前稳定视觉类别是 11 类：
+该历史手册当时使用的稳定视觉类别是11类：
 
 ```text
 concrete
@@ -1127,4 +1129,3 @@ artifacts/before_after_graph/scene001/change_events.json
 artifacts/before_after_graph/scene001/graph_snapshot.json
 artifacts/before_after_graph/scene001/events.jsonl
 ```
-

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "figures": 6,
+  "exports": 18,
+  "visual_review": "All six downscaled previews inspected; no clipping or missing Chinese labels observed. Full vector exports included.",
+  "runtime": {
+    "python": "3.14.4",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.0",
+    "Pillow": "12.2.0"
+  },
+  "test_candidates": 400,
+  "localized_candidates": 237,
+  "accepted_candidates": 194,
+  "requests": 281,
+  "images": 60,
+  "new_api_calls": 0,
+  "source_document_modified": false,
+  "correction": "GT loss integer budget corrected from 207 to 206; selected Tp unchanged",
+  "limits": [
+    "No new inference",
+    "No fabricated confidence intervals",
+    "API accumulated request time is not end-to-end latency",
+    "One target usage record missing",
+    "Full candidate and localization-valid subset conclusions separated"
+  ]
+}

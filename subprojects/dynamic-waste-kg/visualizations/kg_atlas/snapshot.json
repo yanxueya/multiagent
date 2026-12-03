@@ -1,0 +1,1356 @@
+{
+  "nodes": [
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:0",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "medium",
+        "category_name": "mineral_aggregate",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [\"torn\"], \"glossiness\": [], \"shape_hint\": [\"film_like\"], \"surface_texture\": [\"fibrous\", \"wrinkled\"], \"transparency\": [\"transparent\"]}",
+        "visual_prototype_json": "{\"edge_shape\": [\"irregular\", \"angular\", \"regular\"], \"glossiness\": [\"low\"], \"shape_hint\": [\"irregular_fragment\", \"block_like\"], \"surface_texture\": [\"rough\", \"granular\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "low",
+        "graspability_prior": "low",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:1",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "medium",
+        "category_name": "tile",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"sharp\", \"angular\"], \"glossiness\": [\"medium\", \"low\"], \"shape_hint\": [\"slab_like\", \"shard_like\"], \"surface_texture\": [\"smooth\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "high",
+        "graspability_prior": "medium",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:2",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "low",
+        "category_name": "wood",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"regular\", \"irregular\"], \"glossiness\": [\"low\", \"medium\"], \"shape_hint\": [\"slab_like\", \"rod_like\"], \"surface_texture\": [\"fibrous\", \"rough\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "low",
+        "graspability_prior": "medium",
+        "default_handling_policy": "auto_allowed"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:3",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "medium",
+        "category_name": "gypsum_board",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"regular\", \"torn\"], \"glossiness\": [\"low\"], \"shape_hint\": [\"slab_like\", \"sheet_like\"], \"surface_texture\": [\"smooth\", \"layered\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "high",
+        "graspability_prior": "low",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:4",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "low",
+        "category_name": "foam",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"irregular\", \"rounded\"], \"glossiness\": [\"low\"], \"shape_hint\": [\"block_like\", \"irregular_fragment\"], \"surface_texture\": [\"porous\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "low",
+        "graspability_prior": "medium",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:5",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "medium",
+        "category_name": "metal",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"sharp\", \"regular\", \"irregular\"], \"glossiness\": [\"high\", \"medium\"], \"shape_hint\": [\"sheet_like\", \"rod_like\", \"irregular_fragment\"], \"surface_texture\": [\"smooth\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "low",
+        "graspability_prior": "medium",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:6",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "low",
+        "category_name": "soft_plastic",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"torn\", \"irregular\"], \"glossiness\": [], \"shape_hint\": [\"film_like\", \"sheet_like\"], \"surface_texture\": [\"smooth\", \"wrinkled\"], \"transparency\": []}",
+        "fragility": "low",
+        "graspability_prior": "medium",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:7",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "low",
+        "category_name": "hard_plastic",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"regular\", \"rounded\", \"irregular\"], \"glossiness\": [\"high\", \"medium\"], \"shape_hint\": [\"block_like\", \"rod_like\", \"irregular_fragment\"], \"surface_texture\": [\"smooth\"], \"transparency\": []}",
+        "fragility": "low",
+        "graspability_prior": "medium",
+        "default_handling_policy": "auto_allowed"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:8",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "low",
+        "category_name": "paperboard",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": [\"transparent\"]}",
+        "visual_prototype_json": "{\"edge_shape\": [\"regular\", \"torn\"], \"glossiness\": [\"low\"], \"shape_hint\": [\"sheet_like\", \"slab_like\"], \"surface_texture\": [\"layered\", \"rough\"], \"transparency\": [\"opaque\"]}",
+        "fragility": "medium",
+        "graspability_prior": "medium",
+        "default_handling_policy": "auto_allowed"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:9",
+      "labels": [
+        "WasteCategory"
+      ],
+      "properties": {
+        "risk_level": "high",
+        "category_name": "glass",
+        "vlm_review_policy": "threshold_based",
+        "visual_conflicts_json": "{\"edge_shape\": [], \"glossiness\": [], \"shape_hint\": [], \"surface_texture\": [], \"transparency\": []}",
+        "visual_prototype_json": "{\"edge_shape\": [\"sharp\", \"irregular\"], \"glossiness\": [\"high\"], \"shape_hint\": [\"shard_like\", \"sheet_like\"], \"surface_texture\": [\"smooth\"], \"transparency\": [\"transparent\", \"translucent\"]}",
+        "fragility": "high",
+        "graspability_prior": "low",
+        "default_handling_policy": "human_confirmation_required"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "labels": [
+        "Scene"
+      ],
+      "properties": {
+        "depth_ref": "",
+        "scene_id": "comparison_scene_001_20260717_003218:C0",
+        "captured_at": "2026-09-26T08:08:12.794044+00:00",
+        "rgb_ref": "E:\\\u535a\u8bba\u76f8\u5173\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C0_fixed_scene.jpg"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:11",
+      "labels": [
+        "Scene"
+      ],
+      "properties": {
+        "depth_ref": "",
+        "scene_id": "comparison_scene_001_20260717_003218:C1",
+        "captured_at": "2026-09-26T08:08:12.794496+00:00",
+        "rgb_ref": "E:\\\u535a\u8bba\u76f8\u5173\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C1_variant_scene.jpg"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "labels": [
+        "ObjectInstance"
+      ],
+      "properties": {
+        "attempt_count": 0,
+        "recognition_status": "accepted",
+        "task_status": "completed",
+        "depth_valid_ratio": 0.0,
+        "yolo_confidence": 0.929507,
+        "mask_ref": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\e4_windows_capture_model_c_20260926\\comparison_scene_001_20260717_003218\\before_yolo_records.json",
+        "occlusion_state": "unknown",
+        "vlm_consistency": "not_checked",
+        "current_handling_policy": "human_confirmation_required",
+        "instance_id": "ins_e4_measured_01",
+        "bbox_2d": [
+          284.0282287597656,
+          111.42992401123047,
+          416.4753723144531,
+          220.761962890625
+        ],
+        "center_xyz_camera": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "observed_extent_3d": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "crop_ref": "E:\\\u535a\u8bba\u76f8\u5173\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C0_fixed_scene.jpg"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:13",
+      "labels": [
+        "Event",
+        "DetectionEvent"
+      ],
+      "properties": {
+        "event_type": "DetectionEvent",
+        "event_id": "evt_e33b19024e19",
+        "yolo_confidence": 0.929507,
+        "event_source": "yolo_detector",
+        "mask_ref": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\e4_windows_capture_model_c_20260926\\comparison_scene_001_20260717_003218\\before_yolo_records.json",
+        "bbox_2d_json": "[284.0282287597656, 111.42992401123047, 416.4753723144531, 220.761962890625]",
+        "event_time": "2026-09-26T08:08:12.794140+00:00",
+        "crop_ref": "E:\\\u535a\u8bba\u76f8\u5173\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C0_fixed_scene.jpg"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:14",
+      "labels": [
+        "Event",
+        "SceneTransitionEvent"
+      ],
+      "properties": {
+        "event_type": "SceneTransitionEvent",
+        "event_id": "evt_4f2b83483f5c",
+        "change_summary_json": "{\"physical_robot_attempt\": false, \"rgb_only\": true, \"target_correspondence\": \"manual_visual_audit\", \"target_transition_detected\": true, \"temporal_iou_threshold\": 0.3}",
+        "matching_method": "mask_iou",
+        "transition_type": "manual_removal",
+        "event_source": "scene_comparator",
+        "observed_outcome": "removed",
+        "event_time": "2026-09-26T08:08:12.794525+00:00"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:15",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"yolo_confidence\", \"bbox_2d\", \"mask_ref\", \"crop_ref\", \"state_before\", \"recognition_status_after\"]",
+        "event_source": "yolo_detector",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"DETECTED\", \"IN_SCENE\"]",
+        "trigger": "A retained YOLO or audited-annotation candidate is available.",
+        "display_name": "DetectionEvent [type]",
+        "effects_json": "[\"Create or update ObjectInstance\", \"Record candidate category\", \"Initialize pending task and zero attempts for a new instance\"]",
+        "allowed_values_json": "{}",
+        "recorded_instances": 1,
+        "schema_version": "20261103",
+        "event_type": "DetectionEvent",
+        "preconditions_json": "[\"Scene exists\", \"Candidate belongs to the 10-class vocabulary\"]",
+        "schema_id": "event:DetectionEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:16",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"protocol_version\", \"model_name\", \"prompt_version\", \"response_valid\", \"top_1_class\", \"top_2_class\", \"evidence_for_top_1\", \"evidence_against_top_1\", \"agreement\", \"reason\", \"latency_ms\", \"input_tokens\", \"output_tokens\", \"thresholds\", \"detection_event_id\", \"state_before\", \"state_after\", \"image_quality\", \"visual_attributes\", \"consistency\", \"visual_consistency_score\", \"fusion_score\"]",
+        "event_source": "vlm_service",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"REVIEWS\"]",
+        "trigger": "A routed VLM call returns a response or an auditable failure.",
+        "display_name": "VLMReviewEvent [type]",
+        "effects_json": "[\"Valid matching Top-1 confirms the YOLO class\", \"Disagreement or invalid response requires review\", \"Keep original YOLO geometry and class\"]",
+        "recorded_instances": 0,
+        "allowed_values_json": "{\"image_quality\": [\"clear\", \"limited\", \"poor\"], \"consistency\": [\"support\", \"conflict\", \"insufficient\"], \"agreement\": [\"agree\", \"disagree\", \"unknown\", \"invalid\"]}",
+        "schema_version": "20261103",
+        "event_type": "VLMReviewEvent",
+        "preconditions_json": "[\"Target and source detection exist\", \"Response belongs to the same observation\"]",
+        "schema_id": "event:VLMReviewEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:17",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"center_xyz_camera\", \"depth_valid_ratio\", \"observed_extent_3d\", \"occlusion_state\"]",
+        "event_source": "depth_processor",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"IN_SCENE\", \"UPDATES\"]",
+        "trigger": "A valid depth observation becomes available.",
+        "display_name": "DepthUpdateEvent [type]",
+        "effects_json": "[\"Update camera-frame geometry and depth validity\", \"Recompute spatial adjacency\"]",
+        "allowed_values_json": "{\"occlusion_state\": [\"none\", \"partial\", \"unknown\"]}",
+        "recorded_instances": 0,
+        "schema_version": "20261103",
+        "event_type": "DepthUpdateEvent",
+        "preconditions_json": "[\"Scene and target exist\", \"Depth evidence is available\"]",
+        "schema_id": "event:DepthUpdateEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"review_action\", \"reason\", \"state_before\", \"state_after\"]",
+        "event_source": "human_reviewer",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"REVIEWS\"]",
+        "trigger": "An explicit human decision is received.",
+        "display_name": "HumanReviewEvent [type]",
+        "effects_json": "[\"Confirm an existing category or mark unknown\", \"Approve or forbid robot handling without changing class\", \"Retain audit evidence when excluding a detection\"]",
+        "recorded_instances": 0,
+        "allowed_values_json": "{\"review_action\": [\"confirm_existing\", \"mark_unknown\", \"approve_robot\", \"forbid_robot\", \"discard_detection\"]}",
+        "schema_version": "20261103",
+        "event_type": "HumanReviewEvent",
+        "preconditions_json": "[\"Review target exists\", \"Human decision is explicit\"]",
+        "schema_id": "event:HumanReviewEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:19",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "confirm_existing",
+        "schema_id": "action:HumanReviewEvent:confirm_existing",
+        "definition_only": true,
+        "owner_event_type": "HumanReviewEvent",
+        "display_name": "confirm_existing [action]",
+        "field_name": "review_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:20",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "mark_unknown",
+        "schema_id": "action:HumanReviewEvent:mark_unknown",
+        "definition_only": true,
+        "owner_event_type": "HumanReviewEvent",
+        "display_name": "mark_unknown [action]",
+        "field_name": "review_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:21",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "approve_robot",
+        "schema_id": "action:HumanReviewEvent:approve_robot",
+        "definition_only": true,
+        "owner_event_type": "HumanReviewEvent",
+        "display_name": "approve_robot [action]",
+        "field_name": "review_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:22",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "forbid_robot",
+        "schema_id": "action:HumanReviewEvent:forbid_robot",
+        "definition_only": true,
+        "owner_event_type": "HumanReviewEvent",
+        "display_name": "forbid_robot [action]",
+        "field_name": "review_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:23",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "discard_detection",
+        "schema_id": "action:HumanReviewEvent:discard_detection",
+        "definition_only": true,
+        "owner_event_type": "HumanReviewEvent",
+        "display_name": "discard_detection [action]",
+        "field_name": "review_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"planned_action\", \"reason\"]",
+        "event_source": "task_planner",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"IN_SCENE\"]",
+        "trigger": "The supervisor requests one next action from the latest scene.",
+        "display_name": "PlanningEvent [type]",
+        "effects_json": "[\"Record one next action\", \"Set the selected target task to processing\", \"Do not increment physical attempt count\"]",
+        "recorded_instances": 0,
+        "allowed_values_json": "{\"planned_action\": [\"robot_grasp\", \"request_human_review\", \"rescan\", \"no_action\"]}",
+        "schema_version": "20261103",
+        "event_type": "PlanningEvent",
+        "preconditions_json": "[\"Scene is current\", \"Hard eligibility checks are complete\"]",
+        "schema_id": "event:PlanningEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:25",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "robot_grasp",
+        "schema_id": "action:PlanningEvent:robot_grasp",
+        "definition_only": true,
+        "owner_event_type": "PlanningEvent",
+        "display_name": "robot_grasp [action]",
+        "field_name": "planned_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:26",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "request_human_review",
+        "schema_id": "action:PlanningEvent:request_human_review",
+        "definition_only": true,
+        "owner_event_type": "PlanningEvent",
+        "display_name": "request_human_review [action]",
+        "field_name": "planned_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:27",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "rescan",
+        "schema_id": "action:PlanningEvent:rescan",
+        "definition_only": true,
+        "owner_event_type": "PlanningEvent",
+        "display_name": "rescan [action]",
+        "field_name": "planned_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:28",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "no_action",
+        "schema_id": "action:PlanningEvent:no_action",
+        "definition_only": true,
+        "owner_event_type": "PlanningEvent",
+        "display_name": "no_action [action]",
+        "field_name": "planned_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:29",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"action_id\", \"physical_attempt_started\", \"execution_result\", \"failure_reason\"]",
+        "event_source": "robot_controller",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"EXECUTES_ON\", \"IN_SCENE\"]",
+        "trigger": "A gated structured action has started a physical attempt.",
+        "display_name": "ExecutionEvent [type]",
+        "effects_json": "[\"Increment physical attempt count once\", \"Controller success waits for observation confirmation\", \"Controller failure sets task to failed\"]",
+        "allowed_values_json": "{\"execution_result\": [\"success\", \"failure\"]}",
+        "recorded_instances": 0,
+        "schema_version": "20261103",
+        "event_type": "ExecutionEvent",
+        "preconditions_json": "[\"Action ID has not already executed\", \"Motion planning passed\", \"Physical attempt started\"]",
+        "schema_id": "event:ExecutionEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:30",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"transition_type\", \"observed_outcome\", \"matching_method\", \"change_summary\"]",
+        "event_source": "scene_comparator",
+        "required_relations_json": "[\"FROM_SCENE\", \"TO_SCENE\", \"UPDATES\"]",
+        "source_ref": "wastekg/core/schema.py",
+        "trigger": "Two scenes and target correspondence support a visible-change assessment.",
+        "display_name": "SceneTransitionEvent [type]",
+        "effects_json": "[\"Removed sets task to completed\", \"Uncertain remains processing\", \"Robot action with target still present sets failed\", \"Manual removal does not increment attempts\"]",
+        "allowed_values_json": "{\"transition_type\": [\"manual_removal\", \"robot_action\"], \"observed_outcome\": [\"removed\", \"still_present\", \"uncertain\"], \"matching_method\": [\"manual_correspondence\", \"track_id\", \"mask_iou\", \"appearance\"]}",
+        "recorded_instances": 1,
+        "schema_version": "20261103",
+        "event_type": "SceneTransitionEvent",
+        "preconditions_json": "[\"Before and after scenes exist\", \"Target exists\", \"Robot-action transitions reference a matching ExecutionEvent\"]",
+        "schema_id": "event:SceneTransitionEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "labels": [
+        "KGSchemaDefinition",
+        "EventTypeDefinition"
+      ],
+      "properties": {
+        "attributes_json": "[\"evolution_action\", \"reason\"]",
+        "event_source": "knowledge_updater",
+        "source_ref": "wastekg/core/schema.py",
+        "required_relations_json": "[\"UPDATES\"]",
+        "trigger": "Unknown evidence passes the required review and validation gates.",
+        "effects_json": "[\"Update unknown memory\", \"Create a long-term category only after promotion\"]",
+        "display_name": "KnowledgeEvolutionEvent [type]",
+        "recorded_instances": 0,
+        "allowed_values_json": "{\"evolution_action\": [\"assign_existing_category\", \"create_unknown_cluster\", \"propose_new_category\", \"promote_new_category\", \"discard_unknown\"]}",
+        "schema_version": "20261103",
+        "event_type": "KnowledgeEvolutionEvent",
+        "preconditions_json": "[\"Human review completed\", \"Evidence and data audits are sufficient\", \"New category promotion requires training and independent validation\"]",
+        "schema_id": "event:KnowledgeEvolutionEvent",
+        "definition_only": true
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:32",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "assign_existing_category",
+        "schema_id": "action:KnowledgeEvolutionEvent:assign_existing_category",
+        "definition_only": true,
+        "owner_event_type": "KnowledgeEvolutionEvent",
+        "display_name": "assign_existing_category [action]",
+        "field_name": "evolution_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:33",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "create_unknown_cluster",
+        "schema_id": "action:KnowledgeEvolutionEvent:create_unknown_cluster",
+        "definition_only": true,
+        "owner_event_type": "KnowledgeEvolutionEvent",
+        "display_name": "create_unknown_cluster [action]",
+        "field_name": "evolution_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:34",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "propose_new_category",
+        "schema_id": "action:KnowledgeEvolutionEvent:propose_new_category",
+        "definition_only": true,
+        "owner_event_type": "KnowledgeEvolutionEvent",
+        "display_name": "propose_new_category [action]",
+        "field_name": "evolution_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:35",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "promote_new_category",
+        "schema_id": "action:KnowledgeEvolutionEvent:promote_new_category",
+        "definition_only": true,
+        "owner_event_type": "KnowledgeEvolutionEvent",
+        "display_name": "promote_new_category [action]",
+        "field_name": "evolution_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:36",
+      "labels": [
+        "KGSchemaDefinition",
+        "ActionTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "action_name": "discard_unknown",
+        "schema_id": "action:KnowledgeEvolutionEvent:discard_unknown",
+        "definition_only": true,
+        "owner_event_type": "KnowledgeEvolutionEvent",
+        "display_name": "discard_unknown [action]",
+        "field_name": "evolution_action"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "labels": [
+        "KGSchemaDefinition",
+        "EntityTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "entity_type": "Scene",
+        "attributes_json": "[\"scene_id\", \"captured_at\", \"rgb_ref\", \"depth_ref\"]",
+        "schema_id": "entity:Scene",
+        "definition_only": true,
+        "display_name": "Scene [type]"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "labels": [
+        "KGSchemaDefinition",
+        "EntityTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "entity_type": "ObjectInstance",
+        "attributes_json": "[\"instance_id\", \"yolo_confidence\", \"recognition_status\", \"bbox_2d\", \"mask_ref\", \"crop_ref\", \"center_xyz_camera\", \"depth_valid_ratio\", \"observed_extent_3d\", \"occlusion_state\", \"vlm_consistency\", \"current_handling_policy\", \"task_status\", \"attempt_count\"]",
+        "schema_id": "entity:ObjectInstance",
+        "definition_only": true,
+        "display_name": "ObjectInstance [type]"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "labels": [
+        "KGSchemaDefinition",
+        "EntityTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "entity_type": "WasteCategory",
+        "attributes_json": "[\"category_name\", \"risk_level\", \"fragility\", \"graspability_prior\", \"vlm_review_policy\", \"default_handling_policy\", \"visual_prototype\", \"visual_conflicts\"]",
+        "schema_id": "entity:WasteCategory",
+        "definition_only": true,
+        "display_name": "WasteCategory [type]"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:40",
+      "labels": [
+        "KGSchemaDefinition",
+        "EntityTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "entity_type": "UnknownSample",
+        "attributes_json": "[\"sample_id\", \"crop_ref\", \"mask_ref\", \"yolo_topk\", \"vlm_attributes\", \"review_status\", \"human_label\"]",
+        "schema_id": "entity:UnknownSample",
+        "definition_only": true,
+        "display_name": "UnknownSample [type]"
+      }
+    },
+    {
+      "id": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:41",
+      "labels": [
+        "KGSchemaDefinition",
+        "EntityTypeDefinition"
+      ],
+      "properties": {
+        "schema_version": "20261103",
+        "entity_type": "UnknownCluster",
+        "attributes_json": "[\"cluster_id\", \"member_count\", \"prototype_attributes\", \"representative_crop_ref\", \"review_status\", \"candidate_category_name\"]",
+        "schema_id": "entity:UnknownCluster",
+        "definition_only": true,
+        "display_name": "UnknownCluster [type]"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:0",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:1",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:0",
+      "relation": "CANDIDATE_OF",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:2",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:13",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "relation": "IN_SCENE",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:3",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:13",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "relation": "DETECTED",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:4",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:13",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:0",
+      "relation": "PROPOSED",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:5",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:0",
+      "relation": "CONFIRMED_AS",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:6",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:14",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "relation": "FROM_SCENE",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:7",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:14",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:11",
+      "relation": "TO_SCENE",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:8",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:14",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "relation": "UPDATES",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:9",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:11",
+      "relation": "NEXT_SCENE",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:19",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "review_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:11",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:20",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "review_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:21",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "review_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:13",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:22",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "review_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:14",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:23",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "review_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:15",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:25",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "planned_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:16",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:26",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "planned_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:17",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:27",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "planned_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:28",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "planned_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:19",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:32",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "evolution_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:20",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:33",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "evolution_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:21",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:34",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "evolution_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:22",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:35",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "evolution_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:23",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:36",
+      "relation": "SCHEMA_ACTION",
+      "properties": {
+        "relation_name": "evolution_action"
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:17",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "IN_SCENE",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:25",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:15",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "IN_SCENE",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:26",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:29",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "IN_SCENE",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:27",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "IN_SCENE",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:28",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:16",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "IN_SCENE",
+        "required": false
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:29",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:15",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "DETECTED",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:30",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:15",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "PROPOSED",
+        "required": false
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "REVIEWS",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:32",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:41",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "REVIEWS",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:33",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:40",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "REVIEWS",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:34",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:16",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "REVIEWS",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:35",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:16",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "CHECKS_AGAINST",
+        "required": false
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:36",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:18",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "CONFIRMS",
+        "required": false
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:17",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "UPDATES",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:41",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "UPDATES",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:40",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "UPDATES",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:40",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:30",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "UPDATES",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:41",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:24",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "SELECTS",
+        "required": false
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:42",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:29",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "EXECUTES_ON",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:43",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:31",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "CREATES",
+        "required": false
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:44",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:30",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_TARGET",
+      "properties": {
+        "relation_name": "TO_SCENE",
+        "required": true
+      }
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:45",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:0",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:46",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:1",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:47",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:2",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:48",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:3",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:49",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:4",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:50",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:5",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:51",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:6",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:52",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:7",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:53",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:8",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:54",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:39",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:9",
+      "relation": "SCHEMA_CATEGORY",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:55",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:13",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:15",
+      "relation": "SCHEMA_INSTANCE_OF",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:56",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:14",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:30",
+      "relation": "SCHEMA_INSTANCE_OF",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:57",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:10",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_INSTANCE_OF",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:58",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:11",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:37",
+      "relation": "SCHEMA_INSTANCE_OF",
+      "properties": {}
+    },
+    {
+      "id": "5:8d0a92ef-0551-47bd-beb6-fa740a83414d:59",
+      "source": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:12",
+      "target": "4:8d0a92ef-0551-47bd-beb6-fa740a83414d:38",
+      "relation": "SCHEMA_INSTANCE_OF",
+      "properties": {}
+    }
+  ],
+  "constraints": [
+    {
+      "id": 14,
+      "name": "event_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Event"
+      ],
+      "properties": [
+        "event_id"
+      ],
+      "ownedIndex": "event_id",
+      "propertyType": null
+    },
+    {
+      "id": 16,
+      "name": "kg_schema_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "KGSchemaDefinition"
+      ],
+      "properties": [
+        "schema_id"
+      ],
+      "ownedIndex": "kg_schema_id",
+      "propertyType": null
+    },
+    {
+      "id": 8,
+      "name": "object_instance_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "ObjectInstance"
+      ],
+      "properties": [
+        "instance_id"
+      ],
+      "ownedIndex": "object_instance_id",
+      "propertyType": null
+    },
+    {
+      "id": 6,
+      "name": "scene_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Scene"
+      ],
+      "properties": [
+        "scene_id"
+      ],
+      "ownedIndex": "scene_id",
+      "propertyType": null
+    },
+    {
+      "id": 12,
+      "name": "unknown_cluster_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "UnknownCluster"
+      ],
+      "properties": [
+        "cluster_id"
+      ],
+      "ownedIndex": "unknown_cluster_id",
+      "propertyType": null
+    },
+    {
+      "id": 10,
+      "name": "unknown_sample_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "UnknownSample"
+      ],
+      "properties": [
+        "sample_id"
+      ],
+      "ownedIndex": "unknown_sample_id",
+      "propertyType": null
+    },
+    {
+      "id": 4,
+      "name": "waste_category_name",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "WasteCategory"
+      ],
+      "properties": [
+        "category_name"
+      ],
+      "ownedIndex": "waste_category_name",
+      "propertyType": null
+    }
+  ],
+  "exported_at": "2026-11-03T14:30:21+00:00",
+  "source_sha256": "59176a20b276b75c1d2a1f6c8c6456c41a5ba1aa39ba2b592b98c57c5158e70c",
+  "source_file": "artifacts\\neo4j_live_review_20261103\\after_snapshot.json"
+}

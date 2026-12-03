@@ -29,6 +29,20 @@ class _FakeMetric:
 
 
 class YoloEvaluationTests(unittest.TestCase):
+    def test_unsupported_class_is_null_and_not_a_zero_score(self):
+        metric = _FakeMetric(p=[.8], r=[.7], ap50=[.9], ap=[.6], ap_class_index=[1])
+        summary = build_segmentation_evaluation_summary(class_names=['absent', 'present'],
+            box_metric=metric, mask_metric=metric, class_instance_counts=[0, 5],
+            speed_ms={}, split='test', image_count=2)
+        self.assertIsNone(summary['per_class'][0]['mask_map50_95'])
+        self.assertAlmostEqual(summary['per_class'][1]['mask_map50_95'], .6)
+        self.assertEqual(summary['evaluated_class_ids'], [1])
+        self.assertAlmostEqual(summary['overall']['mask']['map50_95'], .6)
+        with self.assertRaises(ValueError):
+            build_segmentation_evaluation_summary(class_names=['absent', 'present'],
+                box_metric=metric, mask_metric=metric, class_instance_counts=[1, 5],
+                speed_ms={}, split='test', image_count=2)
+
     def test_evaluation_command_exposes_required_test_set_arguments(self) -> None:
         project_root = Path(__file__).resolve().parents[1]
 

@@ -1,0 +1,1122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "attribute_evidence_v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "target_status",
+    "target_reason",
+    "visual_attributes",
+    "structure_cues"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "attribute_evidence_v1"
+    },
+    "target_status": {
+      "enum": [
+        "clear",
+        "ambiguous",
+        "unobservable"
+      ]
+    },
+    "target_reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "visual_attributes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dominant_color",
+        "transparency",
+        "glossiness",
+        "surface_texture",
+        "edge_fracture",
+        "shape_form",
+        "contamination_hint"
+      ],
+      "properties": {
+        "dominant_color": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "white",
+                "light_gray",
+                "gray",
+                "dark_gray",
+                "black",
+                "brown",
+                "red_brown",
+                "yellow_brown",
+                "red",
+                "yellow",
+                "green",
+                "blue",
+                "beige",
+                "mixed",
+                "colorless",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "transparency": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "transparent",
+                "translucent",
+                "opaque",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "glossiness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "low",
+                "medium",
+                "high",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "surface_texture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "smooth",
+                "rough",
+                "powdery",
+                "granular",
+                "fibrous",
+                "porous",
+                "wrinkled",
+                "layered",
+                "grooved",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "edge_fracture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "smooth_edge",
+                "sharp_edge",
+                "flat_edge",
+                "broken_edge",
+                "torn_edge",
+                "folded_edge",
+                "layered_edge",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shape_form": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "block_like",
+                "thin_plate",
+                "sheet_like",
+                "film_like",
+                "irregular_chunk",
+                "rod_like",
+                "fragment",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "contamination_hint": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "clean",
+                "dusty",
+                "paint_residue",
+                "soil_contaminated",
+                "oil_like",
+                "mixed_contamination",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "structure_cues": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "parallel_grain",
+        "corrugated_core",
+        "facing_core_layers",
+        "bead_or_cell_structure",
+        "embedded_aggregate",
+        "surface_body_contrast"
+      ],
+      "properties": {
+        "parallel_grain": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "corrugated_core": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "facing_core_layers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "bead_or_cell_structure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "embedded_aggregate": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "surface_body_contrast": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "observability",
+            "evidence"
+          ],
+          "properties": {
+            "value": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "observability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 30
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "target_status": {
+            "enum": [
+              "ambiguous",
+              "unobservable"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "visual_attributes": {
+            "properties": {
+              "dominant_color": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "transparency": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "glossiness": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "surface_texture": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "edge_fracture": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "shape_form": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "contamination_hint": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          },
+          "structure_cues": {
+            "properties": {
+              "parallel_grain": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "corrugated_core": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "facing_core_layers": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "bead_or_cell_structure": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "embedded_aggregate": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              },
+              "surface_body_contrast": {
+                "properties": {
+                  "value": {
+                    "const": "unknown"
+                  },
+                  "observability": {
+                    "const": "unknown"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

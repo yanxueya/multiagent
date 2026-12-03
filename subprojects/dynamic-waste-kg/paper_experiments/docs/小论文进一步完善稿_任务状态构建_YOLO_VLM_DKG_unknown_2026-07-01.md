@@ -1,4 +1,8 @@
-﻿# 面向建筑废弃物机器人分拣的任务状态构建方法：YOLO 实例分割、VLM 属性一致性校验与分层动态知识图谱
+# 面向建筑废弃物机器人分拣的任务状态构建方法：YOLO 实例分割、VLM 属性一致性校验与分层动态知识图谱
+
+<!-- vlm-consistency-20260904 -->
+> 历史草稿/协议：保留当时实验与设计，不作为当前 VLM 配置或实现依据。旧 C1/C2 编号、模型与数据结果不得直接替代当前三组实验对照。当前方案及实现状态见[统一逻辑](../../docs/vlm_system_logic_zh.md)；文中模型可用性与既有统计未在本轮重新验证。
+
 
 > 小论文进一步完善稿 v5  
 > 建议目标期刊：Automation in Construction / Advanced Engineering Informatics / Journal of Building Engineering  

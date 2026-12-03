@@ -1,0 +1,52 @@
+请观察下面两张图片中的指定目标，记录它的可见属性。
+
+【两张图怎么看】
+两张图展示同一个裁剪区域，位置和尺寸一致。
+- 图1没有标记，用于观察目标的真实颜色、纹理和结构。
+- 图2用洋红色轮廓标出本次目标；没有可用轮廓时用矩形框标记。
+请根据图2确定目标，再从图1读取属性。只描述这一个目标，不描述旁边的物体。标记可能不准确，不能把标记线当成目标自身的颜色或真实边缘；若无法确定标记对应哪个目标，不要自行挑选。
+
+【如何记录】
+先填写target_status：clear表示能对应到一个明确目标；ambiguous表示多个目标难以区分；unobservable表示没有足够可见目标区域。target_reason简述依据或困难，不超过60字。
+每项属性填写value、observability、evidence。evidence只写简短部位和可见现象，建议12字以内，最多30字；看不清时说明原因。不写材料名称。
+observability使用以下等级：
+- high：该项现象清楚可见。
+- medium：有可辨线索，但受遮挡、反光或分辨率影响。
+- low：只有微弱线索。
+- unknown：没有足够证据。
+value和observability中的unknown必须同时出现。目标位置明确不代表所有属性都清楚。target_status不是clear时，所有属性的value和observability均填unknown。
+
+【七项外观属性】
+每项只选一个值；所有字段都允许unknown。描述主要可见状态，没有明确主状态则填unknown，不猜测遮挡部分。
+
+dominant_color：white、light_gray、gray、dark_gray、black、brown、red_brown、yellow_brown、red、yellow、green、blue、beige、mixed、colorless。
+mixed表示多色且无主色，colorless表示近无色。记录可见颜色，不猜涂层下面的本体颜色。
+
+transparency：transparent（透过连续材料看清背景）、translucent（透光但看不清背景细节）、opaque（明确遮挡背景）。孔洞不算透明，亮斑不代表透光。
+
+glossiness：low（漫反射）、medium（柔和局部反光）、high（清晰近镜面高光）。不把亮色或过曝当作高光；照明不足则unknown。光泽值与观察等级分别填写。
+
+surface_texture：smooth（平整）、rough（粗糙起伏）、powdery（本体粉状）、granular（颗粒）、fibrous（纤维）、porous（孔隙）、wrinkled（褶皱）、layered（叠层）、grooved（沟槽）。
+浮尘不等于本体粉状，条纹不等于纤维，阴影不等于孔隙，低分辨率不等于光滑。
+
+edge_fracture：smooth_edge（圆滑）、sharp_edge（尖薄或尖角）、flat_edge（平直）、broken_edge（不规则缺口）、torn_edge（拉裂状）、folded_edge（翻折）、layered_edge（分层）。
+依据真实可见边缘，不推断形成原因或实际锋利程度。
+
+shape_form：block_like（厚块）、thin_plate（有可辨厚度的平展薄板）、sheet_like（难细分的片状）、film_like（极薄且垂落或折叠的膜状）、irregular_chunk（不规则块）、rod_like（细长杆）、fragment（难细分的残片）。外形不证明材料柔硬。
+
+contamination_hint：clean（无明显附着）、dusty（浮尘）、paint_residue（涂层残留）、soil_contaminated（泥土状附着）、oil_like（油膜样外观）、mixed_contamination（多种附着）。不确认化学成分；本体与附着难区分则unknown。
+
+【六项结构线索】
+每项选择present、absent或unknown。present表示直接看见；absent表示相关部位清楚暴露但未见该结构；部位未露或看不清用unknown，不能把“没拍到”当作“不存在”。
+- parallel_grain：连续走向或纹理条带，不判断天然或印刷。
+- corrugated_core：暴露截面可见周期波纹夹芯及面层。
+- facing_core_layers：暴露截面可见薄面层包覆较厚且外观不同的芯层。
+- bead_or_cell_structure：结合珠粒或连续泡孔，不是普通单孔。
+- embedded_aggregate：粒块嵌在连续基体内，不是表面散落颗粒。
+- surface_body_contrast：表面薄层与暴露本体的纹理或光泽不同，不是单纯光照差异。
+局部结构单独记录，不强行改变主要表面属性；不要拼接邻近物体的线索。
+
+【输出格式】
+仅返回一个合法JSON对象，不附Markdown。顶层字段固定为schema_version、target_status、target_reason、visual_attributes、structure_cues。schema_version固定为attribute_evidence_v1。七项外观属性放入visual_attributes，六项结构线索放入structure_cues，13项均必填，不增加其他字段。
+下面仅示范其中一项的合法结构，不是当前图片的答案。完整回复须包含全部字段，并依据图片填写：
+{"value":"unknown","observability":"unknown","evidence":"该部位被遮挡"}

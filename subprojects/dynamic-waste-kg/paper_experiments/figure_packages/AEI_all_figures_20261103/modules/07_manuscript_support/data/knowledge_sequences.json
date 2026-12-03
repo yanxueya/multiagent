@@ -1,0 +1,3991 @@
+[
+  {
+    "name": "wood_metal",
+    "identity": "ins_wood_metal_01",
+    "evidence_kind": "simulation contract example; no model inference",
+    "steps": [
+      {
+        "stage": "Scene 0: candidate wood",
+        "A_current": {
+          "class_name": "wood",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "wood_metal_scene_0",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "wood",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_0"
+        },
+        "B_event_count": 1,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: wood",
+        "A_current": {
+          "class_name": "wood",
+          "confirmed_category": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "scene_id": "wood_metal_scene_0",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "wood",
+          "scene_id": "wood_metal_scene_0"
+        },
+        "B_event_count": 2,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 1: candidate metal",
+        "A_current": {
+          "class_name": "metal",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "wood_metal_scene_1",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "metal",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_1"
+        },
+        "B_event_count": 3,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: wood",
+        "A_current": {
+          "class_name": "metal",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "wood_metal_scene_1",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "metal",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_1"
+        },
+        "B_event_count": 4,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Plan re-observation",
+        "A_current": {
+          "class_name": "metal",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "scene_id": "wood_metal_scene_1",
+          "latest_source": "planner"
+        },
+        "B_current": {
+          "class_name": "metal",
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_1"
+        },
+        "B_event_count": 5,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 2: candidate wood",
+        "A_current": {
+          "class_name": "wood",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "wood_metal_scene_2",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "wood",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_2"
+        },
+        "B_event_count": 6,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: wood",
+        "A_current": {
+          "class_name": "wood",
+          "confirmed_category": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "scene_id": "wood_metal_scene_2",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "wood",
+          "scene_id": "wood_metal_scene_2"
+        },
+        "B_event_count": 7,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 3: simulated manual removal",
+        "A_current": {
+          "class_name": "wood",
+          "confirmed_category": "wood",
+          "recognition_status": "accepted",
+          "task_status": "completed",
+          "scene_id": "wood_metal_scene_2",
+          "latest_source": "manual_correspondence"
+        },
+        "B_current": {
+          "class_name": "wood",
+          "recognition_status": "accepted",
+          "task_status": "completed",
+          "confirmed_category": "wood",
+          "scene_id": "wood_metal_scene_2"
+        },
+        "B_event_count": 8,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      }
+    ],
+    "history": [
+      {
+        "event_id": "evt_b09b5c20bc7c",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.713483+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://wood_metal_scene_0/target-mask",
+        "crop_ref": "",
+        "state_before": {},
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_b09b5c20bc7c",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_0"
+          },
+          {
+            "source_id": "evt_b09b5c20bc7c",
+            "relation": "DETECTED",
+            "target_id": "ins_wood_metal_01"
+          },
+          {
+            "source_id": "evt_b09b5c20bc7c",
+            "relation": "PROPOSED",
+            "target_id": "wood"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_1655a567e948",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.714233+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "wood",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "agree",
+        "reason": "top1_agreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_b09b5c20bc7c",
+        "state_before": {
+          "class_name": "wood",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_0"
+        },
+        "state_after": {
+          "class_name": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "wood",
+          "scene_id": "wood_metal_scene_0"
+        },
+        "links": [
+          {
+            "source_id": "evt_1655a567e948",
+            "relation": "REVIEWS",
+            "target_id": "ins_wood_metal_01"
+          },
+          {
+            "source_id": "evt_1655a567e948",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "wood"
+          },
+          {
+            "source_id": "evt_1655a567e948",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_0"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_bfc2156966d4",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.714582+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://wood_metal_scene_1/target-mask",
+        "crop_ref": "",
+        "state_before": {
+          "class_name": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "wood",
+          "scene_id": "wood_metal_scene_0"
+        },
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_bfc2156966d4",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_1"
+          },
+          {
+            "source_id": "evt_bfc2156966d4",
+            "relation": "DETECTED",
+            "target_id": "ins_wood_metal_01"
+          },
+          {
+            "source_id": "evt_bfc2156966d4",
+            "relation": "PROPOSED",
+            "target_id": "metal"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_debd87b56713",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.714812+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "wood",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "disagree",
+        "reason": "top1_disagreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_bfc2156966d4",
+        "state_before": {
+          "class_name": "metal",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_1"
+        },
+        "state_after": {
+          "class_name": "metal",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_1"
+        },
+        "links": [
+          {
+            "source_id": "evt_debd87b56713",
+            "relation": "REVIEWS",
+            "target_id": "ins_wood_metal_01"
+          },
+          {
+            "source_id": "evt_debd87b56713",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "metal"
+          },
+          {
+            "source_id": "evt_debd87b56713",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_1"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_3aa79e47eca8",
+        "event_type": "PlanningEvent",
+        "event_time": "2026-10-16T07:18:00.715008+00:00",
+        "event_source": "task_planner",
+        "planned_action": "rescan",
+        "reason": "new evidence is unresolved",
+        "links": [
+          {
+            "source_id": "evt_3aa79e47eca8",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_1"
+          },
+          {
+            "source_id": "evt_3aa79e47eca8",
+            "relation": "SELECTS",
+            "target_id": "ins_wood_metal_01"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_c94e4b25b948",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.715282+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://wood_metal_scene_2/target-mask",
+        "crop_ref": "",
+        "state_before": {
+          "class_name": "metal",
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_1"
+        },
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_c94e4b25b948",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_2"
+          },
+          {
+            "source_id": "evt_c94e4b25b948",
+            "relation": "DETECTED",
+            "target_id": "ins_wood_metal_01"
+          },
+          {
+            "source_id": "evt_c94e4b25b948",
+            "relation": "PROPOSED",
+            "target_id": "wood"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_c26d6687521a",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.715519+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "wood",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "agree",
+        "reason": "top1_agreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_c94e4b25b948",
+        "state_before": {
+          "class_name": "wood",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "wood_metal_scene_2"
+        },
+        "state_after": {
+          "class_name": "wood",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "wood",
+          "scene_id": "wood_metal_scene_2"
+        },
+        "links": [
+          {
+            "source_id": "evt_c26d6687521a",
+            "relation": "REVIEWS",
+            "target_id": "ins_wood_metal_01"
+          },
+          {
+            "source_id": "evt_c26d6687521a",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "wood"
+          },
+          {
+            "source_id": "evt_c26d6687521a",
+            "relation": "IN_SCENE",
+            "target_id": "wood_metal_scene_2"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_f431a17a0d68",
+        "event_type": "SceneTransitionEvent",
+        "event_time": "2026-10-16T07:18:00.715804+00:00",
+        "event_source": "scene_comparator",
+        "transition_type": "manual_removal",
+        "observed_outcome": "removed",
+        "matching_method": "manual_correspondence",
+        "change_summary": {
+          "evidence_kind": "SIMULATED_STATE_SEQUENCE_NOT_REAL_IMAGES"
+        },
+        "links": [
+          {
+            "source_id": "evt_f431a17a0d68",
+            "relation": "FROM_SCENE",
+            "target_id": "wood_metal_scene_2"
+          },
+          {
+            "source_id": "evt_f431a17a0d68",
+            "relation": "TO_SCENE",
+            "target_id": "wood_metal_scene_3"
+          },
+          {
+            "source_id": "evt_f431a17a0d68",
+            "relation": "UPDATES",
+            "target_id": "ins_wood_metal_01"
+          }
+        ]
+      }
+    ],
+    "graph": {
+      "categories": {
+        "mineral_aggregate": {
+          "category_name": "mineral_aggregate",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "rough",
+              "granular"
+            ],
+            "edge_shape": [
+              "irregular",
+              "angular",
+              "regular"
+            ],
+            "shape_hint": [
+              "irregular_fragment",
+              "block_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [
+              "fibrous",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn"
+            ],
+            "shape_hint": [
+              "film_like"
+            ]
+          }
+        },
+        "tile": {
+          "category_name": "tile",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "medium",
+              "low"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "angular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "shard_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "wood": {
+          "category_name": "wood",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low",
+              "medium"
+            ],
+            "surface_texture": [
+              "fibrous",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "rod_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "gypsum_board": {
+          "category_name": "gypsum_board",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "smooth",
+              "layered"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "foam": {
+          "category_name": "foam",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "porous"
+            ],
+            "edge_shape": [
+              "irregular",
+              "rounded"
+            ],
+            "shape_hint": [
+              "block_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "metal": {
+          "category_name": "metal",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "soft_plastic": {
+          "category_name": "soft_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [
+              "smooth",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn",
+              "irregular"
+            ],
+            "shape_hint": [
+              "film_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "hard_plastic": {
+          "category_name": "hard_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "regular",
+              "rounded",
+              "irregular"
+            ],
+            "shape_hint": [
+              "block_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "paperboard": {
+          "category_name": "paperboard",
+          "risk_level": "low",
+          "fragility": "medium",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "layered",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "slab_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "glass": {
+          "category_name": "glass",
+          "risk_level": "high",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "transparent",
+              "translucent"
+            ],
+            "glossiness": [
+              "high"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "irregular"
+            ],
+            "shape_hint": [
+              "shard_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        }
+      },
+      "scenes": {
+        "wood_metal_scene_0": {
+          "scene_id": "wood_metal_scene_0",
+          "captured_at": "2026-10-16T07:18:00.713363+00:00",
+          "rgb_ref": "simulation://wood_metal_scene_0/rgb",
+          "depth_ref": ""
+        },
+        "wood_metal_scene_1": {
+          "scene_id": "wood_metal_scene_1",
+          "captured_at": "2026-10-16T07:18:00.714504+00:00",
+          "rgb_ref": "simulation://wood_metal_scene_1/rgb",
+          "depth_ref": ""
+        },
+        "wood_metal_scene_2": {
+          "scene_id": "wood_metal_scene_2",
+          "captured_at": "2026-10-16T07:18:00.715224+00:00",
+          "rgb_ref": "simulation://wood_metal_scene_2/rgb",
+          "depth_ref": ""
+        },
+        "wood_metal_scene_3": {
+          "scene_id": "wood_metal_scene_3",
+          "captured_at": "2026-10-16T07:18:00.715778+00:00",
+          "rgb_ref": "",
+          "depth_ref": ""
+        }
+      },
+      "instances": {
+        "ins_wood_metal_01": {
+          "instance_id": "ins_wood_metal_01",
+          "yolo_confidence": 0.62,
+          "recognition_status": "accepted",
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://wood_metal_scene_2/target-mask",
+          "crop_ref": "",
+          "center_xyz_camera": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "depth_valid_ratio": 0.0,
+          "observed_extent_3d": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occlusion_state": "unknown",
+          "vlm_consistency": "agree",
+          "current_handling_policy": "auto_allowed",
+          "task_status": "completed",
+          "attempt_count": 0
+        }
+      },
+      "unknown_samples": {},
+      "unknown_clusters": {},
+      "edges": [
+        {
+          "source_id": "wood_metal_scene_0",
+          "relation": "CONTAINS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_b09b5c20bc7c",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_0"
+        },
+        {
+          "source_id": "evt_b09b5c20bc7c",
+          "relation": "DETECTED",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_b09b5c20bc7c",
+          "relation": "PROPOSED",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_1655a567e948",
+          "relation": "REVIEWS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_1655a567e948",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_1655a567e948",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_0"
+        },
+        {
+          "source_id": "wood_metal_scene_1",
+          "relation": "CONTAINS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_bfc2156966d4",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_1"
+        },
+        {
+          "source_id": "evt_bfc2156966d4",
+          "relation": "DETECTED",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_bfc2156966d4",
+          "relation": "PROPOSED",
+          "target_id": "metal"
+        },
+        {
+          "source_id": "evt_debd87b56713",
+          "relation": "REVIEWS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_debd87b56713",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "metal"
+        },
+        {
+          "source_id": "evt_debd87b56713",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_1"
+        },
+        {
+          "source_id": "evt_3aa79e47eca8",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_1"
+        },
+        {
+          "source_id": "evt_3aa79e47eca8",
+          "relation": "SELECTS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "wood_metal_scene_2",
+          "relation": "CONTAINS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "ins_wood_metal_01",
+          "relation": "CANDIDATE_OF",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_c94e4b25b948",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_2"
+        },
+        {
+          "source_id": "evt_c94e4b25b948",
+          "relation": "DETECTED",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_c94e4b25b948",
+          "relation": "PROPOSED",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "ins_wood_metal_01",
+          "relation": "CONFIRMED_AS",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_c26d6687521a",
+          "relation": "REVIEWS",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "evt_c26d6687521a",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_c26d6687521a",
+          "relation": "IN_SCENE",
+          "target_id": "wood_metal_scene_2"
+        },
+        {
+          "source_id": "evt_f431a17a0d68",
+          "relation": "FROM_SCENE",
+          "target_id": "wood_metal_scene_2"
+        },
+        {
+          "source_id": "evt_f431a17a0d68",
+          "relation": "TO_SCENE",
+          "target_id": "wood_metal_scene_3"
+        },
+        {
+          "source_id": "evt_f431a17a0d68",
+          "relation": "UPDATES",
+          "target_id": "ins_wood_metal_01"
+        },
+        {
+          "source_id": "wood_metal_scene_2",
+          "relation": "NEXT_SCENE",
+          "target_id": "wood_metal_scene_3"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt_b09b5c20bc7c",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.713483+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://wood_metal_scene_0/target-mask",
+          "crop_ref": "",
+          "state_before": {},
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_1655a567e948",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.714233+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "wood",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_b09b5c20bc7c",
+          "state_before": {
+            "class_name": "wood",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "wood_metal_scene_0"
+          },
+          "state_after": {
+            "class_name": "wood",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "wood",
+            "scene_id": "wood_metal_scene_0"
+          }
+        },
+        {
+          "event_id": "evt_bfc2156966d4",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.714582+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://wood_metal_scene_1/target-mask",
+          "crop_ref": "",
+          "state_before": {
+            "class_name": "wood",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "wood",
+            "scene_id": "wood_metal_scene_0"
+          },
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_debd87b56713",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.714812+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "wood",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "disagree",
+          "reason": "top1_disagreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_bfc2156966d4",
+          "state_before": {
+            "class_name": "metal",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "wood_metal_scene_1"
+          },
+          "state_after": {
+            "class_name": "metal",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "wood_metal_scene_1"
+          }
+        },
+        {
+          "event_id": "evt_3aa79e47eca8",
+          "event_type": "PlanningEvent",
+          "event_time": "2026-10-16T07:18:00.715008+00:00",
+          "event_source": "task_planner",
+          "planned_action": "rescan",
+          "reason": "new evidence is unresolved"
+        },
+        {
+          "event_id": "evt_c94e4b25b948",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.715282+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://wood_metal_scene_2/target-mask",
+          "crop_ref": "",
+          "state_before": {
+            "class_name": "metal",
+            "recognition_status": "review_required",
+            "task_status": "processing",
+            "confirmed_category": null,
+            "scene_id": "wood_metal_scene_1"
+          },
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_c26d6687521a",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.715519+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "wood",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_c94e4b25b948",
+          "state_before": {
+            "class_name": "wood",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "wood_metal_scene_2"
+          },
+          "state_after": {
+            "class_name": "wood",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "wood",
+            "scene_id": "wood_metal_scene_2"
+          }
+        },
+        {
+          "event_id": "evt_f431a17a0d68",
+          "event_type": "SceneTransitionEvent",
+          "event_time": "2026-10-16T07:18:00.715804+00:00",
+          "event_source": "scene_comparator",
+          "transition_type": "manual_removal",
+          "observed_outcome": "removed",
+          "matching_method": "manual_correspondence",
+          "change_summary": {
+            "evidence_kind": "SIMULATED_STATE_SEQUENCE_NOT_REAL_IMAGES"
+          }
+        }
+      ]
+    },
+    "checks": {
+      "same_identity": true,
+      "current_states_equal": true,
+      "old_confirmation_evidence_retained": true,
+      "physical_attempts": 0,
+      "no_integrity_errors": true
+    },
+    "query_comparison": [
+      {
+        "query": "current category, recognition and task state",
+        "A": "available",
+        "B": "available"
+      },
+      {
+        "query": "unique current confirmed category",
+        "A": "enforced by nullable scalar field",
+        "B": "enforced by relation and state contract"
+      },
+      {
+        "query": "previous confirmed category and supporting event",
+        "A": "not retained",
+        "B": "available in DetectionEvent.state_before and linked review event"
+      },
+      {
+        "query": "scene and hypothesis to which a VLM response belongs",
+        "A": "only latest source retained",
+        "B": "IN_SCENE, CHECKS_AGAINST and detection_event_id"
+      },
+      {
+        "query": "earlier disagreement versus service failure",
+        "A": "not retained after subsequent update",
+        "B": "agreement and response_valid in historical review"
+      },
+      {
+        "query": "typed graph endpoint/cardinality checks",
+        "A": "not applicable; row model has its own field constraints",
+        "B": "explicit application writer contracts"
+      }
+    ]
+  },
+  {
+    "name": "plastic_revision",
+    "identity": "ins_plastic_revision_01",
+    "evidence_kind": "simulation contract example; no model inference",
+    "steps": [
+      {
+        "stage": "Scene 0: candidate hard_plastic",
+        "A_current": {
+          "class_name": "hard_plastic",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "plastic_revision_scene_0",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "hard_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_0"
+        },
+        "B_event_count": 1,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: hard_plastic",
+        "A_current": {
+          "class_name": "hard_plastic",
+          "confirmed_category": "hard_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "scene_id": "plastic_revision_scene_0",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "hard_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "hard_plastic",
+          "scene_id": "plastic_revision_scene_0"
+        },
+        "B_event_count": 2,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 1: candidate soft_plastic",
+        "A_current": {
+          "class_name": "soft_plastic",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "plastic_revision_scene_1",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_1"
+        },
+        "B_event_count": 3,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: hard_plastic",
+        "A_current": {
+          "class_name": "soft_plastic",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "plastic_revision_scene_1",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_1"
+        },
+        "B_event_count": 4,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Plan re-observation",
+        "A_current": {
+          "class_name": "soft_plastic",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "scene_id": "plastic_revision_scene_1",
+          "latest_source": "planner"
+        },
+        "B_current": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_1"
+        },
+        "B_event_count": 5,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 2: candidate soft_plastic",
+        "A_current": {
+          "class_name": "soft_plastic",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "plastic_revision_scene_2",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_2"
+        },
+        "B_event_count": 6,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: soft_plastic",
+        "A_current": {
+          "class_name": "soft_plastic",
+          "confirmed_category": "soft_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "scene_id": "plastic_revision_scene_2",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "soft_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "soft_plastic",
+          "scene_id": "plastic_revision_scene_2"
+        },
+        "B_event_count": 7,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 3: simulated manual removal",
+        "A_current": {
+          "class_name": "soft_plastic",
+          "confirmed_category": "soft_plastic",
+          "recognition_status": "accepted",
+          "task_status": "completed",
+          "scene_id": "plastic_revision_scene_2",
+          "latest_source": "manual_correspondence"
+        },
+        "B_current": {
+          "class_name": "soft_plastic",
+          "recognition_status": "accepted",
+          "task_status": "completed",
+          "confirmed_category": "soft_plastic",
+          "scene_id": "plastic_revision_scene_2"
+        },
+        "B_event_count": 8,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      }
+    ],
+    "history": [
+      {
+        "event_id": "evt_0c1caa18aea1",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.716540+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://plastic_revision_scene_0/target-mask",
+        "crop_ref": "",
+        "state_before": {},
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_0c1caa18aea1",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_0"
+          },
+          {
+            "source_id": "evt_0c1caa18aea1",
+            "relation": "DETECTED",
+            "target_id": "ins_plastic_revision_01"
+          },
+          {
+            "source_id": "evt_0c1caa18aea1",
+            "relation": "PROPOSED",
+            "target_id": "hard_plastic"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_92a45b62ae20",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.716699+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "hard_plastic",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "agree",
+        "reason": "top1_agreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_0c1caa18aea1",
+        "state_before": {
+          "class_name": "hard_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_0"
+        },
+        "state_after": {
+          "class_name": "hard_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "hard_plastic",
+          "scene_id": "plastic_revision_scene_0"
+        },
+        "links": [
+          {
+            "source_id": "evt_92a45b62ae20",
+            "relation": "REVIEWS",
+            "target_id": "ins_plastic_revision_01"
+          },
+          {
+            "source_id": "evt_92a45b62ae20",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "hard_plastic"
+          },
+          {
+            "source_id": "evt_92a45b62ae20",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_0"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_3928080afc67",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.716939+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://plastic_revision_scene_1/target-mask",
+        "crop_ref": "",
+        "state_before": {
+          "class_name": "hard_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "hard_plastic",
+          "scene_id": "plastic_revision_scene_0"
+        },
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_3928080afc67",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_1"
+          },
+          {
+            "source_id": "evt_3928080afc67",
+            "relation": "DETECTED",
+            "target_id": "ins_plastic_revision_01"
+          },
+          {
+            "source_id": "evt_3928080afc67",
+            "relation": "PROPOSED",
+            "target_id": "soft_plastic"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_f4f4bd33580b",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.717109+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "hard_plastic",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "disagree",
+        "reason": "top1_disagreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_3928080afc67",
+        "state_before": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_1"
+        },
+        "state_after": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_1"
+        },
+        "links": [
+          {
+            "source_id": "evt_f4f4bd33580b",
+            "relation": "REVIEWS",
+            "target_id": "ins_plastic_revision_01"
+          },
+          {
+            "source_id": "evt_f4f4bd33580b",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "soft_plastic"
+          },
+          {
+            "source_id": "evt_f4f4bd33580b",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_1"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_e62ac4afb0ee",
+        "event_type": "PlanningEvent",
+        "event_time": "2026-10-16T07:18:00.717283+00:00",
+        "event_source": "task_planner",
+        "planned_action": "rescan",
+        "reason": "new evidence is unresolved",
+        "links": [
+          {
+            "source_id": "evt_e62ac4afb0ee",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_1"
+          },
+          {
+            "source_id": "evt_e62ac4afb0ee",
+            "relation": "SELECTS",
+            "target_id": "ins_plastic_revision_01"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_1713d6712be6",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.717488+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://plastic_revision_scene_2/target-mask",
+        "crop_ref": "",
+        "state_before": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_1"
+        },
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_1713d6712be6",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_2"
+          },
+          {
+            "source_id": "evt_1713d6712be6",
+            "relation": "DETECTED",
+            "target_id": "ins_plastic_revision_01"
+          },
+          {
+            "source_id": "evt_1713d6712be6",
+            "relation": "PROPOSED",
+            "target_id": "soft_plastic"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_223ad082382c",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.717703+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "soft_plastic",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "agree",
+        "reason": "top1_agreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_1713d6712be6",
+        "state_before": {
+          "class_name": "soft_plastic",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "plastic_revision_scene_2"
+        },
+        "state_after": {
+          "class_name": "soft_plastic",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "soft_plastic",
+          "scene_id": "plastic_revision_scene_2"
+        },
+        "links": [
+          {
+            "source_id": "evt_223ad082382c",
+            "relation": "REVIEWS",
+            "target_id": "ins_plastic_revision_01"
+          },
+          {
+            "source_id": "evt_223ad082382c",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "soft_plastic"
+          },
+          {
+            "source_id": "evt_223ad082382c",
+            "relation": "IN_SCENE",
+            "target_id": "plastic_revision_scene_2"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_e5f65b20b994",
+        "event_type": "SceneTransitionEvent",
+        "event_time": "2026-10-16T07:18:00.717965+00:00",
+        "event_source": "scene_comparator",
+        "transition_type": "manual_removal",
+        "observed_outcome": "removed",
+        "matching_method": "manual_correspondence",
+        "change_summary": {
+          "evidence_kind": "SIMULATED_STATE_SEQUENCE_NOT_REAL_IMAGES"
+        },
+        "links": [
+          {
+            "source_id": "evt_e5f65b20b994",
+            "relation": "FROM_SCENE",
+            "target_id": "plastic_revision_scene_2"
+          },
+          {
+            "source_id": "evt_e5f65b20b994",
+            "relation": "TO_SCENE",
+            "target_id": "plastic_revision_scene_3"
+          },
+          {
+            "source_id": "evt_e5f65b20b994",
+            "relation": "UPDATES",
+            "target_id": "ins_plastic_revision_01"
+          }
+        ]
+      }
+    ],
+    "graph": {
+      "categories": {
+        "mineral_aggregate": {
+          "category_name": "mineral_aggregate",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "rough",
+              "granular"
+            ],
+            "edge_shape": [
+              "irregular",
+              "angular",
+              "regular"
+            ],
+            "shape_hint": [
+              "irregular_fragment",
+              "block_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [
+              "fibrous",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn"
+            ],
+            "shape_hint": [
+              "film_like"
+            ]
+          }
+        },
+        "tile": {
+          "category_name": "tile",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "medium",
+              "low"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "angular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "shard_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "wood": {
+          "category_name": "wood",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low",
+              "medium"
+            ],
+            "surface_texture": [
+              "fibrous",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "rod_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "gypsum_board": {
+          "category_name": "gypsum_board",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "smooth",
+              "layered"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "foam": {
+          "category_name": "foam",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "porous"
+            ],
+            "edge_shape": [
+              "irregular",
+              "rounded"
+            ],
+            "shape_hint": [
+              "block_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "metal": {
+          "category_name": "metal",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "soft_plastic": {
+          "category_name": "soft_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [
+              "smooth",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn",
+              "irregular"
+            ],
+            "shape_hint": [
+              "film_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "hard_plastic": {
+          "category_name": "hard_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "regular",
+              "rounded",
+              "irregular"
+            ],
+            "shape_hint": [
+              "block_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "paperboard": {
+          "category_name": "paperboard",
+          "risk_level": "low",
+          "fragility": "medium",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "layered",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "slab_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "glass": {
+          "category_name": "glass",
+          "risk_level": "high",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "transparent",
+              "translucent"
+            ],
+            "glossiness": [
+              "high"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "irregular"
+            ],
+            "shape_hint": [
+              "shard_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        }
+      },
+      "scenes": {
+        "plastic_revision_scene_0": {
+          "scene_id": "plastic_revision_scene_0",
+          "captured_at": "2026-10-16T07:18:00.716500+00:00",
+          "rgb_ref": "simulation://plastic_revision_scene_0/rgb",
+          "depth_ref": ""
+        },
+        "plastic_revision_scene_1": {
+          "scene_id": "plastic_revision_scene_1",
+          "captured_at": "2026-10-16T07:18:00.716891+00:00",
+          "rgb_ref": "simulation://plastic_revision_scene_1/rgb",
+          "depth_ref": ""
+        },
+        "plastic_revision_scene_2": {
+          "scene_id": "plastic_revision_scene_2",
+          "captured_at": "2026-10-16T07:18:00.717438+00:00",
+          "rgb_ref": "simulation://plastic_revision_scene_2/rgb",
+          "depth_ref": ""
+        },
+        "plastic_revision_scene_3": {
+          "scene_id": "plastic_revision_scene_3",
+          "captured_at": "2026-10-16T07:18:00.717943+00:00",
+          "rgb_ref": "",
+          "depth_ref": ""
+        }
+      },
+      "instances": {
+        "ins_plastic_revision_01": {
+          "instance_id": "ins_plastic_revision_01",
+          "yolo_confidence": 0.62,
+          "recognition_status": "accepted",
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://plastic_revision_scene_2/target-mask",
+          "crop_ref": "",
+          "center_xyz_camera": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "depth_valid_ratio": 0.0,
+          "observed_extent_3d": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occlusion_state": "unknown",
+          "vlm_consistency": "agree",
+          "current_handling_policy": "human_confirmation_required",
+          "task_status": "completed",
+          "attempt_count": 0
+        }
+      },
+      "unknown_samples": {},
+      "unknown_clusters": {},
+      "edges": [
+        {
+          "source_id": "plastic_revision_scene_0",
+          "relation": "CONTAINS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_0c1caa18aea1",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_0"
+        },
+        {
+          "source_id": "evt_0c1caa18aea1",
+          "relation": "DETECTED",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_0c1caa18aea1",
+          "relation": "PROPOSED",
+          "target_id": "hard_plastic"
+        },
+        {
+          "source_id": "evt_92a45b62ae20",
+          "relation": "REVIEWS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_92a45b62ae20",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "hard_plastic"
+        },
+        {
+          "source_id": "evt_92a45b62ae20",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_0"
+        },
+        {
+          "source_id": "plastic_revision_scene_1",
+          "relation": "CONTAINS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_3928080afc67",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_1"
+        },
+        {
+          "source_id": "evt_3928080afc67",
+          "relation": "DETECTED",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_3928080afc67",
+          "relation": "PROPOSED",
+          "target_id": "soft_plastic"
+        },
+        {
+          "source_id": "evt_f4f4bd33580b",
+          "relation": "REVIEWS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_f4f4bd33580b",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "soft_plastic"
+        },
+        {
+          "source_id": "evt_f4f4bd33580b",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_1"
+        },
+        {
+          "source_id": "evt_e62ac4afb0ee",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_1"
+        },
+        {
+          "source_id": "evt_e62ac4afb0ee",
+          "relation": "SELECTS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "plastic_revision_scene_2",
+          "relation": "CONTAINS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "ins_plastic_revision_01",
+          "relation": "CANDIDATE_OF",
+          "target_id": "soft_plastic"
+        },
+        {
+          "source_id": "evt_1713d6712be6",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_2"
+        },
+        {
+          "source_id": "evt_1713d6712be6",
+          "relation": "DETECTED",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_1713d6712be6",
+          "relation": "PROPOSED",
+          "target_id": "soft_plastic"
+        },
+        {
+          "source_id": "ins_plastic_revision_01",
+          "relation": "CONFIRMED_AS",
+          "target_id": "soft_plastic"
+        },
+        {
+          "source_id": "evt_223ad082382c",
+          "relation": "REVIEWS",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "evt_223ad082382c",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "soft_plastic"
+        },
+        {
+          "source_id": "evt_223ad082382c",
+          "relation": "IN_SCENE",
+          "target_id": "plastic_revision_scene_2"
+        },
+        {
+          "source_id": "evt_e5f65b20b994",
+          "relation": "FROM_SCENE",
+          "target_id": "plastic_revision_scene_2"
+        },
+        {
+          "source_id": "evt_e5f65b20b994",
+          "relation": "TO_SCENE",
+          "target_id": "plastic_revision_scene_3"
+        },
+        {
+          "source_id": "evt_e5f65b20b994",
+          "relation": "UPDATES",
+          "target_id": "ins_plastic_revision_01"
+        },
+        {
+          "source_id": "plastic_revision_scene_2",
+          "relation": "NEXT_SCENE",
+          "target_id": "plastic_revision_scene_3"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt_0c1caa18aea1",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.716540+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://plastic_revision_scene_0/target-mask",
+          "crop_ref": "",
+          "state_before": {},
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_92a45b62ae20",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.716699+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "hard_plastic",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_0c1caa18aea1",
+          "state_before": {
+            "class_name": "hard_plastic",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "plastic_revision_scene_0"
+          },
+          "state_after": {
+            "class_name": "hard_plastic",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "hard_plastic",
+            "scene_id": "plastic_revision_scene_0"
+          }
+        },
+        {
+          "event_id": "evt_3928080afc67",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.716939+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://plastic_revision_scene_1/target-mask",
+          "crop_ref": "",
+          "state_before": {
+            "class_name": "hard_plastic",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "hard_plastic",
+            "scene_id": "plastic_revision_scene_0"
+          },
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_f4f4bd33580b",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.717109+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "hard_plastic",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "disagree",
+          "reason": "top1_disagreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_3928080afc67",
+          "state_before": {
+            "class_name": "soft_plastic",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "plastic_revision_scene_1"
+          },
+          "state_after": {
+            "class_name": "soft_plastic",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "plastic_revision_scene_1"
+          }
+        },
+        {
+          "event_id": "evt_e62ac4afb0ee",
+          "event_type": "PlanningEvent",
+          "event_time": "2026-10-16T07:18:00.717283+00:00",
+          "event_source": "task_planner",
+          "planned_action": "rescan",
+          "reason": "new evidence is unresolved"
+        },
+        {
+          "event_id": "evt_1713d6712be6",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.717488+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://plastic_revision_scene_2/target-mask",
+          "crop_ref": "",
+          "state_before": {
+            "class_name": "soft_plastic",
+            "recognition_status": "review_required",
+            "task_status": "processing",
+            "confirmed_category": null,
+            "scene_id": "plastic_revision_scene_1"
+          },
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_223ad082382c",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.717703+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "soft_plastic",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_1713d6712be6",
+          "state_before": {
+            "class_name": "soft_plastic",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "plastic_revision_scene_2"
+          },
+          "state_after": {
+            "class_name": "soft_plastic",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "soft_plastic",
+            "scene_id": "plastic_revision_scene_2"
+          }
+        },
+        {
+          "event_id": "evt_e5f65b20b994",
+          "event_type": "SceneTransitionEvent",
+          "event_time": "2026-10-16T07:18:00.717965+00:00",
+          "event_source": "scene_comparator",
+          "transition_type": "manual_removal",
+          "observed_outcome": "removed",
+          "matching_method": "manual_correspondence",
+          "change_summary": {
+            "evidence_kind": "SIMULATED_STATE_SEQUENCE_NOT_REAL_IMAGES"
+          }
+        }
+      ]
+    },
+    "checks": {
+      "same_identity": true,
+      "current_states_equal": true,
+      "old_confirmation_evidence_retained": true,
+      "physical_attempts": 0,
+      "no_integrity_errors": true
+    },
+    "query_comparison": [
+      {
+        "query": "current category, recognition and task state",
+        "A": "available",
+        "B": "available"
+      },
+      {
+        "query": "unique current confirmed category",
+        "A": "enforced by nullable scalar field",
+        "B": "enforced by relation and state contract"
+      },
+      {
+        "query": "previous confirmed category and supporting event",
+        "A": "not retained",
+        "B": "available in DetectionEvent.state_before and linked review event"
+      },
+      {
+        "query": "scene and hypothesis to which a VLM response belongs",
+        "A": "only latest source retained",
+        "B": "IN_SCENE, CHECKS_AGAINST and detection_event_id"
+      },
+      {
+        "query": "earlier disagreement versus service failure",
+        "A": "not retained after subsequent update",
+        "B": "agreement and response_valid in historical review"
+      },
+      {
+        "query": "typed graph endpoint/cardinality checks",
+        "A": "not applicable; row model has its own field constraints",
+        "B": "explicit application writer contracts"
+      }
+    ]
+  },
+  {
+    "name": "tile_call_failure",
+    "identity": "ins_tile_call_failure_01",
+    "evidence_kind": "simulation contract example; no model inference",
+    "steps": [
+      {
+        "stage": "Scene 0: candidate tile",
+        "A_current": {
+          "class_name": "tile",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "tile_call_failure_scene_0",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "tile",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_0"
+        },
+        "B_event_count": 1,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: tile",
+        "A_current": {
+          "class_name": "tile",
+          "confirmed_category": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "scene_id": "tile_call_failure_scene_0",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "tile",
+          "scene_id": "tile_call_failure_scene_0"
+        },
+        "B_event_count": 2,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 1: candidate mineral_aggregate",
+        "A_current": {
+          "class_name": "mineral_aggregate",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "tile_call_failure_scene_1",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "mineral_aggregate",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_1"
+        },
+        "B_event_count": 3,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: invalid response",
+        "A_current": {
+          "class_name": "mineral_aggregate",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "tile_call_failure_scene_1",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "mineral_aggregate",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_1"
+        },
+        "B_event_count": 4,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Plan re-observation",
+        "A_current": {
+          "class_name": "mineral_aggregate",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "scene_id": "tile_call_failure_scene_1",
+          "latest_source": "planner"
+        },
+        "B_current": {
+          "class_name": "mineral_aggregate",
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_1"
+        },
+        "B_event_count": 5,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 2: candidate tile",
+        "A_current": {
+          "class_name": "tile",
+          "confirmed_category": null,
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "scene_id": "tile_call_failure_scene_2",
+          "latest_source": "YOLO"
+        },
+        "B_current": {
+          "class_name": "tile",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_2"
+        },
+        "B_event_count": 6,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "VLM: tile",
+        "A_current": {
+          "class_name": "tile",
+          "confirmed_category": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "scene_id": "tile_call_failure_scene_2",
+          "latest_source": "VLM"
+        },
+        "B_current": {
+          "class_name": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "tile",
+          "scene_id": "tile_call_failure_scene_2"
+        },
+        "B_event_count": 7,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      },
+      {
+        "stage": "Scene 3: simulated manual removal",
+        "A_current": {
+          "class_name": "tile",
+          "confirmed_category": "tile",
+          "recognition_status": "accepted",
+          "task_status": "completed",
+          "scene_id": "tile_call_failure_scene_2",
+          "latest_source": "manual_correspondence"
+        },
+        "B_current": {
+          "class_name": "tile",
+          "recognition_status": "accepted",
+          "task_status": "completed",
+          "confirmed_category": "tile",
+          "scene_id": "tile_call_failure_scene_2"
+        },
+        "B_event_count": 8,
+        "B_integrity_errors": [],
+        "current_state_equal": true
+      }
+    ],
+    "history": [
+      {
+        "event_id": "evt_301e4376ce96",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.718642+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://tile_call_failure_scene_0/target-mask",
+        "crop_ref": "",
+        "state_before": {},
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_301e4376ce96",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_0"
+          },
+          {
+            "source_id": "evt_301e4376ce96",
+            "relation": "DETECTED",
+            "target_id": "ins_tile_call_failure_01"
+          },
+          {
+            "source_id": "evt_301e4376ce96",
+            "relation": "PROPOSED",
+            "target_id": "tile"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_5b9149ba5353",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.718799+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "tile",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "agree",
+        "reason": "top1_agreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_301e4376ce96",
+        "state_before": {
+          "class_name": "tile",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_0"
+        },
+        "state_after": {
+          "class_name": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "tile",
+          "scene_id": "tile_call_failure_scene_0"
+        },
+        "links": [
+          {
+            "source_id": "evt_5b9149ba5353",
+            "relation": "REVIEWS",
+            "target_id": "ins_tile_call_failure_01"
+          },
+          {
+            "source_id": "evt_5b9149ba5353",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "tile"
+          },
+          {
+            "source_id": "evt_5b9149ba5353",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_0"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_150681d976d4",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.719022+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://tile_call_failure_scene_1/target-mask",
+        "crop_ref": "",
+        "state_before": {
+          "class_name": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "tile",
+          "scene_id": "tile_call_failure_scene_0"
+        },
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_150681d976d4",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_1"
+          },
+          {
+            "source_id": "evt_150681d976d4",
+            "relation": "DETECTED",
+            "target_id": "ins_tile_call_failure_01"
+          },
+          {
+            "source_id": "evt_150681d976d4",
+            "relation": "PROPOSED",
+            "target_id": "mineral_aggregate"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_54e3a53635f4",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.719187+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": false,
+        "top_1_class": "",
+        "top_2_class": "",
+        "evidence_for_top_1": [],
+        "evidence_against_top_1": [],
+        "agreement": "invalid",
+        "reason": "missing_or_failed_response",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_150681d976d4",
+        "state_before": {
+          "class_name": "mineral_aggregate",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_1"
+        },
+        "state_after": {
+          "class_name": "mineral_aggregate",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_1"
+        },
+        "links": [
+          {
+            "source_id": "evt_54e3a53635f4",
+            "relation": "REVIEWS",
+            "target_id": "ins_tile_call_failure_01"
+          },
+          {
+            "source_id": "evt_54e3a53635f4",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "mineral_aggregate"
+          },
+          {
+            "source_id": "evt_54e3a53635f4",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_1"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_c0a9ad664466",
+        "event_type": "PlanningEvent",
+        "event_time": "2026-10-16T07:18:00.719356+00:00",
+        "event_source": "task_planner",
+        "planned_action": "rescan",
+        "reason": "new evidence is unresolved",
+        "links": [
+          {
+            "source_id": "evt_c0a9ad664466",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_1"
+          },
+          {
+            "source_id": "evt_c0a9ad664466",
+            "relation": "SELECTS",
+            "target_id": "ins_tile_call_failure_01"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_d4be47f7177f",
+        "event_type": "DetectionEvent",
+        "event_time": "2026-10-16T07:18:00.719559+00:00",
+        "event_source": "yolo_detector",
+        "yolo_confidence": 0.62,
+        "bbox_2d": [
+          10,
+          10,
+          90,
+          70
+        ],
+        "mask_ref": "simulation://tile_call_failure_scene_2/target-mask",
+        "crop_ref": "",
+        "state_before": {
+          "class_name": "mineral_aggregate",
+          "recognition_status": "review_required",
+          "task_status": "processing",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_1"
+        },
+        "recognition_status_after": "review_required",
+        "links": [
+          {
+            "source_id": "evt_d4be47f7177f",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_2"
+          },
+          {
+            "source_id": "evt_d4be47f7177f",
+            "relation": "DETECTED",
+            "target_id": "ins_tile_call_failure_01"
+          },
+          {
+            "source_id": "evt_d4be47f7177f",
+            "relation": "PROPOSED",
+            "target_id": "tile"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_5e63a12e77d2",
+        "event_type": "VLMReviewEvent",
+        "event_time": "2026-10-16T07:18:00.719773+00:00",
+        "event_source": "vlm_service",
+        "protocol_version": "pure_qwen_top1_v3",
+        "model_name": "SIMULATED_RESPONSE_NO_API",
+        "prompt_version": "pure_qwen_top1_v3",
+        "response_valid": true,
+        "top_1_class": "tile",
+        "top_2_class": "unknown",
+        "evidence_for_top_1": [
+          "scripted visible-evidence placeholder"
+        ],
+        "evidence_against_top_1": [],
+        "agreement": "agree",
+        "reason": "top1_agreement",
+        "latency_ms": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "thresholds": {
+          "tp": 0.02,
+          "tr": 0.4,
+          "ta": 0.8
+        },
+        "detection_event_id": "evt_d4be47f7177f",
+        "state_before": {
+          "class_name": "tile",
+          "recognition_status": "review_required",
+          "task_status": "pending",
+          "confirmed_category": null,
+          "scene_id": "tile_call_failure_scene_2"
+        },
+        "state_after": {
+          "class_name": "tile",
+          "recognition_status": "accepted",
+          "task_status": "pending",
+          "confirmed_category": "tile",
+          "scene_id": "tile_call_failure_scene_2"
+        },
+        "links": [
+          {
+            "source_id": "evt_5e63a12e77d2",
+            "relation": "REVIEWS",
+            "target_id": "ins_tile_call_failure_01"
+          },
+          {
+            "source_id": "evt_5e63a12e77d2",
+            "relation": "CHECKS_AGAINST",
+            "target_id": "tile"
+          },
+          {
+            "source_id": "evt_5e63a12e77d2",
+            "relation": "IN_SCENE",
+            "target_id": "tile_call_failure_scene_2"
+          }
+        ]
+      },
+      {
+        "event_id": "evt_0e055b993bd1",
+        "event_type": "SceneTransitionEvent",
+        "event_time": "2026-10-16T07:18:00.720031+00:00",
+        "event_source": "scene_comparator",
+        "transition_type": "manual_removal",
+        "observed_outcome": "removed",
+        "matching_method": "manual_correspondence",
+        "change_summary": {
+          "evidence_kind": "SIMULATED_STATE_SEQUENCE_NOT_REAL_IMAGES"
+        },
+        "links": [
+          {
+            "source_id": "evt_0e055b993bd1",
+            "relation": "FROM_SCENE",
+            "target_id": "tile_call_failure_scene_2"
+          },
+          {
+            "source_id": "evt_0e055b993bd1",
+            "relation": "TO_SCENE",
+            "target_id": "tile_call_failure_scene_3"
+          },
+          {
+            "source_id": "evt_0e055b993bd1",
+            "relation": "UPDATES",
+            "target_id": "ins_tile_call_failure_01"
+          }
+        ]
+      }
+    ],
+    "graph": {
+      "categories": {
+        "mineral_aggregate": {
+          "category_name": "mineral_aggregate",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "rough",
+              "granular"
+            ],
+            "edge_shape": [
+              "irregular",
+              "angular",
+              "regular"
+            ],
+            "shape_hint": [
+              "irregular_fragment",
+              "block_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [
+              "fibrous",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn"
+            ],
+            "shape_hint": [
+              "film_like"
+            ]
+          }
+        },
+        "tile": {
+          "category_name": "tile",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "medium",
+              "low"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "angular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "shard_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "wood": {
+          "category_name": "wood",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low",
+              "medium"
+            ],
+            "surface_texture": [
+              "fibrous",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "rod_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "gypsum_board": {
+          "category_name": "gypsum_board",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "smooth",
+              "layered"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "foam": {
+          "category_name": "foam",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "porous"
+            ],
+            "edge_shape": [
+              "irregular",
+              "rounded"
+            ],
+            "shape_hint": [
+              "block_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "metal": {
+          "category_name": "metal",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "soft_plastic": {
+          "category_name": "soft_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [
+              "smooth",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn",
+              "irregular"
+            ],
+            "shape_hint": [
+              "film_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "hard_plastic": {
+          "category_name": "hard_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "regular",
+              "rounded",
+              "irregular"
+            ],
+            "shape_hint": [
+              "block_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "paperboard": {
+          "category_name": "paperboard",
+          "risk_level": "low",
+          "fragility": "medium",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "layered",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "slab_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "glass": {
+          "category_name": "glass",
+          "risk_level": "high",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "transparent",
+              "translucent"
+            ],
+            "glossiness": [
+              "high"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "irregular"
+            ],
+            "shape_hint": [
+              "shard_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        }
+      },
+      "scenes": {
+        "tile_call_failure_scene_0": {
+          "scene_id": "tile_call_failure_scene_0",
+          "captured_at": "2026-10-16T07:18:00.718610+00:00",
+          "rgb_ref": "simulation://tile_call_failure_scene_0/rgb",
+          "depth_ref": ""
+        },
+        "tile_call_failure_scene_1": {
+          "scene_id": "tile_call_failure_scene_1",
+          "captured_at": "2026-10-16T07:18:00.718973+00:00",
+          "rgb_ref": "simulation://tile_call_failure_scene_1/rgb",
+          "depth_ref": ""
+        },
+        "tile_call_failure_scene_2": {
+          "scene_id": "tile_call_failure_scene_2",
+          "captured_at": "2026-10-16T07:18:00.719511+00:00",
+          "rgb_ref": "simulation://tile_call_failure_scene_2/rgb",
+          "depth_ref": ""
+        },
+        "tile_call_failure_scene_3": {
+          "scene_id": "tile_call_failure_scene_3",
+          "captured_at": "2026-10-16T07:18:00.720012+00:00",
+          "rgb_ref": "",
+          "depth_ref": ""
+        }
+      },
+      "instances": {
+        "ins_tile_call_failure_01": {
+          "instance_id": "ins_tile_call_failure_01",
+          "yolo_confidence": 0.62,
+          "recognition_status": "accepted",
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://tile_call_failure_scene_2/target-mask",
+          "crop_ref": "",
+          "center_xyz_camera": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "depth_valid_ratio": 0.0,
+          "observed_extent_3d": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occlusion_state": "unknown",
+          "vlm_consistency": "agree",
+          "current_handling_policy": "human_confirmation_required",
+          "task_status": "completed",
+          "attempt_count": 0
+        }
+      },
+      "unknown_samples": {},
+      "unknown_clusters": {},
+      "edges": [
+        {
+          "source_id": "tile_call_failure_scene_0",
+          "relation": "CONTAINS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_301e4376ce96",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_0"
+        },
+        {
+          "source_id": "evt_301e4376ce96",
+          "relation": "DETECTED",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_301e4376ce96",
+          "relation": "PROPOSED",
+          "target_id": "tile"
+        },
+        {
+          "source_id": "evt_5b9149ba5353",
+          "relation": "REVIEWS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_5b9149ba5353",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "tile"
+        },
+        {
+          "source_id": "evt_5b9149ba5353",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_0"
+        },
+        {
+          "source_id": "tile_call_failure_scene_1",
+          "relation": "CONTAINS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_150681d976d4",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_1"
+        },
+        {
+          "source_id": "evt_150681d976d4",
+          "relation": "DETECTED",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_150681d976d4",
+          "relation": "PROPOSED",
+          "target_id": "mineral_aggregate"
+        },
+        {
+          "source_id": "evt_54e3a53635f4",
+          "relation": "REVIEWS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_54e3a53635f4",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "mineral_aggregate"
+        },
+        {
+          "source_id": "evt_54e3a53635f4",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_1"
+        },
+        {
+          "source_id": "evt_c0a9ad664466",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_1"
+        },
+        {
+          "source_id": "evt_c0a9ad664466",
+          "relation": "SELECTS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "tile_call_failure_scene_2",
+          "relation": "CONTAINS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "ins_tile_call_failure_01",
+          "relation": "CANDIDATE_OF",
+          "target_id": "tile"
+        },
+        {
+          "source_id": "evt_d4be47f7177f",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_2"
+        },
+        {
+          "source_id": "evt_d4be47f7177f",
+          "relation": "DETECTED",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_d4be47f7177f",
+          "relation": "PROPOSED",
+          "target_id": "tile"
+        },
+        {
+          "source_id": "ins_tile_call_failure_01",
+          "relation": "CONFIRMED_AS",
+          "target_id": "tile"
+        },
+        {
+          "source_id": "evt_5e63a12e77d2",
+          "relation": "REVIEWS",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "evt_5e63a12e77d2",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "tile"
+        },
+        {
+          "source_id": "evt_5e63a12e77d2",
+          "relation": "IN_SCENE",
+          "target_id": "tile_call_failure_scene_2"
+        },
+        {
+          "source_id": "evt_0e055b993bd1",
+          "relation": "FROM_SCENE",
+          "target_id": "tile_call_failure_scene_2"
+        },
+        {
+          "source_id": "evt_0e055b993bd1",
+          "relation": "TO_SCENE",
+          "target_id": "tile_call_failure_scene_3"
+        },
+        {
+          "source_id": "evt_0e055b993bd1",
+          "relation": "UPDATES",
+          "target_id": "ins_tile_call_failure_01"
+        },
+        {
+          "source_id": "tile_call_failure_scene_2",
+          "relation": "NEXT_SCENE",
+          "target_id": "tile_call_failure_scene_3"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt_301e4376ce96",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.718642+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://tile_call_failure_scene_0/target-mask",
+          "crop_ref": "",
+          "state_before": {},
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_5b9149ba5353",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.718799+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "tile",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_301e4376ce96",
+          "state_before": {
+            "class_name": "tile",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "tile_call_failure_scene_0"
+          },
+          "state_after": {
+            "class_name": "tile",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "tile",
+            "scene_id": "tile_call_failure_scene_0"
+          }
+        },
+        {
+          "event_id": "evt_150681d976d4",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.719022+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://tile_call_failure_scene_1/target-mask",
+          "crop_ref": "",
+          "state_before": {
+            "class_name": "tile",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "tile",
+            "scene_id": "tile_call_failure_scene_0"
+          },
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_54e3a53635f4",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.719187+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": false,
+          "top_1_class": "",
+          "top_2_class": "",
+          "evidence_for_top_1": [],
+          "evidence_against_top_1": [],
+          "agreement": "invalid",
+          "reason": "missing_or_failed_response",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_150681d976d4",
+          "state_before": {
+            "class_name": "mineral_aggregate",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "tile_call_failure_scene_1"
+          },
+          "state_after": {
+            "class_name": "mineral_aggregate",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "tile_call_failure_scene_1"
+          }
+        },
+        {
+          "event_id": "evt_c0a9ad664466",
+          "event_type": "PlanningEvent",
+          "event_time": "2026-10-16T07:18:00.719356+00:00",
+          "event_source": "task_planner",
+          "planned_action": "rescan",
+          "reason": "new evidence is unresolved"
+        },
+        {
+          "event_id": "evt_d4be47f7177f",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-10-16T07:18:00.719559+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://tile_call_failure_scene_2/target-mask",
+          "crop_ref": "",
+          "state_before": {
+            "class_name": "mineral_aggregate",
+            "recognition_status": "review_required",
+            "task_status": "processing",
+            "confirmed_category": null,
+            "scene_id": "tile_call_failure_scene_1"
+          },
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_5e63a12e77d2",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-10-16T07:18:00.719773+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "tile",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_d4be47f7177f",
+          "state_before": {
+            "class_name": "tile",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "tile_call_failure_scene_2"
+          },
+          "state_after": {
+            "class_name": "tile",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "tile",
+            "scene_id": "tile_call_failure_scene_2"
+          }
+        },
+        {
+          "event_id": "evt_0e055b993bd1",
+          "event_type": "SceneTransitionEvent",
+          "event_time": "2026-10-16T07:18:00.720031+00:00",
+          "event_source": "scene_comparator",
+          "transition_type": "manual_removal",
+          "observed_outcome": "removed",
+          "matching_method": "manual_correspondence",
+          "change_summary": {
+            "evidence_kind": "SIMULATED_STATE_SEQUENCE_NOT_REAL_IMAGES"
+          }
+        }
+      ]
+    },
+    "checks": {
+      "same_identity": true,
+      "current_states_equal": true,
+      "old_confirmation_evidence_retained": true,
+      "physical_attempts": 0,
+      "no_integrity_errors": true
+    },
+    "query_comparison": [
+      {
+        "query": "current category, recognition and task state",
+        "A": "available",
+        "B": "available"
+      },
+      {
+        "query": "unique current confirmed category",
+        "A": "enforced by nullable scalar field",
+        "B": "enforced by relation and state contract"
+      },
+      {
+        "query": "previous confirmed category and supporting event",
+        "A": "not retained",
+        "B": "available in DetectionEvent.state_before and linked review event"
+      },
+      {
+        "query": "scene and hypothesis to which a VLM response belongs",
+        "A": "only latest source retained",
+        "B": "IN_SCENE, CHECKS_AGAINST and detection_event_id"
+      },
+      {
+        "query": "earlier disagreement versus service failure",
+        "A": "not retained after subsequent update",
+        "B": "agreement and response_valid in historical review"
+      },
+      {
+        "query": "typed graph endpoint/cardinality checks",
+        "A": "not applicable; row model has its own field constraints",
+        "B": "explicit application writer contracts"
+      }
+    ]
+  }
+]

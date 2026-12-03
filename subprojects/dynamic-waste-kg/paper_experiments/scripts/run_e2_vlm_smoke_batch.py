@@ -58,6 +58,7 @@ def main() -> int:
     graph = KnowledgeGraph()
     seed_default_categories(graph)
     rows = []
+    image_latencies = []
 
     for index, image_path in enumerate(images, start=1):
         image_output_dir = output_dir / "images" / f"{index:03d}_{image_path.stem}"
@@ -104,10 +105,11 @@ def main() -> int:
         )
         packet_by_temp_id = {item.temp_id: item for item in packet.detections}
         latency = time.perf_counter() - start
+        image_latencies.append(latency)
         for record in yolo_records:
             temp_id = str(record.get("temp_id", ""))
-            metadata = dict(record.get("metadata", {}))
             detection = packet_by_temp_id.get(temp_id)
+            metadata = dict(detection.metadata) if detection else {}
             rows.append(
                 {
                     "image": str(image_path),
@@ -122,15 +124,18 @@ def main() -> int:
                     "review_error_type": metadata.get("review_error_type", ""),
                     "review_error_message": metadata.get("review_error_message", ""),
                     "latency_seconds": latency,
+                    "actual_vlm_called": metadata.get("actual_vlm_called", False),
+                    "vlm_response_valid": metadata.get("vlm_response_valid", False),
+                    "vlm_latency_seconds": metadata.get("vlm_latency_seconds", 0.0),
                 }
             )
 
     summary = summarize_review_rows(rows)
     summary["image_count"] = len(images)
-    if rows:
-        summary["mean_latency_seconds"] = sum(float(row["latency_seconds"]) for row in rows) / len(rows)
-    else:
-        summary["mean_latency_seconds"] = 0.0
+    summary["mean_latency_seconds"] = sum(image_latencies) / len(image_latencies) if image_latencies else 0.0
+    called_rows = [row for row in rows if row["actual_vlm_called"]]
+    summary["mean_vlm_latency_seconds"] = sum(float(row["vlm_latency_seconds"]) for row in called_rows) / len(called_rows) if called_rows else 0.0
+    summary["latency_scope"] = "mean_latency_seconds: per-image pipeline including configured delay; mean_vlm_latency_seconds: reviewer invocation including failures, excluding pipeline delay"
     write_batch_outputs(output_dir, rows, summary)
     (output_dir / "graph_snapshot.json").write_text(
         json.dumps(graph_to_json_snapshot(graph), ensure_ascii=False, indent=2),

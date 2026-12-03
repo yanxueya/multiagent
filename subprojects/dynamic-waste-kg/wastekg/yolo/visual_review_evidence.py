@@ -53,6 +53,8 @@ def attach_visual_evidence_to_records(
         metadata["visual_evidence"] = evidence_dict
         record["metadata"] = metadata
         record["visual_evidence"] = evidence_dict
+        record["crop_ref"] = str(evidence.crop_image)
+        record["mask_ref"] = str(evidence.mask_overlay_image)
         enriched_records.append(record)
     return enriched_records
 

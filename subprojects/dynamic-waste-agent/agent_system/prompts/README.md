@@ -13,7 +13,7 @@ prompts/
     kg_writer.md           # 确定性 KG 写入契约，不调用 LLM
     human_review_interrupt.md  # interrupt/Command(resume) 契约
   modules/
-    vlm_reviewer.md        # 六项视觉属性一致性复核
+    vlm_reviewer.md        # 七项属性与可靠性；支持/冲突/证据不足分离
 ```
 
 当前图只有：

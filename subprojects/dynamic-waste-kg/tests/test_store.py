@@ -45,6 +45,71 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(set(graph.instances), {"glass_01", "glass_02"})
         self.assertFalse(any(edge.relation == "NEAR" for edge in graph.edges.values()))
 
+    def test_repeated_frame_local_id_does_not_merge_different_scenes(self) -> None:
+        graph = KnowledgeGraph()
+        graph.register_category(CategorySpec(name="glass"))
+
+        first = graph.apply_observation(
+            Observation(
+                frame_id="f4",
+                source="yolo",
+                objects=[DetectedObject("det_001", "glass", 0.95)],
+            )
+        )
+        second = graph.apply_observation(
+            Observation(
+                frame_id="f5",
+                source="yolo",
+                objects=[DetectedObject("det_001", "glass", 0.81)],
+            )
+        )
+
+        self.assertEqual(first["created_instances"], ["glass_01"])
+        self.assertEqual(second["created_instances"], ["glass_02"])
+        self.assertEqual(set(graph.instances), {"glass_01", "glass_02"})
+
+    def test_explicit_stable_track_updates_latest_confidence_and_preserves_events(self) -> None:
+        graph = KnowledgeGraph()
+        graph.register_category(CategorySpec(name="glass"))
+
+        graph.apply_observation(
+            Observation(
+                frame_id="f6",
+                source="tracker",
+                objects=[
+                    DetectedObject(
+                        "det_001",
+                        "glass",
+                        0.95,
+                        stable_track_id="glass_track",
+                    )
+                ],
+            )
+        )
+        summary = graph.apply_observation(
+            Observation(
+                frame_id="f7",
+                source="tracker",
+                objects=[
+                    DetectedObject(
+                        "det_004",
+                        "glass",
+                        0.81,
+                        stable_track_id="glass_track",
+                    )
+                ],
+            )
+        )
+
+        self.assertEqual(summary["updated_instances"], ["glass_01"])
+        self.assertAlmostEqual(graph.instances["glass_01"].yolo_confidence, 0.81)
+        detection_confidences = [
+            event.attributes["yolo_confidence"]
+            for event in graph.events
+            if event.event_type == "DetectionEvent"
+        ]
+        self.assertEqual(detection_confidences, [0.95, 0.81])
+
 
 if __name__ == "__main__":
     unittest.main()

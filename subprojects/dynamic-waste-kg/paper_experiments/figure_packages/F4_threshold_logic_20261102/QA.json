@@ -1,0 +1,11 @@
+{
+  "numeric_checks": "Verified public/lab threshold CSV and joint calibration grid",
+  "visual_checks": "Preview inspected; annotation positions revised",
+  "new_api_calls": 0,
+  "source_word_modified": false,
+  "formats": [
+    "PNG400dpi",
+    "SVG",
+    "PDF"
+  ]
+}

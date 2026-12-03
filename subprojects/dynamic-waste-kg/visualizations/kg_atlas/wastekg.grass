@@ -1,0 +1,96 @@
+node {
+  diameter: 74px;
+  color: #CFD8E3;
+  border-color: #8CA0B4;
+  border-width: 2px;
+  text-color-internal: #243D52;
+  font-size: 12px;
+  caption: '<id>';
+}
+relationship {
+  color: #9AAABD;
+  shaft-width: 1.5px;
+  font-size: 10px;
+  text-color-external: #52677D;
+  text-color-internal: #FFFFFF;
+  caption: '<type>';
+}
+node.WasteCategory {
+  color: #F8BE8F;
+  border-color: #D98B4E;
+  diameter: 88px;
+  caption: '{category_name}';
+}
+node.Scene {
+  color: #99CCE4;
+  border-color: #428DAE;
+  diameter: 85px;
+  caption: '{scene_id}';
+}
+node.ObjectInstance {
+  color: #98CCAD;
+  border-color: #468E67;
+  diameter: 88px;
+  caption: '{instance_id}';
+}
+node.Event {
+  color: #B6A0D1;
+  border-color: #7D61A4;
+  diameter: 90px;
+  caption: '{event_type}';
+}
+node.UnknownSample {
+  color: #F4D77D;
+  caption: '{sample_id}';
+}
+node.UnknownCluster {
+  color: #EAB77E;
+  caption: '{cluster_id}';
+}
+node.KGSchemaDefinition {
+  color: #F1EDF7;
+  border-color: #AE9AC8;
+  caption: '{display_name}';
+}
+node.EventTypeDefinition {
+  color: #E2D9EF;
+  border-color: #AD94C9;
+  diameter: 108px;
+  caption: '{display_name}';
+}
+node.ActionTypeDefinition {
+  color: #FCE6BD;
+  border-color: #D0AB64;
+  diameter: 96px;
+  caption: '{display_name}';
+}
+node.EntityTypeDefinition {
+  color: #DCECF3;
+  border-color: #88ADBF;
+  diameter: 102px;
+  caption: '{display_name}';
+}
+relationship.SCHEMA_TARGET {
+  color: #B3A1C9;
+  caption: '{relation_name}';
+}
+relationship.SCHEMA_ACTION {
+  color: #C7AE7F;
+  caption: '{relation_name}';
+}
+relationship.SCHEMA_INSTANCE_OF {
+  color: #98A7BB;
+  caption: 'instance of';
+}
+relationship.SCHEMA_CATEGORY {
+  color: #D2B096;
+  caption: 'category member';
+}
+node.DetectionEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.VLMReviewEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.DepthUpdateEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.HumanReviewEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.PlanningEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.ExecutionEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.SceneTransitionEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }
+node.KnowledgeEvolutionEvent { color: #B6A0D1; border-color: #7D61A4; diameter: 90px; caption: '{event_type}'; }

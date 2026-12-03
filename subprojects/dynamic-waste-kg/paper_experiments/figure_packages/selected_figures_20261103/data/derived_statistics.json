@@ -1,0 +1,153 @@
+{
+  "images": 60,
+  "whole_seconds_sum": 2208.168647199971,
+  "target_seconds_sum": 1155.1137695999496,
+  "whole_median": 19.34502280000015,
+  "target_median": 7.526551299990388,
+  "target_faster_images": 57,
+  "no_target_call_images": 26,
+  "input_k_per_image": [
+    1.5336666666666667,
+    5.607283333333333
+  ],
+  "output_k_per_image": [
+    2.1296833333333334,
+    0.5317833333333334
+  ],
+  "usage_recorded": [
+    60,
+    220
+  ],
+  "error_counts": {
+    "unmatched": [
+      144,
+      554,
+      83,
+      100,
+      29
+    ],
+    "wrong_class": [
+      50,
+      74,
+      36,
+      103,
+      15
+    ]
+  },
+  "graph_relations_checked": [
+    [
+      0,
+      "Scene 0",
+      "CONTAINS",
+      "O1"
+    ],
+    [
+      0,
+      "D0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      0,
+      "D0",
+      "DETECTED",
+      "O1"
+    ],
+    [
+      0,
+      "D0",
+      "PROPOSED",
+      "wood"
+    ],
+    [
+      0,
+      "O1",
+      "CANDIDATE_OF",
+      "wood"
+    ],
+    [
+      1,
+      "Scene 0",
+      "CONTAINS",
+      "O1"
+    ],
+    [
+      1,
+      "D0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      1,
+      "D0",
+      "DETECTED",
+      "O1"
+    ],
+    [
+      1,
+      "D0",
+      "PROPOSED",
+      "wood"
+    ],
+    [
+      1,
+      "O1",
+      "CONFIRMED_AS",
+      "wood"
+    ],
+    [
+      1,
+      "R0",
+      "REVIEWS",
+      "O1"
+    ],
+    [
+      1,
+      "R0",
+      "CHECKS_AGAINST",
+      "wood"
+    ],
+    [
+      1,
+      "R0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      2,
+      "Scene 0",
+      "NEXT_SCENE",
+      "Scene 1"
+    ],
+    [
+      2,
+      "Scene 0",
+      "CONTAINS",
+      "O1"
+    ],
+    [
+      2,
+      "O1",
+      "CONFIRMED_AS",
+      "wood"
+    ],
+    [
+      2,
+      "T01",
+      "FROM_SCENE",
+      "Scene 0"
+    ],
+    [
+      2,
+      "T01",
+      "TO_SCENE",
+      "Scene 1"
+    ],
+    [
+      2,
+      "T01",
+      "UPDATES",
+      "O1"
+    ]
+  ]
+}

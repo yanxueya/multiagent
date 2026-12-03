@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="463.68pt" height="349.92pt" viewBox="0 0 463.68 349.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-30T13:11:03.515830</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 349.92 
+L 463.68 349.92 
+L 463.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.6208 121.07232 
+L 434.0592 121.07232 
+Q 440.7552 121.07232 440.7552 116.08272 
+L 440.7552 57.53808 
+Q 440.7552 52.54848 434.0592 52.54848 
+L 29.6208 52.54848 
+Q 22.9248 52.54848 22.9248 57.53808 
+L 22.9248 116.08272 
+Q 22.9248 121.07232 29.6208 121.07232 
+z
+" clip-path="url(#pfdf5244bd9)" style="fill: #e5f1e9; stroke: #7ba986; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 29.6208 214.21152 
+L 434.0592 214.21152 
+Q 440.7552 214.21152 440.7552 209.22192 
+L 440.7552 150.67728 
+Q 440.7552 145.68768 434.0592 145.68768 
+L 29.6208 145.68768 
+Q 22.9248 145.68768 22.9248 150.67728 
+L 22.9248 209.22192 
+Q 22.9248 214.21152 29.6208 214.21152 
+z
+" clip-path="url(#pfdf5244bd9)" style="fill: #e8f1f7; stroke: #7da7be; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 29.6208 307.35072 
+L 434.0592 307.35072 
+Q 440.7552 307.35072 440.7552 302.36112 
+L 440.7552 243.81648 
+Q 440.7552 238.82688 434.0592 238.82688 
+L 29.6208 238.82688 
+Q 22.9248 238.82688 22.9248 243.81648 
+L 22.9248 302.36112 
+Q 22.9248 307.35072 29.6208 307.35072 
+z
+" clip-path="url(#pfdf5244bd9)" style="fill: #efeaf7; stroke: #9b8ab6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 231.84 122.072189 
+Q 231.84 133.379876 231.84 143.345922 
+" clip-path="url(#pfdf5244bd9)" style="fill: none; stroke: #617d8b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 234.24 138.545922 
+L 231.84 143.345922 
+L 229.44 138.545922 
+z
+" clip-path="url(#pfdf5244bd9)" style="fill: #617d8b; stroke: #617d8b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 231.84 215.211389 
+Q 231.84 226.519076 231.84 236.485122 
+" clip-path="url(#pfdf5244bd9)" style="fill: none; stroke: #617d8b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 234.24 231.685122 
+L 231.84 236.485122 
+L 229.44 231.685122 
+z
+" clip-path="url(#pfdf5244bd9)" style="fill: #617d8b; stroke: #617d8b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364e" x="26.496" y="31.155681" transform="rotate(-0 26.496 31.155681)">三层知识图谱：类别先验、实例状态与来源事件</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.7px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #596f7b" x="26.496" y="46.8936" transform="rotate(-0 26.496 46.8936)">节点和关系为模式图；图中不表示当前案例发生过VLM复核或机器人抓取。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #203849" x="35.424" y="78.540825" transform="rotate(-0 35.424 78.540825)">长期知识层  WasteCategory × 10</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #596f7b" x="35.424" y="90.691827" transform="rotate(-0 35.424 90.691827)">类别先验由人工设定，可查询，不等于当前实例的观测值。</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #203849" x="39.888" y="106.7688" transform="rotate(-0 39.888 106.7688)">category_name     risk_level     fragility     graspability_prior     default_handling_policy</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #203849" x="35.424" y="171.691275" transform="rotate(-0 35.424 171.691275)">短期场景层  Scene → ObjectInstance → WasteCategory</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #596f7b" x="35.424" y="183.838715" transform="rotate(-0 35.424 183.838715)">CONTAINS 连接图像与实例；CANDIDATE_OF 记录YOLO假设；确认后增加 CONFIRMED_AS。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #203849" x="39.888" y="199.908" transform="rotate(-0 39.888 199.908)">YOLO置信度 · 二维框/掩膜引用 · recognition_status · task_status · 当前处理边界</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #203849" x="35.424" y="264.841725" transform="rotate(-0 35.424 264.841725)">追加式事件层  Event → Scene / ObjectInstance</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #596f7b" x="35.424" y="276.953571" transform="rotate(-0 35.424 276.953571)">DetectionEvent 记录检测；VLMReviewEvent 仅在实际调用时产生；SceneTransitionEvent 记录重观测。</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #203849" x="39.888" y="293.0472" transform="rotate(-0 39.888 293.0472)">事件时间 · 来源 · 版本/阈值 · 关联对象 · 原始图像/掩膜证据引用</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #596f7b" x="231.84" y="129.05568" transform="rotate(-0 231.84 129.05568)">类别查询</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #596f7b" x="231.84" y="222.19488" transform="rotate(-0 231.84 222.19488)">状态来源</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfdf5244bd9">
+   <rect x="8.64" y="8.64" width="446.4" height="332.64"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -11,14 +11,14 @@ YOLO、深度、点云、遮挡和三维距离由确定性程序计算。你负�
 ```text
 proposal_threshold = 0.05
 review_threshold = 0.30
-accept_threshold = 0.75
+accept_threshold = 0.85
 ```
 
 - `confidence < 0.05`：丢弃，不创建 ObjectInstance。
 - `0.05 <= confidence < 0.30`：保留候选关系，设置 `recognition_status=review_required`、`current_handling_policy=human_review_required`，不自动创建 UnknownSample。
-- `0.30 <= confidence < 0.75`：调用 VLM。
-- `confidence >= 0.75` 且类别策略为 `threshold_based`：可设置 `accepted`。
-- `vlm_review_policy=always`：无论 YOLO 置信度多高都必须调用 VLM。
+- `0.30 <= confidence < 0.85`：调用 VLM。
+- `confidence >= 0.85` 且非强制复核类：可设置 `accepted`，仍须执行资格门控。
+- `vlm_review_policy=always`：达到 0.30 后，即使高置信度也调用 VLM；0.05–0.30 仍走人工。
 
 每个候选必须保留：
 
@@ -35,7 +35,9 @@ YOLO 候选类别不是最终真值。
 
 ## VLM 规则
 
-VLM 只能抽取长期知识 `visual_prototype` 定义的六项：
+完整机制为属性提取、程序读取 KG 原型做一致性校验、记录识别状态。KG 提供知识与状态载体，不替代程序裁决。本机制保留 YOLO 类别，主要验证错误拦截与接受质量；必须同时报告接受覆盖率，不能把拒答称为分类纠正。
+
+VLM 提取以下七项标准化视觉属性及可观察程度；KG 原型未定义的维度不参与匹配分数：
 
 ```text
 dominant_color
@@ -44,12 +46,15 @@ glossiness
 surface_texture
 edge_fracture
 shape_form
+contamination_hint
 ```
 
-- `support`：视觉证据支持 YOLO 假设，可更新为 `accepted`。
-- `conflict`：包括证据冲突、证据不足、图像质量差或多种解释无法区分；更新为 `unknown` 和 `robot_forbidden`。
+- 程序裁决 `support` 且融合分数达到 0.55，才更新为 `accepted`；分数不足为 `review_required`。
+- `conflict`：明确证据冲突；更新为 `unknown` 和 `robot_forbidden`。
+- `insufficient`：证据不足、图像质量差或多种解释无法区分；更新为 `review_required`，不等于 unknown。
 - VLM 不得创造类别、修改任务顺序、判断真实重量/硬度/化学污染/石棉或生成抓取动作。
-- 六项视觉属性写入 VLMReviewEvent，不写入 ObjectInstance。
+- 七项视觉属性与调用记录写入事件或实验记录，不直接增加 ObjectInstance 属性。
+- 本文描述在线受控运行。整图直接 VLM、固定候选 VLM 分类属于离线基线，输出不直接写入 KG 或授予动作资格。参见 `dynamic-waste-kg/docs/vlm_system_logic_zh.md`。
 
 ## D435i 与关系规则
 

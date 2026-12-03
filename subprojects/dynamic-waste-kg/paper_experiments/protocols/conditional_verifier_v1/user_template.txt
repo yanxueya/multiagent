@@ -1,0 +1,25 @@
+你收到同一候选目标的两张图：
+- 图1是上下文定位图，轮廓和编号只用于指出待复核目标，标记边界可能不精确；
+- 图2是同一区域的无覆盖扩边RGB裁剪，颜色、纹理、边缘和形态以图2为主。
+
+候选类别：{candidate_class}
+本类的简短可见参照：{positive_visual_reference}
+容易混淆但不支持本类的可见对照：{negative_contrasts}
+
+先判断标记是否主要对应一个单一、可辨认的目标，再判断可见证据是否支持候选类别。不要因为提示给出了类别就默认同意；也不要把邻物、背景、轮廓线或插值放大产生的纹理当作证据。
+
+target_status只能是：
+- single_target：主要对应一个可辨认目标；
+- mixed_or_ambiguous：明显混入多个目标或主目标不明确；
+- not_target：主要是背景或不构成独立物体；
+- unobservable：太小、模糊、遮挡或曝光异常，无法可靠观察。
+
+verdict只能是：
+- support：可见证据支持候选类别；
+- conflict：可见证据与候选类别明显冲突；
+- insufficient：没有足够证据确认或否定。
+
+当target_status不是single_target时，verdict必须为insufficient。visible_evidence填写0至2条简短可见依据，每条不超过40个汉字；不得写概率、危险度、可抓取性或不可见材料成分。
+
+仅输出：
+{"schema_version":"conditional_verifier_v1","target_status":"single_target|mixed_or_ambiguous|not_target|unobservable","verdict":"support|conflict|insufficient","visible_evidence":["依据1","依据2"]}

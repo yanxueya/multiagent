@@ -1,0 +1,11 @@
+{
+  "version": "signed_attributes_v2",
+  "status": "current_five_field_candidate",
+  "created_on": "2026-09-10",
+  "system_file": "attribute_system_signed_v2.txt",
+  "system_sha256": "1c8e12cc736db7d5c8479c04c3ddbb4a767c92780865830d962245b93aaae04a",
+  "user_file": "attribute_user_signed_v2.txt",
+  "user_sha256": "48d3cf28d72d47021133b5d2901bb79bcbe20ba479fa6164f54c6d7bd7f94273",
+  "fields": ["transparency", "glossiness", "surface_texture", "edge_shape", "shape_hint"],
+  "remote_calls_performed": false
+}

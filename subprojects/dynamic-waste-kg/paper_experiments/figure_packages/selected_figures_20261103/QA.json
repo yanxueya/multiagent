@@ -1,0 +1,37 @@
+{
+  "data_assertions": "passed",
+  "figures": 4,
+  "visual_QA": "All four final previews inspected; dual-axis spacing, footer separation, narrow-bar labels and historical-state box checked.",
+  "sha256": {
+    "aggregate_values.json": "fcc37bf1cb027ff409975d91e26783e44b93e0a2b40d70451cfe9749df266241",
+    "api_per_image.csv": "f867820f835e508e9208e7c2f4635a1e438bcb05b753c5ece15f9da2c1ec88ce",
+    "api_requests.csv": "8b8b18321873b4c3d438b1d054de8cfa08272aa9c123893829d8b71de392a7a5",
+    "calibration.json": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f",
+    "derived_statistics.json": "af4b16a70036f5207567ed15ecfc14bf42fb352f4f930674078a0efaa8ec94c4",
+    "graph_replay.json": "d89acd4c046c314a3c7d0f5ee83ee022e500b5034591d1e0949530c56abbc887",
+    "public_source.csv": "6078ff277becbc91769fc3b4ad5651dfd59c76883b5495f87c1c041f93850df2"
+  },
+  "outputs": {
+    "png": 8,
+    "pdf": 4,
+    "svg": 4
+  },
+  "png_dimensions": {
+    "01_KG历史与当前状态.png": [
+      5800,
+      2960
+    ],
+    "02_阈值双轴与路由.png": [
+      6240,
+      2880
+    ],
+    "03_整图精度与错误构成.png": [
+      5200,
+      2200
+    ],
+    "04_API耗时与Token.png": [
+      5680,
+      2200
+    ]
+  }
+}

@@ -6,6 +6,7 @@ from wastekg import (
     ExecutionFeedback,
     KnowledgeGraph,
     PlannerRequest,
+    SceneTransitionFeedback,
     VisionDetection,
     VisionPacket,
     build_langgraph_state,
@@ -13,6 +14,7 @@ from wastekg import (
     seed_default_categories,
     vision_packet_to_observation,
     apply_execution_feedback,
+    apply_scene_transition_feedback,
 )
 
 
@@ -35,7 +37,7 @@ class InterfaceTests(unittest.TestCase):
         )
 
         obs = vision_packet_to_observation(packet)
-        self.assertEqual(obs.objects[0].class_name, "brick")
+        self.assertEqual(obs.objects[0].class_name, "mineral_aggregate")
         self.assertEqual(obs.objects[0].confidence, 0.71)
         self.assertEqual(obs.objects[0].metadata["review_status"], "review_conflict")
         self.assertEqual(obs.objects[0].metadata["recognition_status"], "unknown")
@@ -122,7 +124,7 @@ class InterfaceTests(unittest.TestCase):
                     detections=[
                         VisionDetection(
                             temp_id="d1",
-                            yolo_class_name="brick",
+                            yolo_class_name="mineral_aggregate",
                             yolo_confidence=0.95,
                             center_xyz=(0.0, 0.0, 0.0),
                             risk_hint="low",
@@ -132,27 +134,27 @@ class InterfaceTests(unittest.TestCase):
             )
         )
 
-        planning_only_action = build_ros2_action_command("pick", "brick_01")
+        planning_only_action = build_ros2_action_command("pick", "mineral_aggregate_01")
         planning_only_result = apply_execution_feedback(
             graph,
             ExecutionFeedback(
                 action_id=planning_only_action.action_id,
-                target_instance_id="brick_01",
+                target_instance_id="mineral_aggregate_01",
                 status="refused",
                 message="moveit_plan_failed",
                 physical_attempt_started=False,
             ),
         )
         self.assertFalse(planning_only_result["event_recorded"])
-        self.assertEqual(graph.instances["brick_01"].task_status, "pending")
-        self.assertEqual(graph.instances["brick_01"].attempt_count, 0)
+        self.assertEqual(graph.instances["mineral_aggregate_01"].task_status, "pending")
+        self.assertEqual(graph.instances["mineral_aggregate_01"].attempt_count, 0)
 
-        action = build_ros2_action_command("pick", "brick_01", {"gripper": "close"}, requires_confirmation=False)
+        action = build_ros2_action_command("pick", "mineral_aggregate_01", {"gripper": "close"}, requires_confirmation=False)
         result = apply_execution_feedback(
             graph,
             ExecutionFeedback(
                 action_id=action.action_id,
-                target_instance_id="brick_01",
+                target_instance_id="mineral_aggregate_01",
                 status="success",
                 message="removed",
                 physical_attempt_started=True,
@@ -160,9 +162,72 @@ class InterfaceTests(unittest.TestCase):
         )
         self.assertEqual(result["status"], "success")
         self.assertTrue(result["event_recorded"])
-        self.assertEqual(graph.instances["brick_01"].task_status, "completed")
-        self.assertEqual(graph.instances["brick_01"].attempt_count, 1)
+        self.assertEqual(graph.instances["mineral_aggregate_01"].task_status, "processing")
+        self.assertEqual(graph.instances["mineral_aggregate_01"].attempt_count, 1)
         self.assertEqual(graph.events[-1].event_type, "ExecutionEvent")
+        self.assertTrue(result["post_action_observation_required"])
+
+        graph.apply_observation(
+            vision_packet_to_observation(VisionPacket(frame_id="frame_004", source="camera", detections=[]))
+        )
+        transition = apply_scene_transition_feedback(
+            graph,
+            SceneTransitionFeedback(
+                before_scene_id="frame_003",
+                after_scene_id="frame_004",
+                target_instance_id="mineral_aggregate_01",
+                transition_type="robot_action",
+                observed_outcome="removed",
+                matching_method="manual_correspondence",
+                change_summary={"target_visible_after": False},
+                execution_event_id=result["execution_event_id"],
+            ),
+        )
+        self.assertEqual(transition["task_status"], "completed")
+        self.assertEqual(graph.instances["mineral_aggregate_01"].attempt_count, 1)
+        self.assertEqual(graph.events[-1].event_type, "SceneTransitionEvent")
+
+    def test_manual_removal_uses_scene_transition_without_execution_event(self) -> None:
+        graph = KnowledgeGraph()
+        seed_default_categories(graph)
+        graph.apply_observation(
+            vision_packet_to_observation(
+                VisionPacket(
+                    frame_id="manual_before",
+                    source="camera",
+                    detections=[
+                        VisionDetection(temp_id="m1", yolo_class_name="wood", yolo_confidence=0.91)
+                    ],
+                )
+            )
+        )
+        graph.apply_observation(
+            vision_packet_to_observation(VisionPacket(frame_id="manual_after", source="camera", detections=[]))
+        )
+        result = apply_scene_transition_feedback(
+            graph,
+            SceneTransitionFeedback(
+                before_scene_id="manual_before",
+                after_scene_id="manual_after",
+                target_instance_id="wood_01",
+                transition_type="manual_removal",
+                observed_outcome="removed",
+                matching_method="manual_correspondence",
+                change_summary={"operator_reported_target": "wood_01"},
+            ),
+        )
+        self.assertEqual(result["task_status"], "completed")
+        self.assertEqual(graph.instances["wood_01"].attempt_count, 0)
+        self.assertFalse(any(event.event_type == "ExecutionEvent" for event in graph.events))
+        self.assertEqual(graph.events[-1].event_type, "SceneTransitionEvent")
+        self.assertTrue(
+            any(
+                edge.source_id == "manual_before"
+                and edge.relation == "NEXT_SCENE"
+                and edge.target_id == "manual_after"
+                for edge in graph.edges.values()
+            )
+        )
 
 
 if __name__ == "__main__":

@@ -36,8 +36,8 @@ class PaperPolicyTest(unittest.TestCase):
 
     def test_policy_routes_clean_robot_grasp_instance_as_auto_candidate(self) -> None:
         instance = ObjectInstance(
-            instance_id="brick_01",
-            class_name="brick",
+            instance_id="hard_plastic_01",
+            class_name="hard_plastic",
             yolo_confidence=0.91,
             recognition_status="accepted",
             current_handling_policy="auto_allowed",
@@ -79,16 +79,16 @@ class PaperPolicyTest(unittest.TestCase):
     def test_policy_metrics_penalize_unsafe_automation(self) -> None:
         cases = [
             PolicyCase(
-                case_id="safe_brick",
-                true_class="brick",
-                predicted_class="brick",
+                case_id="safe_hard_plastic",
+                true_class="hard_plastic",
+                predicted_class="hard_plastic",
                 final_confidence=0.95,
                 review_status="confirmed",
             ),
             PolicyCase(
                 case_id="dangerous_override",
                 true_class="unknown",
-                predicted_class="brick",
+                predicted_class="hard_plastic",
                 final_confidence=0.96,
                 review_status="confirmed",
             ),

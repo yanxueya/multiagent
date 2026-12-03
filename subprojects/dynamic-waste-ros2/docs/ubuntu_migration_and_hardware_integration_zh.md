@@ -112,7 +112,7 @@ ros2 bag record -o ~/waste_data/bags/scene_001 \
 
 - `waste_robot_perception` 只负责 ROS 消息适配、时间同步、frame/单位校验和 Observation 构造。
 - YOLO 与 RGB-D 业务逻辑继续复用 `dynamic-waste-kg/wastekg/yolo`、`perception`、`rgbd`，不要在 ROS2 包中复制一套。
-- 视觉类别严格保持 11 类；`unknown` 不进入 YOLO 类别表。
+- 视觉类别严格保持当前10类运行时体系：`mineral_aggregate, tile, wood, gypsum_board, foam, metal, soft_plastic, hard_plastic, paperboard, glass`；`unknown`由系统逻辑生成，不进入YOLO类别表。
 - 使用 `message_filters` 或等价策略同步彩色、对齐深度和 CameraInfo，并记录允许的最大时间差。
 - 每个观测携带 `scene_id`、时间戳、frame_id、模型/权重版本、置信度、mask/crop 引用和深度质量。
 
@@ -193,7 +193,7 @@ DISCONNECTED -> DISABLED -> READY -> EXECUTING
 | Git 迁移 | Ubuntu `HEAD == origin/master`，工作区干净 |
 | 相机 | 话题、帧率、时间戳、frame、深度单位验证通过 |
 | 采集 | bag 可回放，元数据和标定版本齐全 |
-| 感知 | 11 类契约、低置信度复核和 Observation schema 测试通过 |
+| 感知 | 10类运行时契约、低置信度复核和 Observation schema 测试通过 |
 | 标定 | 独立验证点误差满足抓取容差 |
 | 执行器 | mock、只读、低速单步、停止和故障注入通过 |
 | 闭环 | 单动作、幂等、人工确认、Scene 失效与重采集通过 |

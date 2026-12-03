@@ -1,0 +1,24 @@
+﻿id,title,manuscript_location,status,figure_stem,script,data_folder,data_files,boundary
+P01,总体框架,图1,最新构图,modules/01_framework/figures/01_选择性复核与知识图谱_原构图_zh,modules/01_framework/build_figures.py,modules/01_framework,assets/before.jpg; assets/after.jpg,机制示意，无定量性能分母
+P02,YOLO候选与三阈值路由,图2,最新构图,modules/01_framework/figures/02_YOLO机制与三阈值_原构图,modules/01_framework/build_figures.py,modules/01_framework,assets/before.jpg,冻结阈值0.02/0.40/0.80；特征和掩膜原型为示意
+P03,知识状态演化与历史节点,图3,最新小历史框,modules/04_selected/figures/01c_KG历史节点缩小版,modules/04_selected/draw_kg_history_compact.py,modules/04_selected,data/graph_replay.json,示意回放；非新增物理执行实验
+P04,三阈值开发依据四联图,图4及阈值小节,当前推荐,modules/02_thresholds/A_三阈值依据四联图,modules/02_thresholds/draw_figures.py,modules/02_thresholds,public_source.csv; calibration.json; plot_data.csv,Tp公开val GT20608；语义开发700/定位有效408
+P04b,组合阈值精度覆盖,图4d放大/备选,备选,modules/02_thresholds/B_组合阈值精度覆盖图,modules/02_thresholds/draw_figures.py,modules/02_thresholds,calibration.json; plot_data.csv,269/282正确接受；覆盖282/408
+P04c,复核下界计数与调用,阈值补充图,补充,modules/02_thresholds/C_复核下界计数与调用对照,modules/02_thresholds/draw_figures.py,modules/02_thresholds,calibration.json; plot_data.csv,条件确认分母与700项调用分母分开
+P04d,双轴阈值与路由条,阈值备选图,备选,modules/04_selected/figures/02_阈值双轴与路由,modules/04_selected/draw_figures.py,modules/04_selected,data/public_source.csv; data/calibration.json,灰线是数量，不是第二种准确率
+P05,Test400风险覆盖与同正确保留,图5,对应当前文内四联风险图,modules/08_risk_retention/figures/test_risk_coverage,modules/08_risk_retention/draw_risk_retention.py,modules/08_risk_retention,data/test400.json,400/定位有效237；接受194；正确122
+P05v,Val400复核分支风险覆盖,补充,开发结果,modules/08_risk_retention/figures/val_risk_coverage,modules/08_risk_retention/draw_risk_retention.py,modules/08_risk_retention,data/val700_analysis.json,原700开发面板的400复核项；非独立test
+P06,同图221候选风险覆盖,图6,当前口径,modules/07_manuscript_support/figures/figD1_same60_risk,modules/07_manuscript_support/make_figures.py,modules/07_manuscript_support,data/same60_candidates.csv,221/定位有效135；固定Mask配对
+P07,同60图五方案精度与错误构成,整图定量对比,最新增强版式,modules/04_selected/figures/03_整图精度与错误构成,modules/04_selected/draw_figures.py,modules/04_selected,data/aggregate_values.json,60图/GT1052；最终输出Box匹配
+P08,I026三方法彩色掩膜及局部放大,图8/三方法案例,最新彩色版,modules/05_color_masks/I026_三方法_彩色掩膜与局部放大,modules/05_color_masks/draw_color_masks.py,modules/05_color_masks,source_records.json; I026_original.png; I026_candidate_audit.csv,既有60图中的机制案例；不独立；不自动改类
+P08b,I045三方法彩色掩膜及局部放大,三方法案例备选,备选,modules/05_color_masks/I045_三方法_彩色掩膜与局部放大,modules/05_color_masks/draw_color_masks.py,modules/05_color_masks,source_records.json; I045_original.png; I045_candidate_audit.csv,冻结真实几何及类别输出
+P08c,两场景三方法彩色总览,三方法总览备选,备选,modules/05_color_masks/两场景三方法_彩色掩膜总览,modules/05_color_masks/draw_color_masks.py,modules/05_color_masks,source_records.json; I026_original.png; I045_original.png,两图来自同一60图实验
+P09,同60图API耗时与Token,图9,最新三面板,modules/04_selected/figures/04_API耗时与Token,modules/04_selected/draw_figures.py,modules/04_selected,data/api_per_image.csv; data/api_requests.csv,60整图请求/221目标请求；1项usage缺失；非端到端延时
+P10,人工移除前后RGB与事件,图10,原稿支持版,modules/07_manuscript_support/figures/fig10_RGB,modules/07_manuscript_support/make_figures.py,modules/07_manuscript_support,original_media/image10.png,真实RGB案例；原图合成中的子图裁出；人工移除非真机
+P11,ABC两域Mask mAP50–95,YOLO训练测试结果,补充结果图,modules/03_quantitative/figures/F3_frontend,modules/03_quantitative/scripts/draw_figures.py,modules/03_quantitative,data/aggregate_values.json,公开test838图；实验室test36图；单次训练结果
+P12,固定候选去向与复核矩阵,VLM作用归因,补充结果图,modules/03_quantitative/figures/F7_fixed_candidate_flow,modules/03_quantitative/scripts/draw_figures.py,modules/03_quantitative,data/aggregate_values.json,1566固定候选/221复核；Mask口径，非最终Box
+P13,事件驱动状态与执行扩展,知识图谱扩展,已校核图3,modules/06_execution_contract/figures/03_事件驱动知识状态与执行扩展,modules/06_execution_contract/draw_mechanisms.py,modules/06_execution_contract,source_audit.json,虚线为后续机器人执行扩展；非真机结果
+P14,KG应用界面,附录/界面,真实截图归档,modules/07_manuscript_support/figures/figB1_interface,modules/07_manuscript_support/make_figures.py,modules/07_manuscript_support,original_media/image12.png,仅重新排版真实截图；不能重建截图内前端控件
+P15,连续状态序列,附录或历史,可简写/不推荐主文强化,modules/07_manuscript_support/figures/fig11_states,modules/07_manuscript_support/make_figures.py,modules/07_manuscript_support,data/knowledge_sequences.json,软件受控序列；不与人工移除或真机实验混合
+P16,代表性目标复核输入,补充案例,原稿支持,modules/07_manuscript_support/figures/fig07_cases,modules/07_manuscript_support/make_figures.py,modules/07_manuscript_support,data/representative_cases.json; data/*_full.jpg; data/*_crop.jpg,真实既有双图输入；非新取样
+P17,知识图谱实体关系与节点属性,知识图谱设计小节，新增展示图,新增代表性子图,modules/09_kg_network/figures/KG_实体关系与三层知识展示,modules/09_kg_network/draw_kg_network.py,modules/09_kg_network,data/graph_snapshot.json,10类别/1场景/1物体/2事件，9关系；图写入器示意快照，不是数据库规模或新增物理实验

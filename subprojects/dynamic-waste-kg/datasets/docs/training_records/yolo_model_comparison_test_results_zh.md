@@ -1,6 +1,6 @@
 # YOLO 实例分割模型对比测试结果说明
 
-> 用途：记录当前 11 类建筑废弃物实例分割模型在正式 test split 上的对比结果，并解释为什么当前小论文推荐使用 YOLO11s-seg 作为主模型。
+> **历史11类模型对比。** 本文记录当时11类test split上的YOLO11n/11s/v9c比较和旧主模型选择，不是当前10类模型C结果。当前结果见[模型C训练与跨域测试](../../../paper_experiments/docs/model_c_full_mixed_results_20260923_zh.md)。
 
 ---
 
@@ -167,4 +167,3 @@ YOLOv9c is the best model.
 ```
 
 原因是这句话忽略了掩膜指标、推理成本和机器人任务状态构建的实际需求。
-

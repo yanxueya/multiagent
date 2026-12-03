@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="519.552pt" height="311.832pt" viewBox="0 0 519.552 311.832" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-03T16:02:36.836184</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 311.832 
+L 519.552 311.832 
+L 519.552 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 142.32273 67.431214 
+L 186.134664 67.431214 
+L 186.134664 52.147479 
+L 142.32273 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 188.931171 67.431214 
+L 232.743105 67.431214 
+L 232.743105 52.147479 
+L 188.931171 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 235.539611 67.431214 
+L 279.351545 67.431214 
+L 279.351545 52.147479 
+L 235.539611 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 282.148051 67.431214 
+L 325.959985 67.431214 
+L 325.959985 52.147479 
+L 282.148051 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 328.756492 67.431214 
+L 372.568426 67.431214 
+L 372.568426 52.147479 
+L 328.756492 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 375.364932 67.431214 
+L 419.176866 67.431214 
+L 419.176866 52.147479 
+L 375.364932 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 421.973372 67.431214 
+L 465.785306 67.431214 
+L 465.785306 52.147479 
+L 421.973372 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 468.581813 67.431214 
+L 512.393747 67.431214 
+L 512.393747 52.147479 
+L 468.581813 52.147479 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 142.32273 87.541393 
+L 186.134664 87.541393 
+L 186.134664 72.257657 
+L 142.32273 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 188.931171 87.541393 
+L 232.743105 87.541393 
+L 232.743105 72.257657 
+L 188.931171 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 235.539611 87.541393 
+L 279.351545 87.541393 
+L 279.351545 72.257657 
+L 235.539611 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 282.148051 87.541393 
+L 325.959985 87.541393 
+L 325.959985 72.257657 
+L 282.148051 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 328.756492 87.541393 
+L 372.568426 87.541393 
+L 372.568426 72.257657 
+L 328.756492 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 375.364932 87.541393 
+L 419.176866 87.541393 
+L 419.176866 72.257657 
+L 375.364932 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 421.973372 87.541393 
+L 465.785306 87.541393 
+L 465.785306 72.257657 
+L 421.973372 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 468.581813 87.541393 
+L 512.393747 87.541393 
+L 512.393747 72.257657 
+L 468.581813 72.257657 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 142.32273 107.651571 
+L 186.134664 107.651571 
+L 186.134664 92.367836 
+L 142.32273 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 188.931171 107.651571 
+L 232.743105 107.651571 
+L 232.743105 92.367836 
+L 188.931171 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 235.539611 107.651571 
+L 279.351545 107.651571 
+L 279.351545 92.367836 
+L 235.539611 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 282.148051 107.651571 
+L 325.959985 107.651571 
+L 325.959985 92.367836 
+L 282.148051 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 328.756492 107.651571 
+L 372.568426 107.651571 
+L 372.568426 92.367836 
+L 328.756492 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eee7f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 375.364932 107.651571 
+L 419.176866 107.651571 
+L 419.176866 92.367836 
+L 375.364932 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 421.973372 107.651571 
+L 465.785306 107.651571 
+L 465.785306 92.367836 
+L 421.973372 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 468.581813 107.651571 
+L 512.393747 107.651571 
+L 512.393747 92.367836 
+L 468.581813 92.367836 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 142.32273 147.871929 
+L 186.134664 147.871929 
+L 186.134664 132.588193 
+L 142.32273 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 188.931171 147.871929 
+L 232.743105 147.871929 
+L 232.743105 132.588193 
+L 188.931171 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 235.539611 147.871929 
+L 279.351545 147.871929 
+L 279.351545 132.588193 
+L 235.539611 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 282.148051 147.871929 
+L 325.959985 147.871929 
+L 325.959985 132.588193 
+L 282.148051 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 328.756492 147.871929 
+L 372.568426 147.871929 
+L 372.568426 132.588193 
+L 328.756492 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 375.364932 147.871929 
+L 419.176866 147.871929 
+L 419.176866 132.588193 
+L 375.364932 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 421.973372 147.871929 
+L 465.785306 147.871929 
+L 465.785306 132.588193 
+L 421.973372 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 468.581813 147.871929 
+L 512.393747 147.871929 
+L 512.393747 132.588193 
+L 468.581813 132.588193 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 142.32273 167.982107 
+L 186.134664 167.982107 
+L 186.134664 152.698371 
+L 142.32273 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 188.931171 167.982107 
+L 232.743105 167.982107 
+L 232.743105 152.698371 
+L 188.931171 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 235.539611 167.982107 
+L 279.351545 167.982107 
+L 279.351545 152.698371 
+L 235.539611 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 282.148051 167.982107 
+L 325.959985 167.982107 
+L 325.959985 152.698371 
+L 282.148051 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 328.756492 167.982107 
+L 372.568426 167.982107 
+L 372.568426 152.698371 
+L 328.756492 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 375.364932 167.982107 
+L 419.176866 167.982107 
+L 419.176866 152.698371 
+L 375.364932 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 421.973372 167.982107 
+L 465.785306 167.982107 
+L 465.785306 152.698371 
+L 421.973372 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 468.581813 167.982107 
+L 512.393747 167.982107 
+L 512.393747 152.698371 
+L 468.581813 152.698371 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 142.32273 188.092286 
+L 186.134664 188.092286 
+L 186.134664 172.80855 
+L 142.32273 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 188.931171 188.092286 
+L 232.743105 188.092286 
+L 232.743105 172.80855 
+L 188.931171 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 235.539611 188.092286 
+L 279.351545 188.092286 
+L 279.351545 172.80855 
+L 235.539611 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 282.148051 188.092286 
+L 325.959985 188.092286 
+L 325.959985 172.80855 
+L 282.148051 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 328.756492 188.092286 
+L 372.568426 188.092286 
+L 372.568426 172.80855 
+L 328.756492 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eee7f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 375.364932 188.092286 
+L 419.176866 188.092286 
+L 419.176866 172.80855 
+L 375.364932 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 421.973372 188.092286 
+L 465.785306 188.092286 
+L 465.785306 172.80855 
+L 421.973372 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 468.581813 188.092286 
+L 512.393747 188.092286 
+L 512.393747 172.80855 
+L 468.581813 172.80855 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 142.32273 228.312643 
+L 186.134664 228.312643 
+L 186.134664 213.028907 
+L 142.32273 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 188.931171 228.312643 
+L 232.743105 228.312643 
+L 232.743105 213.028907 
+L 188.931171 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 235.539611 228.312643 
+L 279.351545 228.312643 
+L 279.351545 213.028907 
+L 235.539611 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 282.148051 228.312643 
+L 325.959985 228.312643 
+L 325.959985 213.028907 
+L 282.148051 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 328.756492 228.312643 
+L 372.568426 228.312643 
+L 372.568426 213.028907 
+L 328.756492 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 375.364932 228.312643 
+L 419.176866 228.312643 
+L 419.176866 213.028907 
+L 375.364932 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 421.973372 228.312643 
+L 465.785306 228.312643 
+L 465.785306 213.028907 
+L 421.973372 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 468.581813 228.312643 
+L 512.393747 228.312643 
+L 512.393747 213.028907 
+L 468.581813 213.028907 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 142.32273 248.422821 
+L 186.134664 248.422821 
+L 186.134664 233.139086 
+L 142.32273 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 188.931171 248.422821 
+L 232.743105 248.422821 
+L 232.743105 233.139086 
+L 188.931171 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 235.539611 248.422821 
+L 279.351545 248.422821 
+L 279.351545 233.139086 
+L 235.539611 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 282.148051 248.422821 
+L 325.959985 248.422821 
+L 325.959985 233.139086 
+L 282.148051 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 328.756492 248.422821 
+L 372.568426 248.422821 
+L 372.568426 233.139086 
+L 328.756492 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 375.364932 248.422821 
+L 419.176866 248.422821 
+L 419.176866 233.139086 
+L 375.364932 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 421.973372 248.422821 
+L 465.785306 248.422821 
+L 465.785306 233.139086 
+L 421.973372 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 468.581813 248.422821 
+L 512.393747 248.422821 
+L 512.393747 233.139086 
+L 468.581813 233.139086 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 142.32273 268.533 
+L 186.134664 268.533 
+L 186.134664 253.249264 
+L 142.32273 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 188.931171 268.533 
+L 232.743105 268.533 
+L 232.743105 253.249264 
+L 188.931171 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 235.539611 268.533 
+L 279.351545 268.533 
+L 279.351545 253.249264 
+L 235.539611 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 282.148051 268.533 
+L 325.959985 268.533 
+L 325.959985 253.249264 
+L 282.148051 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 328.756492 268.533 
+L 372.568426 268.533 
+L 372.568426 253.249264 
+L 328.756492 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eee7f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 375.364932 268.533 
+L 419.176866 268.533 
+L 419.176866 253.249264 
+L 375.364932 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 421.973372 268.533 
+L 465.785306 268.533 
+L 465.785306 253.249264 
+L 421.973372 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #eef0f2; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 468.581813 268.533 
+L 512.393747 268.533 
+L 512.393747 253.249264 
+L 468.581813 253.249264 
+z
+" clip-path="url(#p789c30e8ed)" style="fill: #e8f2ee; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(156.728697 20.000828)">候选</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(159.865221 28.02451)">S0</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(203.337138 20.026024)">确认</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(206.473661 28.049705)">S0</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(246.195578 20.022508)">新观测</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(253.082101 28.04619)">S1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(287.452065 20.026024)">冲突/失败</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(299.690542 28.049705)">S1</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(331.912459 19.993211)">计划重观测</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(346.298982 28.016893)">S1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(386.020899 19.982078)">重观测</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(392.907423 28.00576)">S2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(432.629339 20.026024)">再确认</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(439.515863 28.049705)">S2</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(475.48778 20.022508)">人工移除</text>
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(486.124303 28.04619)">S3</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 81.474435)">wood</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 90.033029)">metal</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="62.381272" transform="rotate(-0 136.263633 62.381272)">当前确认</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="61.688565" transform="rotate(-0 164.228697 61.688565)">无</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="61.688565" transform="rotate(-0 210.837138 61.688565)">wood</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="61.688565" transform="rotate(-0 257.445578 61.688565)">无</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="61.688565" transform="rotate(-0 304.054018 61.688565)">无</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="61.688565" transform="rotate(-0 350.662459 61.688565)">无</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="61.688565" transform="rotate(-0 397.270899 61.688565)">无</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="61.688565" transform="rotate(-0 443.879339 61.688565)">wood</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="61.688565" transform="rotate(-0 490.48778 61.688565)">wood</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="82.473286" transform="rotate(-0 136.263633 82.473286)">识别状态</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="81.878498" transform="rotate(-0 164.228697 81.878498)">待复核</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="81.878498" transform="rotate(-0 210.837138 81.878498)">已接受</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="81.878498" transform="rotate(-0 257.445578 81.878498)">待复核</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="81.878498" transform="rotate(-0 304.054018 81.878498)">待复核</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="81.878498" transform="rotate(-0 350.662459 81.878498)">待复核</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="81.878498" transform="rotate(-0 397.270899 81.878498)">待复核</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="81.878498" transform="rotate(-0 443.879339 81.878498)">已接受</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="81.878498" transform="rotate(-0 490.48778 81.878498)">已接受</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="102.620379" transform="rotate(-0 136.263633 102.620379)">任务状态</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="101.985489" transform="rotate(-0 164.228697 101.985489)">待处理</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="101.985489" transform="rotate(-0 210.837138 101.985489)">待处理</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="101.985489" transform="rotate(-0 257.445578 101.985489)">待处理</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="101.985489" transform="rotate(-0 304.054018 101.985489)">待处理</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="101.98177" transform="rotate(-0 350.662459 101.98177)">处理中</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="101.985489" transform="rotate(-0 397.270899 101.985489)">待处理</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="101.985489" transform="rotate(-0 443.879339 101.985489)">待处理</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="101.991864" transform="rotate(-0 490.48778 101.991864)">已完成</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 161.91515)">plastic</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 170.473743)">revision</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="142.821986" transform="rotate(-0 136.263633 142.821986)">当前确认</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="142.129279" transform="rotate(-0 164.228697 142.129279)">无</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(203.43895 138.491877)">hard</text>
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(200.431013 145.766682)">plastic</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="142.129279" transform="rotate(-0 257.445578 142.129279)">无</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="142.129279" transform="rotate(-0 304.054018 142.129279)">无</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="142.129279" transform="rotate(-0 350.662459 142.129279)">无</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="142.129279" transform="rotate(-0 397.270899 142.129279)">无</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(437.698246 138.491877)">soft</text>
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(433.473214 145.766682)">plastic</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(484.306686 138.491877)">soft</text>
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(480.081655 145.766682)">plastic</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="162.914" transform="rotate(-0 136.263633 162.914)">识别状态</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="162.319212" transform="rotate(-0 164.228697 162.319212)">待复核</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="162.319212" transform="rotate(-0 210.837138 162.319212)">已接受</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="162.319212" transform="rotate(-0 257.445578 162.319212)">待复核</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="162.319212" transform="rotate(-0 304.054018 162.319212)">待复核</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="162.319212" transform="rotate(-0 350.662459 162.319212)">待复核</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="162.319212" transform="rotate(-0 397.270899 162.319212)">待复核</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="162.319212" transform="rotate(-0 443.879339 162.319212)">已接受</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="162.319212" transform="rotate(-0 490.48778 162.319212)">已接受</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="183.061093" transform="rotate(-0 136.263633 183.061093)">任务状态</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="182.426203" transform="rotate(-0 164.228697 182.426203)">待处理</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="182.426203" transform="rotate(-0 210.837138 182.426203)">待处理</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="182.426203" transform="rotate(-0 257.445578 182.426203)">待处理</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="182.426203" transform="rotate(-0 304.054018 182.426203)">待处理</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="182.422484" transform="rotate(-0 350.662459 182.422484)">处理中</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="182.426203" transform="rotate(-0 397.270899 182.426203)">待处理</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="182.426203" transform="rotate(-0 443.879339 182.426203)">待处理</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="182.432578" transform="rotate(-0 490.48778 182.432578)">已完成</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 238.076567)">tile</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 246.635161)">call</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(10.420844 255.193754)">failure</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="223.2627" transform="rotate(-0 136.263633 223.2627)">当前确认</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="222.569994" transform="rotate(-0 164.228697 222.569994)">无</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="222.569994" transform="rotate(-0 210.837138 222.569994)">tile</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="222.569994" transform="rotate(-0 257.445578 222.569994)">无</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="222.569994" transform="rotate(-0 304.054018 222.569994)">无</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="222.569994" transform="rotate(-0 350.662459 222.569994)">无</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="222.569994" transform="rotate(-0 397.270899 222.569994)">无</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="222.569994" transform="rotate(-0 443.879339 222.569994)">tile</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="222.569994" transform="rotate(-0 490.48778 222.569994)">tile</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="243.354715" transform="rotate(-0 136.263633 243.354715)">识别状态</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="242.759926" transform="rotate(-0 164.228697 242.759926)">待复核</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="242.759926" transform="rotate(-0 210.837138 242.759926)">已接受</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="242.759926" transform="rotate(-0 257.445578 242.759926)">待复核</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="242.759926" transform="rotate(-0 304.054018 242.759926)">待复核</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="242.759926" transform="rotate(-0 350.662459 242.759926)">待复核</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="242.759926" transform="rotate(-0 397.270899 242.759926)">待复核</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="242.759926" transform="rotate(-0 443.879339 242.759926)">已接受</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="242.759926" transform="rotate(-0 490.48778 242.759926)">已接受</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="136.263633" y="263.501807" transform="rotate(-0 136.263633 263.501807)">任务状态</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="164.228697" y="262.866917" transform="rotate(-0 164.228697 262.866917)">待处理</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.837138" y="262.866917" transform="rotate(-0 210.837138 262.866917)">待处理</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="257.445578" y="262.866917" transform="rotate(-0 257.445578 262.866917)">待处理</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.054018" y="262.866917" transform="rotate(-0 304.054018 262.866917)">待处理</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.662459" y="262.863199" transform="rotate(-0 350.662459 262.863199)">处理中</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.270899" y="262.866917" transform="rotate(-0 397.270899 262.866917)">待处理</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.879339" y="262.866917" transform="rotate(-0 443.879339 262.866917)">待处理</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 6.8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="490.48778" y="262.873292" transform="rotate(-0 490.48778 262.873292)">已完成</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="262.106422" y="300.709286" transform="rotate(-0 262.106422 300.709286)">A 与 B 当前状态：24/24 一致；B 追加24条事件，3/3序列可回查历史依据。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p789c30e8ed">
+   <rect x="5.76" y="5.76" width="508.032" height="300.312"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -31,7 +31,9 @@ class YoloAnnotationTests(unittest.TestCase):
 
             self.assertEqual(annotations[0].bbox_xyxy, (20.0, 20.0, 100.0, 80.0))
             self.assertEqual(records[0]["temp_id"], "paperboard_review")
+            self.assertEqual(records[0]["stable_track_id"], "paperboard_review")
             self.assertEqual(records[0]["yolo_confidence"], 0.5)
+            self.assertEqual(records[0]["metadata"]["stable_track_id"], "paperboard_review")
 
 
 if __name__ == "__main__":

@@ -22,6 +22,7 @@ ExecutionRunner = Callable[[str, dict[str, Any], WasteAgentState], dict[str, Any
 ReviewPayloadLoader = Callable[[list[str], WasteAgentState], list[dict[str, Any]]]
 KnowledgeQueryRunner = Callable[[dict[str, Any]], dict[str, Any]]
 ActionExecutionLookup = Callable[[str], bool]
+ActionIdFactory = Callable[[str, list[str]], str]
 
 
 def _empty_candidates(scene_id: str, instance_ids: list[str], goal: dict[str, Any]) -> Iterable[dict[str, Any]]:
@@ -48,6 +49,12 @@ def _action_not_recorded(action_id: str) -> bool:
     return False
 
 
+def _random_action_id(scene_id: str, instance_ids: list[str]) -> str:
+    from uuid import uuid4
+
+    return f"action_{uuid4().hex[:12]}"
+
+
 @dataclass(slots=True)
 class GraphRuntime:
     """把外部感知、KG、ROS2 工具注入图中；这些服务本身不是 Agent。"""
@@ -58,6 +65,7 @@ class GraphRuntime:
     review_payload_loader: ReviewPayloadLoader = _basic_review_payload
     knowledge_query_runner: KnowledgeQueryRunner = _missing_query_backend
     action_already_executed: ActionExecutionLookup = _action_not_recorded
+    action_id_factory: ActionIdFactory = _random_action_id
     kg_writer_backend: KGWriterBackend | None = None
     executed_action_ids: set[str] = field(default_factory=set)
     transient_objects: dict[str, Any] = field(default_factory=dict)
@@ -162,6 +170,14 @@ def choose_supervisor_decision(state: WasteAgentState) -> SupervisorDecision:
     eligible_ids = [str(item) for item in state.get("eligible_instance_ids", [])]
     if eligible_ids:
         return SupervisorDecision("plan", eligible_ids, "Eligible instances require a single-step plan.", True)
+    unresolved_ids = [str(item) for item in state.get("unresolved_instance_ids", [])]
+    if unresolved_ids:
+        return SupervisorDecision(
+            "abort",
+            unresolved_ids,
+            "Unresolved instances remain after execution or scene-transition verification.",
+            False,
+        )
     return SupervisorDecision("complete", [], "No eligible or review-required object remains.", False)
 
 
@@ -177,6 +193,20 @@ def perception_node(state: WasteAgentState, *, runtime: GraphRuntime | None = No
             "perception_request": dict(result),
             "audit_trail": _append_audit(state, "perception_agent", {"status": result.get("status", "pending")}),
         }
+    if state.get("post_action_observation_pending", False) and not result.get("scene_transition"):
+        return {
+            "external_status": "pending_scene_transition_verification",
+            "perception_request": {
+                **dict(result),
+                "required_output": "scene_transition",
+                "reason": "A physical attempt must be verified against the new scene before task completion.",
+            },
+            "audit_trail": _append_audit(
+                state,
+                "perception_agent",
+                {"scene_id": scene_id, "status": "missing_scene_transition"},
+            ),
+        }
     payload_keys = {
         "scene_id",
         "observation_ref",
@@ -186,6 +216,7 @@ def perception_node(state: WasteAgentState, *, runtime: GraphRuntime | None = No
         "unknown_instance_ids",
         "events",
         "perception_completed",
+        "scene_transition",
     }
     payload = {key: result[key] for key in payload_keys if key in result}
     payload.setdefault("scene_id", scene_id)
@@ -213,6 +244,7 @@ def action_planning_node(state: WasteAgentState, *, runtime: GraphRuntime | None
         user_goal=dict(state.get("user_goal", {})),
         scene_is_fresh=bool(state.get("scene_is_fresh", False)),
         review_instance_ids=state.get("review_instance_ids", []),
+        action_id=runtime.action_id_factory(scene_id, eligible_ids),
     ).to_dict()
     validation_errors = validate_action_plan(
         plan,
@@ -359,39 +391,86 @@ def kg_writer_node(state: WasteAgentState, *, runtime: GraphRuntime | None = Non
         updates["kg_summary_ref"] = str(result["kg_summary_ref"])
 
     if write_type == "perception":
+        scene_id = str(payload.get("scene_id", state.get("current_scene_id", "")))
+        goal = dict(state.get("user_goal", {}))
+        raw_review_ids = [str(item) for item in result.get("review_instance_ids", payload.get("review_instance_ids", []))]
+        raw_eligible_ids = [str(item) for item in result.get("eligible_instance_ids", [])]
+        raw_active_ids = [str(item) for item in result.get("active_instance_ids", [])]
+
+        def task_filtered_ids(instance_ids: list[str]) -> list[str]:
+            if not instance_ids:
+                return []
+            return [
+                str(item["instance_id"])
+                for item in runtime.candidate_loader(scene_id, instance_ids, goal)
+            ]
+
+        review_ids = task_filtered_ids(raw_review_ids)
+        eligible_ids = task_filtered_ids(raw_eligible_ids)
+        active_ids = task_filtered_ids(raw_active_ids)
+        unresolved_ids = [
+            instance_id
+            for instance_id in active_ids
+            if instance_id not in set(review_ids) | set(eligible_ids)
+        ]
         updates.update(
             {
-                "current_scene_id": str(payload.get("scene_id", state.get("current_scene_id", ""))),
+                "current_scene_id": scene_id,
                 "scene_is_fresh": True,
                 "perception_completed": bool(payload.get("perception_completed", True)),
-                "review_instance_ids": [str(item) for item in result.get("review_instance_ids", payload.get("review_instance_ids", []))],
-                "eligible_instance_ids": [str(item) for item in result.get("eligible_instance_ids", [])],
+                "review_instance_ids": review_ids,
+                "eligible_instance_ids": eligible_ids,
+                "unresolved_instance_ids": unresolved_ids,
                 "current_plan": {},
                 "plan_validated": False,
                 "replan_required": False,
+                "post_action_observation_pending": (
+                    bool(state.get("post_action_observation_pending", False))
+                    and not bool(result.get("post_action_verified", False))
+                ),
             }
         )
     elif write_type == "planning":
         updates["plan_validated"] = True
     elif write_type == "human_review":
+        scene_id = str(payload.get("scene_id", state.get("current_scene_id", "")))
+        goal = dict(state.get("user_goal", {}))
+        raw_review_ids = [str(item) for item in result.get("remaining_review_instance_ids", [])]
+        raw_eligible_ids = [str(item) for item in result.get("eligible_instance_ids", state.get("eligible_instance_ids", []))]
+
+        def task_filtered_ids(instance_ids: list[str]) -> list[str]:
+            if not instance_ids:
+                return []
+            return [
+                str(item["instance_id"])
+                for item in runtime.candidate_loader(scene_id, instance_ids, goal)
+            ]
+
         updates.update(
             {
-                "review_instance_ids": [str(item) for item in result.get("remaining_review_instance_ids", [])],
-                "eligible_instance_ids": [str(item) for item in result.get("eligible_instance_ids", state.get("eligible_instance_ids", []))],
+                "review_instance_ids": task_filtered_ids(raw_review_ids),
+                "eligible_instance_ids": task_filtered_ids(raw_eligible_ids),
+                "unresolved_instance_ids": [],
                 "current_plan": {},
                 "plan_validated": False,
                 "replan_required": True,
             }
         )
     elif write_type == "execution":
+        last_execution_result = dict(state.get("last_execution_result", {}))
+        if result.get("event_id"):
+            last_execution_result["execution_event_id"] = str(result["event_id"])
         updates.update(
             {
                 "scene_is_fresh": False,
                 "perception_completed": False,
                 "eligible_instance_ids": [],
+                "unresolved_instance_ids": [],
                 "current_plan": {},
                 "plan_validated": False,
                 "replan_required": True,
+                "post_action_observation_pending": True,
+                "last_execution_result": last_execution_result,
             }
         )
     updates["audit_trail"] = _append_audit(state, "kg_writer", {"write_type": write_type, "status": result.get("status", "committed")})

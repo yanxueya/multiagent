@@ -89,11 +89,18 @@ def annotations_to_detection_records(
             "annotation_source": f"{label_path}#{annotation.line_number}",
             "mask_polygon_normalized": [list(point) for point in annotation.polygon_normalized],
         }
+        stable_track_id = (track_ids or {}).get(annotation.line_number)
+        if stable_track_id:
+            metadata["stable_track_id"] = stable_track_id
         if accepted_annotations:
             metadata.update({"recognition_status": "accepted", "review_decision": "not_checked"})
         records.append(
             {
-                "temp_id": (track_ids or {}).get(annotation.line_number, f"ann_{annotation.line_number:02d}"),
+                # This key resolves relations inside the current frame.  When
+                # supplied, ``stable_track_id`` in metadata is the separate
+                # cross-frame identity used by the graph store.
+                "temp_id": stable_track_id or f"ann_{annotation.line_number:02d}",
+                "stable_track_id": stable_track_id or "",
                 "yolo_class_name": annotation.class_name,
                 "yolo_confidence": confidence,
                 "bbox_2d": list(annotation.bbox_xyxy),

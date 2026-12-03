@@ -6,9 +6,9 @@
 
 | 能力 | 状态 | 入口 |
 | --- | --- | --- |
-| 11 类长期知识种子 | 已实现 | `wastekg/core/knowledge_base.py` |
+| 10 类长期知识种子 | 已实现 | `wastekg/core/knowledge_base.py` |
 | Scene、ObjectInstance、Unknown 短期记忆 | 已实现 | `wastekg/graph/store.py` |
-| 七类追加式事件 | 已实现 | `wastekg/core/models.py` |
+| 八类追加式事件 | 已实现 | `wastekg/core/models.py` |
 | JSON、Mermaid、Cypher 导出 | 已实现 | `wastekg/graph/exporters.py` |
 | Neo4j 在线事务镜像 | 已实现 | `wastekg/graph/neo4j_store.py` |
 | Agent 唯一写入口 | 已实现 | `dynamic-waste-agent/agent_system/components/kg_writer.py` |
@@ -20,7 +20,7 @@
 
 ```text
 长期知识层
-  WasteCategory：11 个稳定类别、风险、易碎性、抓取先验、VLM 策略、处理策略、视觉原型
+  WasteCategory：10 个稳定类别、风险、易碎性、抓取先验、VLM 策略、处理策略、视觉原型
 
 短期记忆层
   Scene：一次不可覆盖的场景观测
@@ -32,7 +32,7 @@
   HumanReviewEvent / PlanningEvent / ExecutionEvent / KnowledgeEvolutionEvent
 ```
 
-长期知识不会被单次观测修改；短期状态会随新 Scene 和人工复核更新；事件只追加，不覆盖历史。`unknown` 是短期状态，不是第 12 个长期类别。
+长期知识不会被单次观测修改；短期状态会随新 Scene 和人工复核更新；事件只追加，不覆盖历史。`unknown` 是短期状态，不是第 11 个长期类别。历史 `concrete/brick` 输入在接口边界映射为 `mineral_aggregate`。
 
 ## 3. 完整信息流
 
@@ -58,7 +58,7 @@ Neo4j、资格校验器和 `kg_writer` 都不是智能体。四个智能体仍�
 | 已发生事件 | KG 变化 | Supervisor 下一步 |
 | --- | --- | --- |
 | `DetectionEvent` | 新增/更新实例和候选类别关系 | 检查复核队列和可执行队列 |
-| `VLMReviewEvent` | 更新一致性证据 | 冲突或证据不足进入人工复核 |
+| `VLMReviewEvent` | 保存纯Qwen Top-1一致性与调用审计 | 不一致、unknown或响应无效进入人工复核；不自动改类 |
 | `DepthUpdateEvent` | 更新三维中心、深度有效率、尺寸和遮挡 | 重新执行确定性资格校验 |
 | `HumanReviewEvent` | 确认类别、标记 unknown、允许或禁止机器人 | 回到 Supervisor，再决定规划或继续复核 |
 | `PlanningEvent` | 记录单步计划及理由 | 校验通过后转 Execution |
@@ -143,11 +143,13 @@ WASTEKG_NEO4J_PASSWORD=<本机密码>
 WASTEKG_NEO4J_DATABASE=neo4j
 ```
 
-每次 `perception / planning / human_review / execution` 写入完成后，适配器都会同步 Neo4j 并原子刷新 UI 快照。Neo4j 故障会以 `neo4j_sync.status=failed` 显式返回；已经提交的内存事实不会被伪装成未发生。
+每次 `perception / planning / human_review / execution / scene_transition` 写入完成后，适配器都会同步 Neo4j 并原子刷新 UI 快照。Neo4j 故障会以 `neo4j_sync.status=failed` 显式返回；已经提交的内存事实不会被伪装成未发生。
 
 ## 8. 后续如何添加知识
 
-新增场景或对象必须走 `Observation -> kg_writer`；人工结论必须走 `HumanReviewEvent`；执行结果必须走 `ExecutionEvent`。Agent 不允许传入自由 Cypher。
+新增场景或对象必须走 `Observation -> kg_writer`；人工结论必须走 `HumanReviewEvent`；控制器执行结果必须走 `ExecutionEvent`；动作后目标是否移除必须走 `SceneTransitionEvent`。Agent 不允许传入自由 Cypher。
+
+物理尝试后，LangGraph控制状态会设置`post_action_observation_pending=true`。下一次感知必须提交`scene_transition`；否则停在`pending_scene_transition_verification`，禁止把“新场景暂未检测到候选”直接解释为任务完成。
 
 修改长期类别时必须同时修改并复核：
 
@@ -170,7 +172,7 @@ npm run dev
 
 知识图谱页每 5 秒重新读取 `public/data/kg-snapshot.json`，展示：
 
-- 长期知识层：11 类目录、风险、处理策略和其他权威属性。
+- 长期知识层：10 类目录、风险、处理策略和其他权威属性。
 - 短期记忆层：Scene、实例、UnknownSample 和 UnknownCluster。
 - 事件日志层：事件来源、事件到对象/场景/类别的关系和更新顺序。
 - 局部关系图：选中节点的一跳关系和真实关系名，避免完整图谱溢出画布。

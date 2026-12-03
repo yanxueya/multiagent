@@ -1,4 +1,9 @@
-# 大模型复核器配置说明
+# 历史通用大模型复核器配置说明
+
+> **历史配置。** 2026-09-09属性pilot曾使用[专用运行入口](../paper_experiments/docs/attribute_pilot_runtime_20260909_zh.md)，显式固定GLM-4.5V、3072输出上限、120秒和关闭JSON mode；下文是旧通用reviewer配置，不能据此推断当前Qwen实验参数或阈值。
+
+当前纯Qwen主线见[统一逻辑](vlm_system_logic_zh.md)和[V3提示词](../paper_experiments/protocols/mineral10_pure_qwen_v3/prompt.md)。本文若出现旧通用reviewer字段，仅用于兼容或历史说明。
+
 
 本项目的大模型复核器使用 OpenAI-compatible Chat Completions 接口。你现在使用的是硅基流动，因此推荐按硅基流动配置 `.env`。
 
@@ -150,8 +155,8 @@ VLM 只负责结构化视觉属性抽取和一致性校验，不直接替代 YOL
 
 ```text
 YOLO 输出类别和置信度
-  -> 0.30 <= conf < 0.75 触发 VLM 属性一致性校验
-  -> 0.05 <= conf < 0.30 设置 review_required 并等待人工复核；conf < 0.05 不进入候选池
+  -> 0.30 <= conf < 0.85 触发 VLM 属性一致性校验
+  -> 0.25 <= conf < 0.30 设置 review_required 并等待人工复核；conf < 0.25 不进入当前C候选池
   -> VLM 提取颜色、透明度、光泽、纹理、边缘和形状线索
   -> VLM 判断这些属性是否支持 YOLO 类别假设
   -> 低置信度或复核工具失败时进入 review_required；VLM conflict 时进入 unknown

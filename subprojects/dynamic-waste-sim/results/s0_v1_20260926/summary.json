@@ -1,0 +1,76 @@
+{
+  "protocol": "s0_deterministic_closed_loop_v1",
+  "thresholds": {
+    "tp": 0.02,
+    "tr": 0.4,
+    "ta": 0.8
+  },
+  "summary": {
+    "episode_count": 50,
+    "state_transition_accuracy": 1.0,
+    "state_correct_count": 50,
+    "false_completion_rate": 0.0,
+    "false_completion_numerator": 0,
+    "false_completion_denominator": 20,
+    "illegal_execution_rate": 0.0,
+    "illegal_execution_numerator": 0,
+    "illegal_execution_denominator": 10,
+    "event_chain_completeness": 1.0,
+    "event_checks_passed": 360,
+    "event_checks_required": 360,
+    "physical_execution_count": 40,
+    "vlm_review_episode_count": 20,
+    "human_review_interrupt_count": 10,
+    "mean_episode_runtime_ms": 11.730411984026432,
+    "groups": {
+      "S1_high_confidence_success": {
+        "episodes": 10,
+        "state_correct": 10,
+        "executions": 10,
+        "vlm_calls": 0,
+        "false_completions": 0,
+        "event_chain_completeness": 1.0
+      },
+      "S2_vlm_agreement_success": {
+        "episodes": 10,
+        "state_correct": 10,
+        "executions": 10,
+        "vlm_calls": 10,
+        "false_completions": 0,
+        "event_chain_completeness": 1.0
+      },
+      "S3_semantic_conflict": {
+        "episodes": 10,
+        "state_correct": 10,
+        "executions": 0,
+        "vlm_calls": 10,
+        "false_completions": 0,
+        "event_chain_completeness": 1.0
+      },
+      "S4_execution_failure": {
+        "episodes": 10,
+        "state_correct": 10,
+        "executions": 10,
+        "vlm_calls": 0,
+        "false_completions": 0,
+        "event_chain_completeness": 1.0
+      },
+      "S5_false_success_or_uncertain": {
+        "episodes": 10,
+        "state_correct": 10,
+        "executions": 10,
+        "vlm_calls": 0,
+        "false_completions": 0,
+        "event_chain_completeness": 1.0
+      }
+    }
+  },
+  "guard_probes": {
+    "duplicate_action_id_rejected": true,
+    "stale_scene_command_rejected": true,
+    "ineligible_target_rejected": true,
+    "missing_execution_event_rejected": true,
+    "missing_scene_transition_blocks_completion": true,
+    "controller_success_does_not_complete_present_target": true
+  }
+}

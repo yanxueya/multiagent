@@ -2,7 +2,7 @@
 
 import unittest
 
-from wastekg.yolo.image_pipeline import records_from_yolo_result
+from wastekg.yolo.image_pipeline import partition_actionable_records, records_from_yolo_result
 
 
 class FakeVector:
@@ -51,6 +51,18 @@ class YoloImagePipelineTests(unittest.TestCase):
         self.assertEqual(len(records), 1)
         self.assertEqual(records[0]["yolo_class_name"], "brick")
         self.assertEqual(records[0]["yolo_confidence"], 0.93)
+
+    def test_partition_actionable_records_keeps_ignored_candidates_for_audit(self) -> None:
+        records = records_from_yolo_result(FakeResult())
+
+        actionable, ignored = partition_actionable_records(
+            records, image_shape=(640, 640), min_short_side_at_640=64.0
+        )
+
+        self.assertEqual([record["yolo_class_name"] for record in actionable], ["brick"])
+        self.assertEqual([record["yolo_class_name"] for record in ignored], ["metal"])
+        self.assertEqual(ignored[0]["metadata"]["actionability_status"], "non_actionable_small")
+        self.assertEqual(ignored[0]["metadata"]["short_side_at_640"], 10.0)
 
 
 if __name__ == "__main__":

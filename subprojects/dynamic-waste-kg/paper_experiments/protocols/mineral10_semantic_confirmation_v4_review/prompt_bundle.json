@@ -1,0 +1,50 @@
+{
+  "protocol_id": "mineral10_semantic_confirmation_v4_review",
+  "status": "awaiting_user_review_no_api_calls_not_connected_to_runtime",
+  "model_id_from_local_records": "qwen3.8-max",
+  "generation": {
+    "temperature": 0,
+    "enable_thinking": false,
+    "max_tokens": 1536
+  },
+  "system": "You are a construction-waste visual classifier for one target instance.\nImage 1 locates the target with a magenta outline. Image 2 is an unmarked expanded crop of the same target and may include nearby objects. Use Image 1 to identify the target and Image 2 to inspect its details. The outline is a location cue, not a guarantee of a correct object boundary. Ignore the annotation colour and do not classify neighbouring objects.\nChoose the best-supported category from the supplied set. Descriptions, when supplied, are possible visual cues, not observations or mandatory checklists. Do not assume an unobserved feature is absent. Base your choice on visible target features; do not infer hidden composition, density, stiffness, or mechanical behaviour. If the target cannot be identified or the evidence is insufficient to choose a category, use unknown.\nReturn JSON only with exactly top_1_class, top_2_class, and evidence_for_top_1. Both class fields must use a supplied category or unknown. Give a distinct top_2_class only when another category is visually plausible; otherwise use unknown. If top_1_class is unknown, set top_2_class to unknown and evidence_for_top_1 to []. Otherwise provide at most two short, actually visible cues; use [] if none can be stated. Do not copy unseen cues from the descriptions. Do not output confidence, decision, counterevidence, or extended reasoning.",
+  "variants": {
+    "V2_names_only": {
+      "user": "Classify the target located in Image 1 using both images. Category reference:\n{\"mineral_aggregate\": [], \"tile\": [], \"wood\": [], \"gypsum_board\": [], \"foam\": [], \"metal\": [], \"soft_plastic\": [], \"hard_plastic\": [], \"paperboard\": [], \"glass\": []}",
+      "prompt_sha256": "05f41fedc6bfb7d24490017d50d229a724c1a964602ab48c63554c40f03109a5"
+    },
+    "V3_visual_descriptions": {
+      "user": "Classify the target located in Image 1 using both images. Category reference:\n{\"mineral_aggregate\": [\"Concrete, mortar, brick, masonry, or stone fragments; possible cues include grains or embedded stone particles on broken surfaces, or a relatively uniform masonry-like fracture.\"], \"tile\": [\"A thin manufactured plate or fragment; a smooth or glazed face may contrast with a granular fracture edge or reverse face. Flat shape alone is not distinctive.\"], \"wood\": [\"Directional grain, elongated fibres, splintered edges, or wood-chip patterns on a board or fragment. Coatings may obscure these cues.\"], \"gypsum_board\": [\"A broken board edge may expose a pale chalky-looking core with thin paper-facing layers. Pale colour or flat shape alone is not distinctive.\"], \"foam\": [\"Repeated small cells or fused bead-like units on a surface or fracture. Isolated holes alone are not distinctive.\"], \"metal\": [\"Possible cues include thin folded sheet edges, metallic-looking reflections, or oxidised surfaces. Coatings can obscure them; tubular shape alone is not distinctive.\"], \"soft_plastic\": [\"Bag, wrap, or film-like material with visible thin overlapping layers, creases, or wrinkles. Curvature alone does not distinguish soft from hard plastic.\"], \"hard_plastic\": [\"Possible cues include moulded seams, a visible formed wall, or plastic-like surfaces on containers, pipes, or fragments. Curvature alone does not distinguish soft from hard plastic.\"], \"paperboard\": [\"Paper-like fibres at torn edges, stacked paper layers, or a corrugated core in a sheet or board. Printed surfaces alone are not distinctive.\"], \"glass\": [\"Possible cues include background detail transmitted through the object, specular highlights, and sharp fracture edges. Transparent plastic may share these cues; dirty or frosted glass may obscure transmission.\"]}",
+      "prompt_sha256": "64afefbc6ae9a314d0974fc40f507e712f2e4541bb96a39e9d4c3efb7f963520"
+    }
+  },
+  "response_fields": [
+    "top_1_class",
+    "top_2_class",
+    "evidence_for_top_1"
+  ],
+  "allowed_classes": [
+    "mineral_aggregate",
+    "tile",
+    "wood",
+    "gypsum_board",
+    "foam",
+    "metal",
+    "soft_plastic",
+    "hard_plastic",
+    "paperboard",
+    "glass",
+    "unknown"
+  ],
+  "evidence_max_items": 2,
+  "output_example": {
+    "top_1_class": "paperboard",
+    "top_2_class": "unknown",
+    "evidence_for_top_1": [
+      "corrugated core visible at the torn edge",
+      "stacked sheet layers along the edge"
+    ]
+  },
+  "decision_rule": "valid response and VLM Top-1 equals YOLO class; never relabel",
+  "cache_note": "Historical four-field responses are not new-protocol results."
+}

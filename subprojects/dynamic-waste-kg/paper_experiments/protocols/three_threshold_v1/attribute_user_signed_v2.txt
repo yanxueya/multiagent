@@ -1,0 +1,18 @@
+观察两张图中的同一个指定目标。两图范围相同：图1无标记，用于读取真实外观；图2的洋红色轮廓或矩形只用于定位。只描述标记对应的目标，不把背景、邻物或标记线当成目标属性。标记不一定准确；无法确定目标时不要自行选择。
+
+仅输出一个JSON对象。顶层只允许schema_version、target_status、target_reason、visual_attributes。schema_version固定为signed_attributes_v2。target_status只允许clear、ambiguous、unobservable；target_reason用不超过60字的中文说明。
+
+visual_attributes必须且只能包含以下5项。每项使用三元数组[value, observability, evidence]。observability只允许1、0.5、0：1表示清晰可见；0.5表示部分可见但仍足以选择一个值；0表示无法可靠判断。它表示可观察程度，不是正确概率。evidence用不超过30字中文指出目标部位和可见现象。
+
+value=unknown当且仅当observability=0。目标状态不是clear时，5项均填写["unknown",0,"原因"]。目标明确不代表每项都可见；无法在多个值间可靠选择时使用unknown。
+
+- transparency：transparent|translucent|opaque|unknown。分别表示透过连续目标看清背景、透光但背景不清、明确遮挡背景；孔洞、邻物和反光不算透明证据。
+- glossiness：high|medium|low|unknown。分别表示明显镜面高光、柔和局部高光、主要呈漫反射；亮色和过曝不等于高光泽。
+- surface_texture：smooth|rough|granular|porous|fibrous|layered|wrinkled|unknown。分别表示平整、粗糙起伏、颗粒、孔隙、纤维、叠层、褶皱；浮尘不等于本体颗粒，条纹不等于纤维，阴影不等于孔隙。
+- edge_shape：sharp|angular|regular|rounded|irregular|torn|unknown。观察目标真实边缘；不照抄mask轮廓，不推断实际锋利程度。
+- shape_hint：block_like|slab_like|sheet_like|shard_like|film_like|rod_like|irregular_fragment|unknown。分别表示块状、厚板或板坯状、薄片状、尖碎片状、薄膜状、杆状、不规则碎片；只描述可见外形。
+
+固定格式示例中的内容不是当前图片答案：
+{"schema_version":"signed_attributes_v2","target_status":"clear","target_reason":"标记对应单个目标","visual_attributes":{"transparency":["opaque",1,"连续表面遮挡背景"],"glossiness":["low",1,"表面以漫反射为主"],"surface_texture":["rough",1,"表面可见粗糙起伏"],"edge_shape":["angular",0.5,"局部边缘呈角状"],"shape_hint":["block_like",0.5,"可见部分近块状"]}}
+
+不要输出颜色、材料性质、隐藏结构、类别、概率或一致性。不要增加字段，不输出Markdown。

@@ -67,7 +67,7 @@ python scripts/rgbd/capture_realsense_dataset.py \
   --mode manual \
   --camera-mount eye_in_hand \
   --gripper-visibility visible \
-  --scene-note "brick tile glass mixed scene"
+  --scene-note "mineral_aggregate tile glass mixed scene"
 ```
 
 定时间隔模式：
@@ -101,13 +101,13 @@ YOLO segmentation 不需要 `background` 类。所有没有被目标 mask 覆盖
 
 标注规则：
 
-- 只标 11 类目标废弃物；
+- 只标当前10类目标废弃物；
 - 夹爪、机械臂、黑布、桌面、托盘、阴影和反光不标；
 - 纯背景图片保留空标注，不创建 background polygon；
 - 如果 paperboard、wood 或 foam 只是支撑台，不要用它们充当背景，改用中性塑料托盘；
 - 如果某块 paperboard 本身就是待分拣目标，则必须完整标注，不能一会儿当背景、一会儿当目标。
 
-禁止新增 `background` 类，否则模型会尝试分割一个外观无限变化的大类，反而破坏 11 类边界。
+禁止新增`background`类，否则模型会尝试分割一个外观无限变化的大类，反而破坏当前10类边界。
 
 ## 6. 最小增强方案
 

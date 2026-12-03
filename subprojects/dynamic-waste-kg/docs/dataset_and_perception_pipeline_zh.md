@@ -1,21 +1,21 @@
 # 数据集处理与感知流水线
 
-这份文档说明如何把两个已有建筑垃圾数据集转换成本研究可用的 YOLO 分割数据集，并说明 YOLO 和轻量复核模型如何接入知识图谱。
+这份文档说明当前正式数据入口、10类映射，以及YOLO和复核模块如何接入知识图谱。旧 `waste12_yolo` 示例仅用于理解早期转换流程，不是当前训练入口。
 
 ## 1. 输出目录
 
-转换后的数据集默认放在：
+当前正式公开数据集为：
 
 ```text
-subprojects/dynamic-waste-kg/datasets/waste12_yolo
+subprojects/dynamic-waste-kg/datasets/waste10_public_full_seqsplit_20260922_v1
 ```
 
 目录结构：
 
 ```text
-datasets/waste12_yolo/
+datasets/waste10_public_full_seqsplit_20260922_v1/
   data.yaml
-  dataset_summary.json
+  manifest.json
   images/
     train/
     val/
@@ -28,13 +28,12 @@ datasets/waste12_yolo/
 
 `data.yaml` 可以直接给 Ultralytics YOLO 训练使用。
 
-## 2. 当前 11 类
+## 2. 当前 10 类
 
 训练类别和长期知识层保持一致：
 
 ```text
-concrete
-brick
+mineral_aggregate
 tile
 wood
 gypsum_board
@@ -46,7 +45,7 @@ paperboard
 glass
 ```
 
-`unknown` 不是训练类别。低置信度候选先进入 `review_required`；VLM 冲突、人工标记未知或复核后仍无法可靠归类时才进入 `unknown`。
+`mineral_aggregate` 合并历史 `concrete`、`brick` 和来源数据中的宽口径矿物骨料。`unknown` 不是训练类别。低置信度候选先进入 `review_required`；VLM冲突、人工标记未知或复核后仍无法可靠归类时才进入 `unknown`。
 
 `asbestos` / `asbestos_suspect` 不进入当前 YOLO 训练类别；如外部数据或人工记录中出现相关标记，应映射为 `unknown` 或人工复核事件。
 
@@ -54,7 +53,7 @@ glass
 
 为了复用你已有的两个数据集，转换过程会自动做轻量映射：
 
-- `stone` / `aggregate` -> `concrete`
+- `concrete` / `brick` / `stone` / `aggregate` -> `mineral_aggregate`
 - `pipe` / `pipes` -> `hard_plastic`
 - `plastic` -> `hard_plastic`
 - `cardboard` -> `paperboard`

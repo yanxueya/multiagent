@@ -11,7 +11,7 @@ instance_id
 crop_ref
 YOLO candidate relation
 yolo_confidence
-VLM 六项视觉属性
+VLM 七项视觉属性及可观察程度（以实际可用证据为准）
 vlm_consistency
 对应 visual_prototype
 risk_level
@@ -37,7 +37,7 @@ discard_detection
 {
   "instance_id": "obj_001",
   "review_action": "confirm_existing | mark_unknown | approve_robot | forbid_robot | discard_detection",
-  "confirmed_category": "brick",
+  "confirmed_category": "mineral_aggregate",
   "reason": ""
 }
 ```

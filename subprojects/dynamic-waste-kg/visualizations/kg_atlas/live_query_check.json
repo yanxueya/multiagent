@@ -1,0 +1,49 @@
+{
+  "queries": [
+    {
+      "view": "// A. Recorded case: scene, object, category and event evidence.",
+      "rows": 11
+    },
+    {
+      "view": "// B. All ten categories, with immediately visible property values (table).",
+      "rows": 10
+    },
+    {
+      "view": "// C. Actions grouped by owner event. All nodes are type definitions.",
+      "rows": 14
+    },
+    {
+      "view": "// D. Eight event types and their valid entity endpoints.",
+      "rows": 21
+    },
+    {
+      "view": "// E. Detailed event contracts (table).",
+      "rows": 8
+    },
+    {
+      "view": "// F. Actual event counts, including zero-record types (not cached counts).",
+      "rows": 8
+    },
+    {
+      "view": "// G. Category nodes only: use category_name as the node caption.",
+      "rows": 10
+    }
+  ],
+  "database_unchanged": true,
+  "snapshot_matches_live": true,
+  "audit": {
+    "node_count": 15,
+    "edge_count": 10,
+    "schema_definition_nodes": 27,
+    "schema_display_edges": 50,
+    "errors": [],
+    "extra_field_warnings": [],
+    "node_types": {
+      "WasteCategory": 10,
+      "Scene": 2,
+      "ObjectInstance": 1,
+      "DetectionEvent": 1,
+      "SceneTransitionEvent": 1
+    }
+  }
+}

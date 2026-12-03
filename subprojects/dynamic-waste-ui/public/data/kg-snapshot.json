@@ -1,17 +1,13 @@
 {
   "categories": {
-    "concrete": {
-      "category_name": "concrete",
+    "mineral_aggregate": {
+      "category_name": "mineral_aggregate",
       "risk_level": "medium",
       "fragility": "low",
       "graspability_prior": "low",
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "gray",
-          "dark_gray"
-        ],
         "transparency": [
           "opaque"
         ],
@@ -22,44 +18,30 @@
           "rough",
           "granular"
         ],
-        "edge_fracture": [
-          "irregular_broken"
+        "edge_shape": [
+          "irregular",
+          "angular",
+          "regular"
         ],
-        "shape_form": [
-          "irregular_chunk",
+        "shape_hint": [
+          "irregular_fragment",
           "block_like"
         ]
-      }
-    },
-    "brick": {
-      "category_name": "brick",
-      "risk_level": "medium",
-      "fragility": "low",
-      "graspability_prior": "medium",
-      "vlm_review_policy": "threshold_based",
-      "default_handling_policy": "auto_allowed",
-      "visual_prototype": {
-        "dominant_color": [
-          "red_brown",
-          "brown"
-        ],
+      },
+      "visual_conflicts": {
         "transparency": [
-          "opaque"
+          "transparent"
         ],
-        "glossiness": [
-          "low"
-        ],
+        "glossiness": [],
         "surface_texture": [
-          "rough",
-          "porous"
+          "fibrous",
+          "wrinkled"
         ],
-        "edge_fracture": [
-          "irregular_broken",
-          "blunt"
+        "edge_shape": [
+          "torn"
         ],
-        "shape_form": [
-          "block_like",
-          "fragment"
+        "shape_hint": [
+          "film_like"
         ]
       }
     },
@@ -71,29 +53,31 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "white",
-          "gray",
-          "mixed"
-        ],
         "transparency": [
           "opaque"
         ],
         "glossiness": [
           "medium",
-          "high"
+          "low"
         ],
         "surface_texture": [
           "smooth"
         ],
-        "edge_fracture": [
+        "edge_shape": [
           "sharp",
-          "flat_broken"
+          "angular"
         ],
-        "shape_form": [
-          "thin_plate",
-          "fragment"
+        "shape_hint": [
+          "slab_like",
+          "shard_like"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "wood": {
@@ -104,29 +88,32 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "auto_allowed",
       "visual_prototype": {
-        "dominant_color": [
-          "brown",
-          "yellow_brown"
-        ],
         "transparency": [
           "opaque"
         ],
         "glossiness": [
-          "low"
+          "low",
+          "medium"
         ],
         "surface_texture": [
-          "wood_grain",
-          "fibrous"
+          "fibrous",
+          "rough"
         ],
-        "edge_fracture": [
-          "torn",
-          "irregular_broken"
+        "edge_shape": [
+          "regular",
+          "irregular"
         ],
-        "shape_form": [
-          "sheet_like",
-          "rod_like",
-          "fragment"
+        "shape_hint": [
+          "slab_like",
+          "rod_like"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "gypsum_board": {
@@ -134,13 +121,9 @@
       "risk_level": "medium",
       "fragility": "high",
       "graspability_prior": "low",
-      "vlm_review_policy": "always",
+      "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "white",
-          "light_gray"
-        ],
         "transparency": [
           "opaque"
         ],
@@ -148,17 +131,24 @@
           "low"
         ],
         "surface_texture": [
-          "powdery",
+          "smooth",
           "layered"
         ],
-        "edge_fracture": [
-          "flat_broken",
-          "layered_break"
+        "edge_shape": [
+          "regular",
+          "torn"
         ],
-        "shape_form": [
-          "thin_plate",
-          "fragment"
+        "shape_hint": [
+          "slab_like",
+          "sheet_like"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "foam": {
@@ -169,11 +159,6 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "white",
-          "yellow",
-          "mixed"
-        ],
         "transparency": [
           "opaque"
         ],
@@ -183,14 +168,21 @@
         "surface_texture": [
           "porous"
         ],
-        "edge_fracture": [
-          "blunt",
-          "irregular_broken"
+        "edge_shape": [
+          "irregular",
+          "rounded"
         ],
-        "shape_form": [
+        "shape_hint": [
           "block_like",
-          "fragment"
+          "irregular_fragment"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "metal": {
@@ -201,30 +193,33 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "silver",
-          "gray",
-          "rust_brown"
-        ],
         "transparency": [
           "opaque"
         ],
         "glossiness": [
-          "metallic"
+          "high",
+          "medium"
         ],
         "surface_texture": [
-          "smooth",
-          "rough"
+          "smooth"
         ],
-        "edge_fracture": [
+        "edge_shape": [
           "sharp",
-          "folded"
+          "regular",
+          "irregular"
         ],
-        "shape_form": [
+        "shape_hint": [
           "sheet_like",
           "rod_like",
-          "fragment"
+          "irregular_fragment"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "soft_plastic": {
@@ -235,30 +230,27 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "mixed"
-        ],
-        "transparency": [
-          "transparent",
-          "translucent",
-          "opaque"
-        ],
-        "glossiness": [
-          "medium",
-          "high"
-        ],
+        "transparency": [],
+        "glossiness": [],
         "surface_texture": [
-          "wrinkled",
-          "smooth"
+          "smooth",
+          "wrinkled"
         ],
-        "edge_fracture": [
-          "folded",
-          "torn"
+        "edge_shape": [
+          "torn",
+          "irregular"
         ],
-        "shape_form": [
+        "shape_hint": [
           "film_like",
           "sheet_like"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "hard_plastic": {
@@ -269,30 +261,31 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "auto_allowed",
       "visual_prototype": {
-        "dominant_color": [
-          "mixed"
-        ],
-        "transparency": [
-          "transparent",
-          "translucent",
-          "opaque"
-        ],
+        "transparency": [],
         "glossiness": [
-          "medium",
-          "high"
+          "high",
+          "medium"
         ],
         "surface_texture": [
           "smooth"
         ],
-        "edge_fracture": [
-          "blunt",
-          "irregular_broken"
+        "edge_shape": [
+          "regular",
+          "rounded",
+          "irregular"
         ],
-        "shape_form": [
-          "fragment",
-          "sheet_like",
-          "block_like"
+        "shape_hint": [
+          "block_like",
+          "rod_like",
+          "irregular_fragment"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "paperboard": {
@@ -303,10 +296,6 @@
       "vlm_review_policy": "threshold_based",
       "default_handling_policy": "auto_allowed",
       "visual_prototype": {
-        "dominant_color": [
-          "brown",
-          "yellow_brown"
-        ],
         "transparency": [
           "opaque"
         ],
@@ -315,16 +304,25 @@
         ],
         "surface_texture": [
           "layered",
-          "fibrous"
+          "rough"
         ],
-        "edge_fracture": [
-          "torn",
-          "folded"
+        "edge_shape": [
+          "regular",
+          "torn"
         ],
-        "shape_form": [
+        "shape_hint": [
           "sheet_like",
-          "fragment"
+          "slab_like"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [
+          "transparent"
+        ],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     },
     "glass": {
@@ -332,14 +330,9 @@
       "risk_level": "high",
       "fragility": "high",
       "graspability_prior": "low",
-      "vlm_review_policy": "always",
+      "vlm_review_policy": "threshold_based",
       "default_handling_policy": "human_confirmation_required",
       "visual_prototype": {
-        "dominant_color": [
-          "clear",
-          "light_green",
-          "light_blue"
-        ],
         "transparency": [
           "transparent",
           "translucent"
@@ -350,49 +343,51 @@
         "surface_texture": [
           "smooth"
         ],
-        "edge_fracture": [
-          "sharp"
+        "edge_shape": [
+          "sharp",
+          "irregular"
         ],
-        "shape_form": [
-          "thin_plate",
-          "fragment"
+        "shape_hint": [
+          "shard_like",
+          "sheet_like"
         ]
+      },
+      "visual_conflicts": {
+        "transparency": [],
+        "glossiness": [],
+        "surface_texture": [],
+        "edge_shape": [],
+        "shape_hint": []
       }
     }
   },
   "scenes": {
-    "scn_action_before": {
-      "scene_id": "scn_action_before",
-      "captured_at": "2026-07-11T10:34:10.598802+00:00",
-      "rgb_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg",
+    "comparison_scene_001_20260717_003218:C0": {
+      "scene_id": "comparison_scene_001_20260717_003218:C0",
+      "captured_at": "2026-09-26T08:08:12.794044+00:00",
+      "rgb_ref": "E:\\博论相关\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C0_fixed_scene.jpg",
       "depth_ref": ""
     },
-    "scn_action_after": {
-      "scene_id": "scn_action_after",
-      "captured_at": "2026-07-11T10:34:10.599796+00:00",
-      "rgb_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg",
-      "depth_ref": ""
-    },
-    "scn_low_conf_review": {
-      "scene_id": "scn_low_conf_review",
-      "captured_at": "2026-07-11T10:34:10.600563+00:00",
-      "rgb_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.jpg",
+    "comparison_scene_001_20260717_003218:C1": {
+      "scene_id": "comparison_scene_001_20260717_003218:C1",
+      "captured_at": "2026-09-26T08:08:12.794496+00:00",
+      "rgb_ref": "E:\\博论相关\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C1_variant_scene.jpg",
       "depth_ref": ""
     }
   },
   "instances": {
-    "ins_labexample_01": {
-      "instance_id": "ins_labexample_01",
-      "yolo_confidence": 0.9,
+    "ins_e4_measured_01": {
+      "instance_id": "ins_e4_measured_01",
+      "yolo_confidence": 0.929507,
       "recognition_status": "accepted",
       "bbox_2d": [
-        362.0,
-        113.0,
-        403.0,
-        163.0
+        284.0282287597656,
+        111.42992401123047,
+        416.4753723144531,
+        220.761962890625
       ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#1",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg",
+      "mask_ref": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\e4_windows_capture_model_c_20260926\\comparison_scene_001_20260717_003218\\before_yolo_records.json",
+      "crop_ref": "E:\\博论相关\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C0_fixed_scene.jpg",
       "center_xyz_camera": [
         0.0,
         0.0,
@@ -407,268 +402,7 @@
       "occlusion_state": "unknown",
       "vlm_consistency": "not_checked",
       "current_handling_policy": "human_confirmation_required",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_02": {
-      "instance_id": "ins_labexample_02",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        81.0,
-        129.0,
-        301.0,
-        260.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#2",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "auto_allowed",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_03": {
-      "instance_id": "ins_labexample_03",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        134.0,
-        152.0,
-        201.0,
-        214.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#4",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "human_confirmation_required",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_04": {
-      "instance_id": "ins_labexample_04",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        222.0,
-        74.0,
-        377.0,
-        238.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#1",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "human_confirmation_required",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_05": {
-      "instance_id": "ins_labexample_05",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        430.0,
-        88.0,
-        483.0,
-        124.00000000000001
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#5",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "auto_allowed",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_06": {
-      "instance_id": "ins_labexample_06",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        311.0,
-        119.0,
-        468.0,
-        390.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#6",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "auto_allowed",
       "task_status": "completed",
-      "attempt_count": 1
-    },
-    "ins_labexample_07": {
-      "instance_id": "ins_labexample_07",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        333.99999999999994,
-        121.00000000000001,
-        402.0,
-        239.99999999999997
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#3",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "auto_allowed",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_08": {
-      "instance_id": "ins_labexample_08",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        226.0,
-        237.0,
-        344.0,
-        308.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#5",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "auto_allowed",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_09": {
-      "instance_id": "ins_labexample_09",
-      "yolo_confidence": 0.5,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        225.0,
-        42.0,
-        894.0,
-        614.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.txt#1",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "auto_allowed",
-      "task_status": "pending",
-      "attempt_count": 0
-    },
-    "ins_labexample_10": {
-      "instance_id": "ins_labexample_10",
-      "yolo_confidence": 0.9,
-      "recognition_status": "accepted",
-      "bbox_2d": [
-        178.0,
-        715.0,
-        477.0,
-        1017.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.txt#2",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.jpg",
-      "center_xyz_camera": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "depth_valid_ratio": 0.0,
-      "observed_extent_3d": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "occlusion_state": "unknown",
-      "vlm_consistency": "not_checked",
-      "current_handling_policy": "human_confirmation_required",
-      "task_status": "pending",
       "attempt_count": 0
     }
   },
@@ -676,687 +410,87 @@
   "unknown_clusters": {},
   "edges": [
     {
-      "source_id": "scn_action_before",
+      "source_id": "comparison_scene_001_20260717_003218:C0",
       "relation": "CONTAINS",
-      "target_id": "ins_labexample_01"
+      "target_id": "ins_e4_measured_01"
     },
     {
-      "source_id": "ins_labexample_01",
+      "source_id": "ins_e4_measured_01",
       "relation": "CANDIDATE_OF",
-      "target_id": "glass"
+      "target_id": "mineral_aggregate"
     },
     {
-      "source_id": "evt_8e3058998380c794",
+      "source_id": "evt_e33b19024e19",
       "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
+      "target_id": "comparison_scene_001_20260717_003218:C0"
     },
     {
-      "source_id": "evt_8e3058998380c794",
+      "source_id": "evt_e33b19024e19",
       "relation": "DETECTED",
-      "target_id": "ins_labexample_01"
+      "target_id": "ins_e4_measured_01"
     },
     {
-      "source_id": "evt_8e3058998380c794",
+      "source_id": "evt_e33b19024e19",
       "relation": "PROPOSED",
-      "target_id": "glass"
+      "target_id": "mineral_aggregate"
     },
     {
-      "source_id": "ins_labexample_01",
+      "source_id": "ins_e4_measured_01",
       "relation": "CONFIRMED_AS",
-      "target_id": "glass"
+      "target_id": "mineral_aggregate"
     },
     {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_02"
+      "source_id": "evt_4f2b83483f5c",
+      "relation": "FROM_SCENE",
+      "target_id": "comparison_scene_001_20260717_003218:C0"
     },
     {
-      "source_id": "ins_labexample_02",
-      "relation": "CANDIDATE_OF",
-      "target_id": "paperboard"
+      "source_id": "evt_4f2b83483f5c",
+      "relation": "TO_SCENE",
+      "target_id": "comparison_scene_001_20260717_003218:C1"
     },
     {
-      "source_id": "evt_1d1519a3a866ce7d",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
+      "source_id": "evt_4f2b83483f5c",
+      "relation": "UPDATES",
+      "target_id": "ins_e4_measured_01"
     },
     {
-      "source_id": "evt_1d1519a3a866ce7d",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_02"
-    },
-    {
-      "source_id": "evt_1d1519a3a866ce7d",
-      "relation": "PROPOSED",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "ins_labexample_02",
-      "relation": "CONFIRMED_AS",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_03"
-    },
-    {
-      "source_id": "ins_labexample_03",
-      "relation": "CANDIDATE_OF",
-      "target_id": "glass"
-    },
-    {
-      "source_id": "evt_51379ed0042129b3",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_51379ed0042129b3",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_03"
-    },
-    {
-      "source_id": "evt_51379ed0042129b3",
-      "relation": "PROPOSED",
-      "target_id": "glass"
-    },
-    {
-      "source_id": "ins_labexample_03",
-      "relation": "CONFIRMED_AS",
-      "target_id": "glass"
-    },
-    {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_04"
-    },
-    {
-      "source_id": "ins_labexample_04",
-      "relation": "CANDIDATE_OF",
-      "target_id": "soft_plastic"
-    },
-    {
-      "source_id": "evt_e51c81d227f3fef6",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_e51c81d227f3fef6",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_04"
-    },
-    {
-      "source_id": "evt_e51c81d227f3fef6",
-      "relation": "PROPOSED",
-      "target_id": "soft_plastic"
-    },
-    {
-      "source_id": "ins_labexample_04",
-      "relation": "CONFIRMED_AS",
-      "target_id": "soft_plastic"
-    },
-    {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_05"
-    },
-    {
-      "source_id": "ins_labexample_05",
-      "relation": "CANDIDATE_OF",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "evt_69317547d9f23253",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_69317547d9f23253",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_05"
-    },
-    {
-      "source_id": "evt_69317547d9f23253",
-      "relation": "PROPOSED",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "ins_labexample_05",
-      "relation": "CONFIRMED_AS",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_06"
-    },
-    {
-      "source_id": "ins_labexample_06",
-      "relation": "CANDIDATE_OF",
-      "target_id": "hard_plastic"
-    },
-    {
-      "source_id": "evt_0f56454f73a9c39e",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_0f56454f73a9c39e",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_06"
-    },
-    {
-      "source_id": "evt_0f56454f73a9c39e",
-      "relation": "PROPOSED",
-      "target_id": "hard_plastic"
-    },
-    {
-      "source_id": "ins_labexample_06",
-      "relation": "CONFIRMED_AS",
-      "target_id": "hard_plastic"
-    },
-    {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_07"
-    },
-    {
-      "source_id": "ins_labexample_07",
-      "relation": "CANDIDATE_OF",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "evt_ac46007cd02a4816",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_ac46007cd02a4816",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_07"
-    },
-    {
-      "source_id": "evt_ac46007cd02a4816",
-      "relation": "PROPOSED",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "ins_labexample_07",
-      "relation": "CONFIRMED_AS",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "scn_action_before",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_08"
-    },
-    {
-      "source_id": "ins_labexample_08",
-      "relation": "CANDIDATE_OF",
-      "target_id": "wood"
-    },
-    {
-      "source_id": "evt_85a847a83178a240",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_85a847a83178a240",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_08"
-    },
-    {
-      "source_id": "evt_85a847a83178a240",
-      "relation": "PROPOSED",
-      "target_id": "wood"
-    },
-    {
-      "source_id": "ins_labexample_08",
-      "relation": "CONFIRMED_AS",
-      "target_id": "wood"
-    },
-    {
-      "source_id": "evt_832da6d26b954298",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "evt_832da6d26b954298",
-      "relation": "SELECTS",
-      "target_id": "ins_labexample_06"
-    },
-    {
-      "source_id": "evt_37e43517e92dee48",
-      "relation": "EXECUTES_ON",
-      "target_id": "ins_labexample_06"
-    },
-    {
-      "source_id": "evt_37e43517e92dee48",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_before"
-    },
-    {
-      "source_id": "scn_action_after",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_04"
-    },
-    {
-      "source_id": "evt_08d9d72e93f3b6ad",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_after"
-    },
-    {
-      "source_id": "evt_08d9d72e93f3b6ad",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_04"
-    },
-    {
-      "source_id": "evt_08d9d72e93f3b6ad",
-      "relation": "PROPOSED",
-      "target_id": "soft_plastic"
-    },
-    {
-      "source_id": "scn_action_after",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_02"
-    },
-    {
-      "source_id": "evt_45052c14e1f1dbc7",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_after"
-    },
-    {
-      "source_id": "evt_45052c14e1f1dbc7",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_02"
-    },
-    {
-      "source_id": "evt_45052c14e1f1dbc7",
-      "relation": "PROPOSED",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "scn_action_after",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_07"
-    },
-    {
-      "source_id": "evt_df023af82b49d8f1",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_after"
-    },
-    {
-      "source_id": "evt_df023af82b49d8f1",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_07"
-    },
-    {
-      "source_id": "evt_df023af82b49d8f1",
-      "relation": "PROPOSED",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "scn_action_after",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_03"
-    },
-    {
-      "source_id": "evt_043d0ad22b5b1dd2",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_after"
-    },
-    {
-      "source_id": "evt_043d0ad22b5b1dd2",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_03"
-    },
-    {
-      "source_id": "evt_043d0ad22b5b1dd2",
-      "relation": "PROPOSED",
-      "target_id": "glass"
-    },
-    {
-      "source_id": "scn_action_after",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_08"
-    },
-    {
-      "source_id": "evt_ba53157398d9fd48",
-      "relation": "IN_SCENE",
-      "target_id": "scn_action_after"
-    },
-    {
-      "source_id": "evt_ba53157398d9fd48",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_08"
-    },
-    {
-      "source_id": "evt_ba53157398d9fd48",
-      "relation": "PROPOSED",
-      "target_id": "wood"
-    },
-    {
-      "source_id": "scn_low_conf_review",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_09"
-    },
-    {
-      "source_id": "ins_labexample_09",
-      "relation": "CANDIDATE_OF",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "evt_9937ff8a7306fa13",
-      "relation": "IN_SCENE",
-      "target_id": "scn_low_conf_review"
-    },
-    {
-      "source_id": "evt_9937ff8a7306fa13",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_09"
-    },
-    {
-      "source_id": "evt_9937ff8a7306fa13",
-      "relation": "PROPOSED",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "scn_low_conf_review",
-      "relation": "CONTAINS",
-      "target_id": "ins_labexample_10"
-    },
-    {
-      "source_id": "ins_labexample_10",
-      "relation": "CANDIDATE_OF",
-      "target_id": "foam"
-    },
-    {
-      "source_id": "evt_c167006d35ba568e",
-      "relation": "IN_SCENE",
-      "target_id": "scn_low_conf_review"
-    },
-    {
-      "source_id": "evt_c167006d35ba568e",
-      "relation": "DETECTED",
-      "target_id": "ins_labexample_10"
-    },
-    {
-      "source_id": "evt_c167006d35ba568e",
-      "relation": "PROPOSED",
-      "target_id": "foam"
-    },
-    {
-      "source_id": "ins_labexample_10",
-      "relation": "CONFIRMED_AS",
-      "target_id": "foam"
-    },
-    {
-      "source_id": "ins_labexample_09",
-      "relation": "CONFIRMED_AS",
-      "target_id": "paperboard"
-    },
-    {
-      "source_id": "evt_b8b6e129a2d24420",
-      "relation": "REVIEWS",
-      "target_id": "ins_labexample_09"
-    },
-    {
-      "source_id": "evt_b8b6e129a2d24420",
-      "relation": "CONFIRMS",
-      "target_id": "paperboard"
+      "source_id": "comparison_scene_001_20260717_003218:C0",
+      "relation": "NEXT_SCENE",
+      "target_id": "comparison_scene_001_20260717_003218:C1"
     }
   ],
   "events": [
     {
-      "event_id": "evt_8e3058998380c794",
+      "event_id": "evt_e33b19024e19",
       "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.598865+00:00",
+      "event_time": "2026-09-26T08:08:12.794140+00:00",
       "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
+      "yolo_confidence": 0.929507,
       "bbox_2d": [
-        362.0,
-        113.0,
-        403.0,
-        163.0
+        284.0282287597656,
+        111.42992401123047,
+        416.4753723144531,
+        220.761962890625
       ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#1",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
+      "mask_ref": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\e4_windows_capture_model_c_20260926\\comparison_scene_001_20260717_003218\\before_yolo_records.json",
+      "crop_ref": "E:\\博论相关\\test_my\\windows_e4_capture\\comparison_scene_001_20260717_003218\\rgb\\C0_fixed_scene.jpg"
     },
     {
-      "event_id": "evt_1d1519a3a866ce7d",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.598931+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        165.0,
-        97.0,
-        375.0,
-        230.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#2",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_51379ed0042129b3",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.598969+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        218.0,
-        117.0,
-        287.0,
-        184.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#3",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_e51c81d227f3fef6",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.598995+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        307.0,
-        35.0,
-        443.0,
-        186.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#4",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_69317547d9f23253",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599016+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        430.0,
-        88.0,
-        483.0,
-        124.00000000000001
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#5",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_0f56454f73a9c39e",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599037+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        311.0,
-        119.0,
-        468.0,
-        390.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#6",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_ac46007cd02a4816",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599055+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        461.0,
-        118.0,
-        499.0,
-        207.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#7",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_85a847a83178a240",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599074+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        321.0,
-        218.0,
-        366.0,
-        276.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.txt#8",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_3-after_jpg.rf.7dUJB3BVukxkUS2Qgye8.jpg"
-    },
-    {
-      "event_id": "evt_832da6d26b954298",
-      "event_type": "PlanningEvent",
-      "event_time": "2026-07-11T10:34:10.599099+00:00",
-      "event_source": "task_planner",
-      "planned_action": "robot_grasp",
-      "reason": "Illustrative transition: hard_plastic selected from the author-confirmed before/after pair."
-    },
-    {
-      "event_id": "evt_37e43517e92dee48",
-      "event_type": "ExecutionEvent",
-      "event_time": "2026-07-11T10:34:10.599110+00:00",
-      "event_source": "robot_controller",
-      "action_id": "demo_robot_hard_plastic_01",
-      "physical_attempt_started": true,
-      "execution_result": "success",
-      "failure_reason": ""
-    },
-    {
-      "event_id": "evt_08d9d72e93f3b6ad",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599862+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        222.0,
-        74.0,
-        377.0,
-        238.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#1",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg"
-    },
-    {
-      "event_id": "evt_45052c14e1f1dbc7",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599915+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        81.0,
-        129.0,
-        301.0,
-        260.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#2",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg"
-    },
-    {
-      "event_id": "evt_df023af82b49d8f1",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599950+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        333.99999999999994,
-        121.00000000000001,
-        402.0,
-        239.99999999999997
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#3",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg"
-    },
-    {
-      "event_id": "evt_043d0ad22b5b1dd2",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.599981+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        134.0,
-        152.0,
-        201.0,
-        214.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#4",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg"
-    },
-    {
-      "event_id": "evt_ba53157398d9fd48",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.600012+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        226.0,
-        237.0,
-        344.0,
-        308.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.txt#5",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\image_2-after1_jpg.rf.ytuqfrBe5Um00sPjnTJd.jpg"
-    },
-    {
-      "event_id": "evt_9937ff8a7306fa13",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.600589+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.5,
-      "bbox_2d": [
-        225.0,
-        42.0,
-        894.0,
-        614.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.txt#1",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.jpg"
-    },
-    {
-      "event_id": "evt_c167006d35ba568e",
-      "event_type": "DetectionEvent",
-      "event_time": "2026-07-11T10:34:10.600619+00:00",
-      "event_source": "yolo_detector",
-      "yolo_confidence": 0.9,
-      "bbox_2d": [
-        178.0,
-        715.0,
-        477.0,
-        1017.0
-      ],
-      "mask_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\labels\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.txt#2",
-      "crop_ref": "E:\\博论相关\\test_my\\My First Project.yolov11\\train\\images\\259650ef49ebae050d60dd52614b5c02_jpg.rf.uPUYawnIXxEblhooyu00.jpg"
-    },
-    {
-      "event_id": "evt_b8b6e129a2d24420",
-      "event_type": "HumanReviewEvent",
-      "event_time": "2026-07-11T10:34:10.600642+00:00",
-      "event_source": "human_reviewer",
-      "review_action": "confirm_existing",
-      "reason": "Author-controlled example: the 0.50 paperboard candidate is confirmed from the annotation."
+      "event_id": "evt_4f2b83483f5c",
+      "event_type": "SceneTransitionEvent",
+      "event_time": "2026-09-26T08:08:12.794525+00:00",
+      "event_source": "scene_comparator",
+      "transition_type": "manual_removal",
+      "observed_outcome": "removed",
+      "matching_method": "mask_iou",
+      "change_summary": {
+        "temporal_iou_threshold": 0.3,
+        "target_correspondence": "manual_visual_audit",
+        "target_transition_detected": true,
+        "rgb_only": true,
+        "physical_robot_attempt": false
+      }
     }
   ],
   "schema": {
@@ -1368,7 +502,8 @@
         "graspability_prior",
         "vlm_review_policy",
         "default_handling_policy",
-        "visual_prototype"
+        "visual_prototype",
+        "visual_conflicts"
       ],
       "Scene": [
         "scene_id",
@@ -1442,24 +577,6 @@
       ]
     },
     "visual_attribute_enums": {
-      "dominant_color": [
-        "clear",
-        "white",
-        "light_gray",
-        "gray",
-        "dark_gray",
-        "black",
-        "brown",
-        "yellow_brown",
-        "red_brown",
-        "yellow",
-        "silver",
-        "rust_brown",
-        "light_green",
-        "light_blue",
-        "mixed",
-        "unknown"
-      ],
       "transparency": [
         "transparent",
         "translucent",
@@ -1467,42 +584,38 @@
         "unknown"
       ],
       "glossiness": [
-        "low",
-        "medium",
         "high",
-        "metallic",
+        "medium",
+        "low",
         "unknown"
       ],
       "surface_texture": [
-        "rough",
         "smooth",
-        "powdery",
+        "rough",
         "granular",
-        "fibrous",
         "porous",
-        "wrinkled",
+        "fibrous",
         "layered",
-        "wood_grain",
+        "wrinkled",
         "unknown"
       ],
-      "edge_fracture": [
+      "edge_shape": [
         "sharp",
-        "blunt",
-        "flat_broken",
-        "irregular_broken",
+        "angular",
+        "regular",
+        "rounded",
+        "irregular",
         "torn",
-        "folded",
-        "layered_break",
         "unknown"
       ],
-      "shape_form": [
+      "shape_hint": [
         "block_like",
-        "thin_plate",
+        "slab_like",
         "sheet_like",
+        "shard_like",
         "film_like",
         "rod_like",
-        "irregular_chunk",
-        "fragment",
+        "irregular_fragment",
         "unknown"
       ]
     },
@@ -1518,9 +631,13 @@
         "unknown"
       ],
       "vlm_consistency": [
+        "agree",
+        "disagree",
+        "unknown",
+        "invalid",
+        "not_checked",
         "support",
-        "conflict",
-        "not_checked"
+        "conflict"
       ],
       "current_handling_policy": [
         "auto_allowed",
@@ -1554,7 +671,7 @@
         "trigger": "YOLO 或已审核标注产生置信度不低于 proposal_threshold 的候选。",
         "preconditions": [
           "Scene 已创建",
-          "候选类别属于 11 类词表"
+          "候选类别属于 10 类运行时词表"
         ],
         "relations": [
           "IN_SCENE->Scene",
@@ -1572,10 +689,25 @@
       "VLMReviewEvent": {
         "source": "vlm_service",
         "attributes": [
+          "protocol_version",
+          "model_name",
+          "prompt_version",
+          "response_valid",
+          "top_1_class",
+          "top_2_class",
+          "evidence_for_top_1",
+          "evidence_against_top_1",
+          "agreement",
+          "reason",
+          "latency_ms",
+          "input_tokens",
+          "output_tokens",
+          "thresholds",
           "image_quality",
           "visual_attributes",
           "consistency",
-          "reason"
+          "visual_consistency_score",
+          "fusion_score"
         ],
         "attribute_enums": {
           "image_quality": [
@@ -1585,10 +717,17 @@
           ],
           "consistency": [
             "support",
-            "conflict"
+            "conflict",
+            "insufficient"
+          ],
+          "agreement": [
+            "agree",
+            "disagree",
+            "unknown",
+            "invalid"
           ]
         },
-        "trigger": "置信度或类别策略要求 VLM 复核，并且 crop 可用。",
+        "trigger": "Tr <= YOLO 置信度 < Ta，VLM 调用已经发生，并得到有效响应或可审计失败。",
         "preconditions": [
           "ObjectInstance 已存在",
           "CANDIDATE_OF 已存在"
@@ -1598,8 +737,10 @@
           "CHECKS_AGAINST->WasteCategory"
         ],
         "effects": [
-          "support：设置 vlm_consistency=support、recognition_status=accepted，并创建 CONFIRMED_AS",
-          "conflict：设置 vlm_consistency=conflict、recognition_status=unknown、robot_forbidden，并创建 UnknownSample"
+          "Top-1 与 YOLO 类别一致：设置 vlm_consistency=agree、recognition_status=accepted，并创建 CONFIRMED_AS",
+          "Top-1 不一致或为 unknown：设置 disagree/unknown 与 recognition_status=review_required，不自动改类",
+          "响应无效或调用失败：设置 vlm_consistency=invalid 与 recognition_status=review_required",
+          "VLMReviewEvent 不直接创建 UnknownSample；只有 HumanReviewEvent.mark_unknown 才创建"
         ]
       },
       "DepthUpdateEvent": {
@@ -1717,9 +858,54 @@
         ],
         "effects": [
           "attempt_count += 1",
-          "success：task_status=completed",
-          "failure：task_status=failed",
+          "控制器成功：task_status 保持 processing，等待动作后视觉确认",
+          "控制器失败：task_status=failed",
           "重新规划前强制采集 RGB-D 并创建新 Scene"
+        ]
+      },
+      "SceneTransitionEvent": {
+        "source": "scene_comparator",
+        "attributes": [
+          "transition_type",
+          "observed_outcome",
+          "matching_method",
+          "change_summary"
+        ],
+        "attribute_enums": {
+          "transition_type": [
+            "manual_removal",
+            "robot_action"
+          ],
+          "observed_outcome": [
+            "removed",
+            "still_present",
+            "uncertain"
+          ],
+          "matching_method": [
+            "manual_correspondence",
+            "track_id",
+            "mask_iou",
+            "appearance"
+          ]
+        },
+        "trigger": "动作前后两个 Scene 均已创建，并完成目标对应关系与可见变化判定。",
+        "preconditions": [
+          "before_scene 与 after_scene 均存在",
+          "目标 ObjectInstance 已存在",
+          "robot_action 类型必须关联一个已有 ExecutionEvent"
+        ],
+        "relations": [
+          "FROM_SCENE->before Scene",
+          "TO_SCENE->after Scene",
+          "UPDATES->ObjectInstance",
+          "VALIDATES->ExecutionEvent when robot_action",
+          "before Scene-NEXT_SCENE->after Scene"
+        ],
+        "effects": [
+          "removed：task_status=completed",
+          "robot_action 且 still_present：task_status=failed",
+          "uncertain：保持 processing 并等待复核",
+          "manual_removal 不增加 attempt_count"
         ]
       },
       "KnowledgeEvolutionEvent": {
@@ -1756,8 +942,18 @@
     }
   },
   "provenance": {
-    "evidence_level": "illustrative_scenario_not_robot_validation",
-    "model_inference_used": false,
+    "evidence_level": "measured_e4_target_projection",
+    "model_inference_used": true,
     "training_used": false
+  },
+  "ui_case": {
+    "case_id": "comparison_scene_001_20260717_003218",
+    "target_instance_id": "ins_e4_measured_01",
+    "before_image": "/data/kg-evidence/e4-003218-before.jpg",
+    "after_image": "/data/kg-evidence/e4-003218-after.jpg",
+    "target_route": "direct_yolo_accept",
+    "observed_outcome": "removed",
+    "scope": "one manually corresponded target; not full-scene identity tracking",
+    "physical_robot_attempt": false
   }
 }

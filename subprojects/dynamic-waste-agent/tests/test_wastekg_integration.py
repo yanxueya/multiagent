@@ -27,22 +27,36 @@ class WasteKgIntegrationTests(unittest.TestCase):
 
         def perceive(scene_id, state):
             objects = []
+            scene_transition = None
             if scene_id == "scene_001":
                 objects = [
                     DetectedObject(
-                        "track_brick_01",
-                        "brick",
+                        "track_hard_plastic_01",
+                        "hard_plastic",
                         0.95,
                         yolo_confidence=0.95,
                         depth_valid_ratio=0.90,
                         occlusion_state="none",
                     )
                 ]
+            elif scene_id == "scene_002":
+                execution = dict(state["last_execution_result"])
+                scene_transition = {
+                    "before_scene_id": "scene_001",
+                    "after_scene_id": "scene_002",
+                    "target_instance_id": "hard_plastic_01",
+                    "transition_type": "robot_action",
+                    "observed_outcome": "removed",
+                    "matching_method": "manual_correspondence",
+                    "change_summary": {"target_present_after": False},
+                    "execution_event_id": execution["execution_event_id"],
+                }
             return {
                 "status": "complete",
                 "scene_id": scene_id,
                 "observation": Observation(frame_id=scene_id, source="camera", objects=objects),
                 "perception_completed": True,
+                **({"scene_transition": scene_transition} if scene_transition else {}),
             }
 
         runtime.candidate_loader = adapter.candidate_loader
@@ -58,17 +72,18 @@ class WasteKgIntegrationTests(unittest.TestCase):
             {
                 "task_id": "kg_closed_loop",
                 "operation_mode": "supervised_execution",
-                "user_goal": {"goal_type": "sort", "target_categories": ["brick"]},
+                "user_goal": {"goal_type": "sort", "target_categories": ["hard_plastic"]},
             },
             config=build_thread_config("kg-closed-loop-thread"),
         )
 
         self.assertTrue(result.get("task_completed", False), result)
         self.assertEqual(list(graph.scenes), ["scene_001", "scene_002"])
-        self.assertEqual(graph.instances["brick_01"].task_status, "completed")
-        self.assertEqual(graph.instances["brick_01"].attempt_count, 1)
+        self.assertEqual(graph.instances["hard_plastic_01"].task_status, "completed")
+        self.assertEqual(graph.instances["hard_plastic_01"].attempt_count, 1)
         self.assertEqual(sum(event.event_type == "PlanningEvent" for event in graph.events), 1)
         self.assertEqual(sum(event.event_type == "ExecutionEvent" for event in graph.events), 1)
+        self.assertEqual(sum(event.event_type == "SceneTransitionEvent" for event in graph.events), 1)
         self.assertTrue(adapter.action_already_executed(result["last_execution_result"]["action_id"]))
         self.assertEqual(runtime.transient_objects, {})
 

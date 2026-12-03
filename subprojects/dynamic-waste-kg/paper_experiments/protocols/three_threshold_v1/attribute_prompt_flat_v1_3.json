@@ -1,0 +1,12 @@
+{
+  "version": "attribute_evidence_flat_v1_3",
+  "status": "user_approved_runtime_candidate_no_remote_calls",
+  "created_on": "2026-09-10",
+  "system_file": "attribute_system_flat_v1_3.txt",
+  "system_sha256": "624e5a76b0ca0c7f851a9f4672b7d041f2eab5d897b6883cd24c283efb942d0e",
+  "user_file": "attribute_user_flat_v1_3.txt",
+  "user_sha256": "87dffde7a3b679c9cd98e3898b872a1be204085781c513de96fbb69c955a6959",
+  "response_shape": "fixed_triplet_arrays",
+  "structure_values": ["present", "unknown"],
+  "remote_calls_performed": false
+}

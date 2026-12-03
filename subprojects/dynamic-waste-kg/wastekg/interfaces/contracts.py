@@ -7,6 +7,7 @@ from typing import Any, Dict, List, Optional
 from uuid import uuid4
 
 from wastekg.core.models import BBox2D, BBox3D, Observation, Quaternion, Vector3, DetectedObject, DetectedRelation
+from wastekg.core.taxonomy import canonicalize_category_name
 from wastekg.graph.query import build_planning_context
 from wastekg.graph.store import KnowledgeGraph
 
@@ -19,6 +20,7 @@ class VisionDetection:
     temp_id: str
     yolo_class_name: str
     yolo_confidence: float
+    stable_track_id: str = ""
     llm_class_name: str = ""
     llm_confidence: float = 0.0
     bbox_2d: Optional[BBox2D] = None
@@ -40,22 +42,27 @@ class VisionDetection:
 
     def has_hazard_review(self) -> bool:
         return (
-            self.llm_class_name in UNKNOWN_REVIEW_CLASSES
+            canonicalize_category_name(self.llm_class_name) in UNKNOWN_REVIEW_CLASSES
             and self.llm_confidence >= UNKNOWN_REVIEW_MIN_CONFIDENCE
         )
 
     def has_review_conflict(self) -> bool:
+        yolo_class = canonicalize_category_name(self.yolo_class_name)
+        llm_class = canonicalize_category_name(self.llm_class_name)
         return self.metadata.get("review_decision") == "conflict" or (
             bool(self.llm_class_name)
-            and self.llm_class_name != self.yolo_class_name
-            and self.llm_class_name not in UNKNOWN_REVIEW_CLASSES
+            and llm_class != yolo_class
+            and llm_class not in UNKNOWN_REVIEW_CLASSES
         )
 
     def resolved_class_name(self) -> str:
         # 类别节点通过 CANDIDATE_OF/CONFIRMED_AS 表达；VLM 冲突只改变识别状态。
-        return self.yolo_class_name
+        return canonicalize_category_name(self.yolo_class_name)
 
     def recognition_status(self) -> str:
+        explicit = str(self.metadata.get("recognition_status", "")).lower()
+        if explicit in {"accepted", "review_required", "unknown"}:
+            return explicit
         decision = str(self.metadata.get("review_decision", "")).lower()
         if self.has_hazard_review() or self.has_review_conflict() or decision in {"unknown", "conflict"}:
             return "unknown"
@@ -64,18 +71,23 @@ class VisionDetection:
         return "accepted"
 
     def resolved_confidence(self) -> float:
+        if self.metadata.get("verification_protocol") == "pure_qwen_top1_v3":
+            return self.yolo_confidence
         if self.has_hazard_review():
             return self.llm_confidence
         return self.yolo_confidence
 
     def review_status(self) -> str:
+        explicit = str(self.metadata.get("review_status", ""))
+        if explicit in {"not_reviewed", "review_agreed", "human_review_required", "review_conflict"}:
+            return explicit
         if self.has_hazard_review():
             return "human_review_required"
         if self.metadata.get("need_human_review"):
             return "human_review_required"
         if not self.llm_class_name:
             return "not_reviewed"
-        if self.llm_class_name == self.yolo_class_name:
+        if canonicalize_category_name(self.llm_class_name) == self.resolved_class_name():
             return "review_agreed"
         return "review_conflict"
 
@@ -129,13 +141,28 @@ class ExecutionFeedback:
     observed_changes: Dict[str, Any] = field(default_factory=dict)
     metadata: Dict[str, Any] = field(default_factory=dict)
 
+
+@dataclass(slots=True)
+class SceneTransitionFeedback:
+    """动作后视觉复核契约；人工移除与机器人动作共用，但证据来源分开。"""
+
+    before_scene_id: str
+    after_scene_id: str
+    target_instance_id: str
+    transition_type: str
+    observed_outcome: str
+    matching_method: str
+    change_summary: Dict[str, Any] = field(default_factory=dict)
+    execution_event_id: str = ""
+
 # 将感知边界契约转换为知识图谱内部 Observation。
 def vision_packet_to_observation(packet: VisionPacket) -> Observation:
     objects = [
         DetectedObject(
             temp_id=detection.temp_id,
-            class_name=detection.yolo_class_name,
+            class_name=detection.resolved_class_name(),
             confidence=detection.yolo_confidence,
+            stable_track_id=detection.stable_track_id,
             yolo_confidence=detection.yolo_confidence,
             bbox_2d=detection.bbox_2d,
             mask_ref=detection.mask_ref,
@@ -161,7 +188,10 @@ def vision_packet_to_observation(packet: VisionPacket) -> Observation:
                 "llm_confidence": detection.llm_confidence,
                 "final_confidence": detection.resolved_confidence(),
                 "review_status": detection.review_status(),
-                "candidate_class": detection.metadata.get("candidate_class", detection.yolo_class_name),
+                "candidate_class": canonicalize_category_name(
+                    str(detection.metadata.get("candidate_class", detection.yolo_class_name))
+                ),
+                "source_yolo_class": detection.yolo_class_name,
                 "recognition_status": detection.recognition_status(),
                 "bbox_2d": list(detection.bbox_2d) if detection.bbox_2d is not None else detection.metadata.get("bbox_2d"),
                 "mask_ref": detection.mask_ref or detection.metadata.get("mask_ref", ""),
@@ -220,8 +250,10 @@ def build_langgraph_state(graph: KnowledgeGraph, request: Optional[PlannerReques
         "current_scene_id": current_scene_id,
         "scene_is_fresh": bool(current_scene_id),
         "perception_completed": bool(current_scene_id),
+        "post_action_observation_pending": False,
         "review_instance_ids": review_ids,
         "eligible_instance_ids": list(planning_context["eligible_instance_ids"]),
+        "unresolved_instance_ids": [],
         "current_plan": {},
         "plan_validated": False,
         "replan_required": True,
@@ -269,4 +301,31 @@ def apply_execution_feedback(graph: KnowledgeGraph, feedback: ExecutionFeedback)
         "target_instance_id": feedback.target_instance_id,
         "status": feedback.status,
         "event_recorded": True,
+        "execution_event_id": graph.events[-1].event_id,
+        "post_action_observation_required": result == "success",
+    }
+
+
+def apply_scene_transition_feedback(
+    graph: KnowledgeGraph,
+    feedback: SceneTransitionFeedback,
+) -> Dict[str, Any]:
+    """把动作后的图像证据写入 KG，并据此更新对象任务状态。"""
+
+    event = graph.record_scene_transition(
+        feedback.before_scene_id,
+        feedback.after_scene_id,
+        feedback.target_instance_id,
+        transition_type=feedback.transition_type,
+        observed_outcome=feedback.observed_outcome,
+        matching_method=feedback.matching_method,
+        change_summary=feedback.change_summary,
+        execution_event_id=feedback.execution_event_id,
+    )
+    return {
+        "event_recorded": True,
+        "event_id": event.event_id,
+        "target_instance_id": feedback.target_instance_id,
+        "observed_outcome": feedback.observed_outcome,
+        "task_status": graph.instances[feedback.target_instance_id].task_status,
     }

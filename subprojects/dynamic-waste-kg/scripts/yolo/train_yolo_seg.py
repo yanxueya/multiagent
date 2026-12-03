@@ -15,7 +15,7 @@ from wastekg.yolo.ultralytics_runtime import prepare_ultralytics_runtime
 
 
 def _build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Train a YOLO segmentation model for the 11-class waste dataset (historical directory: waste12_yolo).")
+    parser = argparse.ArgumentParser(description="Train a YOLO instance-segmentation model from an explicit dataset YAML and initialization weight.")
     parser.add_argument("--data", type=Path, default=Path("datasets/waste12_yolo/data.yaml"))
     parser.add_argument("--model", default="yolo11n-seg.pt")
     parser.add_argument("--epochs", type=int, default=80)
@@ -31,6 +31,10 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--close-mosaic", type=int, default=10)
     parser.add_argument("--optimizer", default="auto")
+    parser.add_argument("--lr0", type=float, default=None, help="Initial learning rate; use an explicit optimizer to avoid auto overrides.")
+    parser.add_argument("--lrf", type=float, default=None)
+    parser.add_argument("--save-period", type=int, default=-1)
+    parser.add_argument("--seed", type=int, default=0)
     return parser
 
 
@@ -57,9 +61,15 @@ def main() -> int:
         "resume": args.resume,
         "close_mosaic": args.close_mosaic,
         "optimizer": args.optimizer,
+        "save_period": args.save_period,
+        "seed": args.seed,
     }
     if args.batch is not None:
         train_kwargs["batch"] = args.batch
+    if args.lr0 is not None:
+        train_kwargs["lr0"] = args.lr0
+    if args.lrf is not None:
+        train_kwargs["lrf"] = args.lrf
     model.train(**train_kwargs)
     return 0
 

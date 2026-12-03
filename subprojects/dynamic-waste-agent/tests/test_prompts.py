@@ -8,6 +8,18 @@ PROMPTS = Path(__file__).resolve().parents[1] / "agent_system" / "prompts"
 
 
 class PromptContractTests(unittest.TestCase):
+    def test_vlm_runtime_boundary_and_insufficient_evidence_are_explicit(self) -> None:
+        perception = (PROMPTS / 'agents/perception.md').read_text(encoding='utf-8')
+        module = (PROMPTS / 'modules/vlm_reviewer.md').read_text(encoding='utf-8')
+        self.assertIn('accept_threshold = 0.85', perception)
+        self.assertNotIn('0.75', perception)
+        for text in (perception, module):
+            self.assertIn('contamination_hint', text)
+            self.assertIn('insufficient', text)
+            self.assertIn('离线基线', text)
+        self.assertIn('接受覆盖率', perception)
+        self.assertIn('完整属性一致性复核', module)
+
     def test_supervisor_prompt_defines_three_modes_and_one_route(self) -> None:
         text = (PROMPTS / "agents" / "supervisor.md").read_text(encoding="utf-8")
         for token in ("exploration", "supervised_execution", "human_collaboration", '"next_step"'):

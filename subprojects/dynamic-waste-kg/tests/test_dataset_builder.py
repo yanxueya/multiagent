@@ -56,7 +56,7 @@ class DatasetBuilderTests(unittest.TestCase):
             self.assertTrue((out_root / "data.yaml").exists())
             self.assertTrue((out_root / "labels" / "train" / "codd_sample.txt").exists())
             self.assertTrue((out_root / "labels" / "train" / "instseg_img.txt").exists())
-            self.assertEqual(summary["splits"]["train"]["by_class"]["concrete"], 1)
+            self.assertEqual(summary["splits"]["train"]["by_class"]["mineral_aggregate"], 1)
             self.assertEqual(summary["splits"]["train"]["by_class"]["paperboard"], 1)
 
 

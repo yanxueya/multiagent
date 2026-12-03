@@ -38,6 +38,7 @@ class CategorySpec:
     vlm_review_policy: str = "threshold_based"
     default_handling_policy: str = "human_confirmation_required"
     visual_prototype: Dict[str, List[str]] = field(default_factory=dict)
+    visual_conflicts: Dict[str, List[str]] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         if not self.name:
@@ -53,6 +54,16 @@ class CategorySpec:
             invalid = set(values) - set(VISUAL_ATTRIBUTE_ENUMS[field_name])
             if invalid:
                 raise ValueError(f"Unsupported {field_name} values: {sorted(invalid)}")
+        unknown_conflict_fields = set(self.visual_conflicts) - set(VISUAL_ATTRIBUTE_ENUMS)
+        if unknown_conflict_fields:
+            raise ValueError(f"Unsupported visual_conflicts fields: {sorted(unknown_conflict_fields)}")
+        for field_name, values in self.visual_conflicts.items():
+            invalid = set(values) - set(VISUAL_ATTRIBUTE_ENUMS[field_name])
+            if invalid:
+                raise ValueError(f"Unsupported conflict {field_name} values: {sorted(invalid)}")
+            overlap = set(values) & set(self.visual_prototype.get(field_name, []))
+            if overlap:
+                raise ValueError(f"Support/conflict overlap for {field_name}: {sorted(overlap)}")
 
     @property
     def category_name(self) -> str:
@@ -67,6 +78,7 @@ class CategorySpec:
             "vlm_review_policy": self.vlm_review_policy,
             "default_handling_policy": self.default_handling_policy,
             "visual_prototype": {key: list(values) for key, values in self.visual_prototype.items()},
+            "visual_conflicts": {key: list(values) for key, values in self.visual_conflicts.items()},
         }
 
 
@@ -77,6 +89,7 @@ class DetectedObject:
     temp_id: str
     class_name: str
     confidence: float
+    stable_track_id: str = ""
     yolo_confidence: float = 0.0
     bbox_2d: Optional[BBox2D] = None
     mask_ref: str = ""
@@ -261,7 +274,7 @@ class RelationEdge:
 
 @dataclass(slots=True)
 class GraphEvent:
-    """七类事件节点的统一容器，字段集合由事件类型严格约束。"""
+    """事件节点的统一容器，字段集合由事件类型严格约束。"""
 
     event_type: str
     event_source: str = ""
@@ -282,9 +295,31 @@ class GraphEvent:
             raise ValueError(f"Unsupported {self.event_type} attributes: {sorted(unsupported)}")
         enum_fields = EVENT_DEFINITIONS[self.event_type]["attribute_enums"]
         for field_name, allowed in enum_fields.items():
+            # VLMReviewEvent 同时支持当前 Top-1 协议与旧属性融合事件；
+            # 两套 profile 的枚举字段互斥，因此只校验实际出现的字段。
+            if self.event_type == "VLMReviewEvent" and field_name not in self.attributes:
+                continue
             value = self.attributes.get(field_name)
             if value not in allowed:
                 raise ValueError(f"Unsupported {self.event_type}.{field_name}: {value}")
+        if self.event_type == "VLMReviewEvent":
+            current_required = {
+                "protocol_version", "model_name", "prompt_version", "response_valid",
+                "top_1_class", "top_2_class", "evidence_for_top_1", "evidence_against_top_1",
+                "agreement", "reason", "latency_ms", "input_tokens", "output_tokens", "thresholds",
+            }
+            legacy_required = {
+                "image_quality", "visual_attributes", "consistency", "reason",
+                "visual_consistency_score", "fusion_score",
+            }
+            is_current = bool({"protocol_version", "agreement"} & set(self.attributes))
+            is_legacy = bool({"image_quality", "consistency"} & set(self.attributes))
+            if is_current == is_legacy:
+                raise ValueError("VLMReviewEvent must use exactly one current or legacy attribute profile")
+            required = current_required if is_current else legacy_required
+            missing = required - set(self.attributes)
+            if missing:
+                raise ValueError(f"Missing VLMReviewEvent attributes: {sorted(missing)}")
 
     @property
     def timestamp(self) -> datetime:

@@ -1,0 +1,63 @@
+{
+  "protocol_version": "attribute_evidence_v1",
+  "status": "candidate_for_pilot",
+  "created_on": "2026-09-08",
+  "runtime_integrated": false,
+  "remote_calls_performed": false,
+  "files": {
+    "attribute_system_v1.txt": {
+      "sha256": "ca4f9d07d6d5ee901337a98d69d87b1716587996a3a03b7bf5f6ce526db4e4b5",
+      "bytes": 1124
+    },
+    "attribute_user_v1.txt": {
+      "sha256": "a7fbf64630d838bf9e11cdcc0336f6d1ad66c79c5e39786da4e205e45d4c09dd",
+      "bytes": 7086
+    },
+    "attribute_response_schema_v1.json": {
+      "sha256": "92776d3171584bf18c73ec1875edcbc721ded2eca95d4b2e7c9335005e8e7f2b",
+      "bytes": 28550
+    },
+    "attribute_response_example_v1.json": {
+      "sha256": "d139783187ca6b4f4d02c0311b70264021553b444bc175b063ef559ed6b8a9a4",
+      "bytes": 2129
+    }
+  },
+  "request": {
+    "model": "zai-org/GLM-4.5V",
+    "base_url": "https://api.siliconflow.cn/v1",
+    "temperature": 0,
+    "enable_thinking": false,
+    "max_tokens": 3072,
+    "timeout_seconds": 120,
+    "response_format": "omitted",
+    "other_sampling_parameters": "omitted",
+    "message_order": [
+      "system_file",
+      "user_file_then_original_crop_then_marker_crop"
+    ]
+  },
+  "images": {
+    "padding_each_side": 0.2,
+    "max_long_side": 1024,
+    "upscale": false,
+    "format": "PNG",
+    "rgb_downsample": "INTER_AREA",
+    "mask_resize": "INTER_NEAREST",
+    "marker": "all_external_mask_contours_no_fill",
+    "marker_outline_rgb": [
+      0,
+      0,
+      0
+    ],
+    "marker_outline_width_px": 4,
+    "marker_inner_rgb": [
+      255,
+      0,
+      255
+    ],
+    "marker_inner_width_px": 2,
+    "fallback": "predicted_bbox",
+    "use_gt": false
+  },
+  "validation": "json_syntax_vocab_example_fields_and_hashes_checked; full_jsonschema_validation_not_run_missing_dependency; pilot_pending"
+}

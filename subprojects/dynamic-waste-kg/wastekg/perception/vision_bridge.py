@@ -64,13 +64,22 @@ def _pick_first(mapping: Mapping[str, Any], *keys: str, default: Any = None) -> 
 
 def vision_detection_from_record(record: Mapping[str, Any]) -> VisionDetection:
     # 这个适配器让你可以把 YOLO 原始输出、LLM 复核结果或中间 JSON 记录统一成同一种结构。
+    metadata = dict(record.get("metadata", {}))
+    stable_track_id = _pick_first(
+        record,
+        "stable_track_id",
+        "track_id",
+        default=metadata.get("stable_track_id") or metadata.get("track_id") or "",
+    )
     return VisionDetection(
         temp_id=str(_pick_first(record, "temp_id", "id", default="unknown")),
         yolo_class_name=canonicalize_category_name(str(_pick_first(record, "yolo_class_name", "class_name", "label", default="unknown"))),
         yolo_confidence=float(_pick_first(record, "yolo_confidence", "confidence", default=0.0)),
+        stable_track_id=str(stable_track_id),
         llm_class_name=canonicalize_category_name(str(_pick_first(record, "llm_class_name", default=""))),
         llm_confidence=float(_pick_first(record, "llm_confidence", default=0.0)),
-        bbox_2d=_as_bbox2d(_pick_first(record, "bbox_2d", "bbox", default=None)),
+        # bbox_xyxy: YOLO records 的顶层字段（像素坐标），缺失时才回退 legacy 键。
+        bbox_2d=_as_bbox2d(_pick_first(record, "bbox_2d", "bbox", "bbox_xyxy", default=None)),
         mask_ref=str(_pick_first(record, "mask_ref", default="")),
         crop_ref=str(_pick_first(record, "crop_ref", default="")),
         center_xyz=_as_vector3(_pick_first(record, "center_xyz", "center", default=None)),
@@ -85,7 +94,7 @@ def vision_detection_from_record(record: Mapping[str, Any]) -> VisionDetection:
         occlusion_state=str(_pick_first(record, "occlusion_state", default="unknown")),
         grasp_candidates=list(_pick_first(record, "grasp_candidates", default=[])),
         safe_grasp_score=float(_pick_first(record, "safe_grasp_score", default=0.0)),
-        metadata=dict(record.get("metadata", {})),
+        metadata=metadata,
     )
 
 

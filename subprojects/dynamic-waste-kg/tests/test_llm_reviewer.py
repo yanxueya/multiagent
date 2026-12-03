@@ -1,4 +1,4 @@
-﻿"""验证 test llm reviewer 相关功能。"""
+"""验证 test llm reviewer 相关功能。"""
 
 import json
 import os
@@ -22,6 +22,19 @@ class FakeHTTPResponse:
 
     def read(self):
         return json.dumps(self.payload).encode("utf-8")
+
+
+def _make_evidence() -> dict:
+    """生成临时三图证据（无图纯文本调用已被 reviewer 禁止）。"""
+    import tempfile as _tempfile
+
+    root = Path(_tempfile.mkdtemp(prefix="wastekg_reviewer_test_"))
+    evidence_paths: dict = {}
+    for name in ("original_image", "crop_image", "mask_overlay_image"):
+        path = root / f"{name}.jpg"
+        path.write_bytes(b"jpeg-bytes")
+        evidence_paths[name] = str(path)
+    return {"visual_evidence": evidence_paths}
 
 
 class OpenAICompatibleReviewerTests(unittest.TestCase):
@@ -53,7 +66,13 @@ class OpenAICompatibleReviewerTests(unittest.TestCase):
         image_blocks = [block for block in content if block["type"] == "image_url"]
         self.assertEqual(len(image_blocks), 3)
         self.assertTrue(all(block["image_url"]["url"].startswith("data:image/jpeg;base64,") for block in image_blocks))
-        self.assertIn("hypothesis_check", content[0]["text"])
+        # 新架构: VLM 两阶段证据提取 -- 第一阶段盲提取，第二阶段才出现候选类别
+        self.assertIn("attribute_relations", content[0]["text"])
+        self.assertIn("observability", content[0]["text"])
+        # 顺序抗锚定: 第一阶段属性提取必须出现在候选类名之前
+        self.assertLess(content[0]["text"].index("【第一阶段"), content[0]["text"].index("glass"))
+        # 置信度不得进入提示词
+        self.assertNotIn("0.61", content[0]["text"])
 
     def test_visual_evidence_can_skip_original_image_for_batch_mode(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -81,6 +100,59 @@ class OpenAICompatibleReviewerTests(unittest.TestCase):
         content = payload["messages"][1]["content"]
         image_blocks = [block for block in content if block["type"] == "image_url"]
         self.assertEqual(len(image_blocks), 2)
+
+    def test_parses_two_stage_evidence_schema(self) -> None:
+        """两阶段 schema: 嵌套 {value, observability} + hypothesis_check 逐维关系。"""
+        reviewer = OpenAICompatibleReviewer(
+            LLMReviewerConfig(api_key="k", base_url="https://provider.example/api", model="m")
+        )
+        response = {
+            "choices": [
+                {
+                    "message": {
+                        "content": json.dumps(
+                            {
+                                "visual_attributes": {
+                                    "dominant_color": {"value": "gray", "observability": "high"},
+                                    "transparency": {"value": "opaque", "observability": "high"},
+                                    "glossiness": {"value": "low", "observability": "medium"},
+                                    "surface_texture": {"value": "granular", "observability": "high"},
+                                    "edge_shape": {"value": "sharp_edge", "observability": "medium"},
+                                    "shape_hint": {"value": "irregular_chunk", "observability": "high"},
+                                    "surface_condition": {"value": "clean", "observability": "low"},
+                                },
+                                "hypothesis_check": {
+                                    "yolo_top1": "concrete",
+                                    "attribute_relations": {
+                                        "dominant_color": "support",
+                                        "surface_texture": "support",
+                                        "glossiness": "unknown",
+                                    },
+                                    "overall_evidence": "support",
+                                    "possible_confusing_classes": ["brick"],
+                                    "reason": "无明确冲突",
+                                },
+                            },
+                            ensure_ascii=False,
+                        )
+                    }
+                }
+            ]
+        }
+
+        result = reviewer._review_result_from_response(
+            response, yolo_class_name="concrete", allowed_classes=["concrete"]
+        )
+
+        self.assertEqual(result.decision, "evidence_only")
+        self.assertEqual(result.visual_attributes["surface_condition"], "clean")
+        self.assertEqual(result.visual_attributes["edge_shape"], "sharp_edge")
+        self.assertEqual(result.evidence_reliability["glossiness"], "medium")
+        self.assertEqual(result.evidence_reliability["surface_condition"], "low")
+        self.assertEqual(result.attribute_relations["dominant_color"], "support")
+        self.assertEqual(result.vlm_overall_evidence, "support")
+        self.assertEqual(result.possible_confusing_classes, ["brick"])
+        self.assertEqual(result.consistency_score, 0.0)  # VLM 不给数值分数
 
     def test_uses_generic_llm_environment_variables(self) -> None:
         with patch.dict(
@@ -136,7 +208,7 @@ class OpenAICompatibleReviewerTests(unittest.TestCase):
                 reviewer = OpenAICompatibleReviewer()
 
         payload = reviewer._build_payload(
-            "crop_001.jpg",
+            _make_evidence(),
             yolo_class_name="brick",
             yolo_confidence=0.8,
             allowed_classes=["brick", "glass"],
@@ -182,13 +254,19 @@ class OpenAICompatibleReviewerTests(unittest.TestCase):
             )
         )
 
-        with patch("urllib.request.urlopen", fake_urlopen):
-            result = reviewer.review(
-                {"image_ref": "crop_001.jpg"},
-                yolo_class_name="glass",
-                yolo_confidence=0.61,
-                allowed_classes=["glass", "brick"],
-            )
+        with tempfile.TemporaryDirectory() as temp_dir:
+            evidence_paths = {}
+            for name in ("original_image", "crop_image", "mask_overlay_image"):
+                path = Path(temp_dir) / f"{name}.jpg"
+                path.write_bytes(b"jpeg-bytes")
+                evidence_paths[name] = str(path)
+            with patch("urllib.request.urlopen", fake_urlopen):
+                result = reviewer.review(
+                    {"visual_evidence": evidence_paths},
+                    yolo_class_name="glass",
+                    yolo_confidence=0.61,
+                    allowed_classes=["glass", "brick"],
+                )
 
         self.assertEqual(captured["url"], "https://provider.example/api/chat/completions")
         self.assertEqual(captured["headers"]["Authorization"], "Bearer test-key")
@@ -315,7 +393,7 @@ class OpenAICompatibleReviewerTests(unittest.TestCase):
         )
 
         payload = reviewer._build_payload(
-            "crop_001.jpg",
+            _make_evidence(),
             yolo_class_name="brick",
             yolo_confidence=0.8,
             allowed_classes=["brick", "glass"],

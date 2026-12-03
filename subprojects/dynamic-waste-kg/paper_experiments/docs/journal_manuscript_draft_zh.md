@@ -1,5 +1,9 @@
 # 面向复杂动态建筑废弃物环境的人机协同自治决策：融合实例分割、大模型复核与动态知识图谱的多智能体框架
 
+<!-- vlm-consistency-20260904 -->
+> 历史草稿/协议：保留当时实验与设计，不作为当前 VLM 配置或实现依据。旧 C1/C2 编号、模型与数据结果不得直接替代当前三组实验对照。当前方案及实现状态见[统一逻辑](../../docs/vlm_system_logic_zh.md)；文中模型可用性与既有统计未在本轮重新验证。
+
+
 > 期刊论文草稿版本。本文参考了“LLM-informed multi-agent AI system for drone-based visual inspection for infrastructure”的论文组织方式，但研究对象、系统任务、数据结构和实验内容均围绕本项目重新组织。  
 > 目标期刊方向可考虑：Automation in Construction、Advanced Engineering Informatics、Journal of Building Engineering、Engineering, Construction and Architectural Management 等。
 

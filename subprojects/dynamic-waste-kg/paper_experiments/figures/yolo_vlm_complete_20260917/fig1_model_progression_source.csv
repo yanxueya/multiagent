@@ -1,0 +1,8 @@
+﻿model,domain,mask_map50_95
+A: public baseline,Public test,76.785
+A: public baseline,Laboratory test,38.353
+B: lab fine-tune,Laboratory test,90.054
+B: lab fine-tune,Historical public subset,29.17
+C: mixed fine-tune,Public test,76.17
+C: mixed fine-tune,Laboratory test,89.62
+C: mixed fine-tune,Historical public subset,63.26

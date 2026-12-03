@@ -1,0 +1,62 @@
+{
+  "claim": "Confidence routing limits VLM calls; independent Top-1 agreement confirms existing YOLO hypotheses, while KG stores state and evidence for subsequent observation updates.",
+  "archetype": "schematic-led composite",
+  "backend": "Python / matplotlib",
+  "dimensions_mm": [
+    183,
+    184
+  ],
+  "raster_dpi": 600,
+  "formats": [
+    "SVG with editable text",
+    "PDF TrueType",
+    "PNG",
+    "LZW TIFF"
+  ],
+  "statistics": "No quantitative result is represented in this schematic.",
+  "panel_map": {
+    "a": "RGB and fixed YOLO C",
+    "b": "Frozen routing thresholds",
+    "c": "V3 independent dual-image classification",
+    "d": "Confirmation-only decision",
+    "e": "Category, scene and event records",
+    "f": "RGB manual-removal state update"
+  },
+  "image_integrity": "Full RGB images are placed at original aspect ratio. Dual-image symbol is an illustrative vector icon. No experimental masks or predictions were synthesized.",
+  "semantic_boundaries": [
+    "GT is offline only",
+    "No CLIP, GraphRAG or vector retrieval",
+    "No VLM relabeling or mask repair",
+    "No additional online mask-quality threshold",
+    "Category description is a fixed prompt reference, not dynamic KG retrieval",
+    "Manual RGB removal demonstration is not live robot validation"
+  ],
+  "image_sources": [
+    {
+      "path": "subprojects\\dynamic-waste-ui\\public\\data\\kg-evidence\\e4-003218-before.jpg",
+      "sha256": "35db321e16ac9c4871d5d4573eca1bb5ae6431d8af861238e90fdd8c56648d9f"
+    },
+    {
+      "path": "subprojects\\dynamic-waste-ui\\public\\data\\kg-evidence\\e4-003218-after.jpg",
+      "sha256": "f592914d8671cc4061168bf72c60e634787da884e35de056c80f9b317cc17f1c"
+    }
+  ],
+  "qa": [
+    {
+      "language": "zh",
+      "canvas_mm": [
+        183,
+        184
+      ],
+      "outside_canvas": []
+    },
+    {
+      "language": "en",
+      "canvas_mm": [
+        183,
+        184
+      ],
+      "outside_canvas": []
+    }
+  ]
+}

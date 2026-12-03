@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.48pt" height="260.679289pt" viewBox="0 0 510.48 260.679289" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-03T16:00:14.159785</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 260.679289 
+L 510.48 260.679289 
+L 510.48 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.732383 90.896537 
+L 61.083126 90.896537 
+Q 62.969141 90.896537 62.969141 88.423482 
+L 62.969141 62.868584 
+Q 62.969141 60.39553 61.083126 60.39553 
+L 11.732383 60.39553 
+Q 9.846367 60.39553 9.846367 62.868584 
+L 9.846367 88.423482 
+Q 9.846367 90.896537 11.732383 90.896537 
+z
+" clip-path="url(#p4fbd47b51f)" style="fill: #edf3f6; stroke: #3d6f91; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 104.461486 90.896537 
+L 153.812228 90.896537 
+Q 155.698244 90.896537 155.698244 88.423482 
+L 155.698244 62.868584 
+Q 155.698244 60.39553 153.812228 60.39553 
+L 104.461486 60.39553 
+Q 102.57547 60.39553 102.57547 62.868584 
+L 102.57547 88.423482 
+Q 102.57547 90.896537 104.461486 90.896537 
+z
+" clip-path="url(#p4fbd47b51f)" style="fill: #e8f2ee; stroke: #357c6e; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 11.732383 165.088174 
+L 61.083126 165.088174 
+Q 62.969141 165.088174 62.969141 162.61512 
+L 62.969141 137.060222 
+Q 62.969141 134.587168 61.083126 134.587168 
+L 11.732383 134.587168 
+Q 9.846367 134.587168 9.846367 137.060222 
+L 9.846367 162.61512 
+Q 9.846367 165.088174 11.732383 165.088174 
+z
+" clip-path="url(#p4fbd47b51f)" style="fill: #f0ebf4; stroke: #8c6a9b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 104.461486 165.088174 
+L 153.812228 165.088174 
+Q 155.698244 165.088174 155.698244 162.61512 
+L 155.698244 137.060222 
+Q 155.698244 134.587168 153.812228 134.587168 
+L 104.461486 134.587168 
+Q 102.57547 134.587168 102.57547 137.060222 
+L 102.57547 162.61512 
+Q 102.57547 165.088174 104.461486 165.088174 
+z
+" clip-path="url(#p4fbd47b51f)" style="fill: #f9f0dd; stroke: #c77b57; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="36.407754" y="77.880408" transform="rotate(-0 36.407754 77.880408)">Scene 0</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="129.136857" y="77.966111" transform="rotate(-0 129.136857 77.966111)">O1 实例</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 64.340754 75.646033 
+Q 82.773822 75.646033 100.088856 75.646033 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 96.488856 73.846033 
+L 100.088856 75.646033 
+L 96.488856 77.446033 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="82.772306" y="59.159003" transform="rotate(-0 82.772306 59.159003)">CONTAINS</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="36.407754" y="152.126499" transform="rotate(-0 36.407754 152.126499)">D0 检测</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 35.621914 133.410766 
+Q 35.621914 112.742675 35.621914 93.192618 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 33.821914 96.792618 
+L 35.621914 93.192618 
+L 37.421914 96.792618 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 63.67444 148.345723 
+Q 89.059774 119.95409 113.699897 92.39592 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 109.958515 93.879854 
+L 113.699897 92.39592 
+L 112.642215 96.279386 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="129.136857" y="152.072046" transform="rotate(-0 129.136857 152.072046)">wood</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 64.340754 149.837671 
+Q 82.773822 149.837671 100.088856 149.837671 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 96.488856 148.037671 
+L 100.088856 149.837671 
+L 96.488856 151.637671 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="82.772306" y="170.446459" transform="rotate(-0 82.772306 170.446459)">PROPOSED</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 128.351017 92.072938 
+Q 128.351017 112.741029 128.351017 132.291086 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 130.151017 128.691086 
+L 128.351017 132.291086 
+L 126.551017 128.691086 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="133.066056" y="112.741852" transform="rotate(-0 133.066056 112.741852)">候选</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="84.343985" y="209.603157" transform="rotate(-0 84.343985 209.603157)">review_required / pending</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="5.76" y="14.124062" transform="rotate(-0 5.76 14.124062)">a  候选观测</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_11">
+    <path d="M 182.628398 90.896537 
+L 231.97914 90.896537 
+Q 233.865156 90.896537 233.865156 88.423482 
+L 233.865156 62.868584 
+Q 233.865156 60.39553 231.97914 60.39553 
+L 182.628398 60.39553 
+Q 180.742382 60.39553 180.742382 62.868584 
+L 180.742382 88.423482 
+Q 180.742382 90.896537 182.628398 90.896537 
+z
+" clip-path="url(#p8f9cf95317)" style="fill: #edf3f6; stroke: #3d6f91; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 275.3575 90.896537 
+L 324.708243 90.896537 
+Q 326.594259 90.896537 326.594259 88.423482 
+L 326.594259 62.868584 
+Q 326.594259 60.39553 324.708243 60.39553 
+L 275.3575 60.39553 
+Q 273.471485 60.39553 273.471485 62.868584 
+L 273.471485 88.423482 
+Q 273.471485 90.896537 275.3575 90.896537 
+z
+" clip-path="url(#p8f9cf95317)" style="fill: #e8f2ee; stroke: #357c6e; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 182.628398 165.088174 
+L 231.97914 165.088174 
+Q 233.865156 165.088174 233.865156 162.61512 
+L 233.865156 137.060222 
+Q 233.865156 134.587168 231.97914 134.587168 
+L 182.628398 134.587168 
+Q 180.742382 134.587168 180.742382 137.060222 
+L 180.742382 162.61512 
+Q 180.742382 165.088174 182.628398 165.088174 
+z
+" clip-path="url(#p8f9cf95317)" style="fill: #f0ebf4; stroke: #8c6a9b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 275.3575 165.088174 
+L 324.708243 165.088174 
+Q 326.594259 165.088174 326.594259 162.61512 
+L 326.594259 137.060222 
+Q 326.594259 134.587168 324.708243 134.587168 
+L 275.3575 134.587168 
+Q 273.471485 134.587168 273.471485 137.060222 
+L 273.471485 162.61512 
+Q 273.471485 165.088174 275.3575 165.088174 
+z
+" clip-path="url(#p8f9cf95317)" style="fill: #f9f0dd; stroke: #c77b57; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="207.303769" y="77.880408" transform="rotate(-0 207.303769 77.880408)">Scene 0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="300.032872" y="77.966111" transform="rotate(-0 300.032872 77.966111)">O1 实例</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 235.236769 75.646033 
+Q 253.669837 75.646033 270.984871 75.646033 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 267.384871 73.846033 
+L 270.984871 75.646033 
+L 267.384871 77.446033 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="253.66832" y="59.159003" transform="rotate(-0 253.66832 59.159003)">CONTAINS</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="207.303769" y="152.126499" transform="rotate(-0 207.303769 152.126499)">D0 检测</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 206.517929 133.410766 
+Q 206.517929 112.742675 206.517929 93.192618 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 204.717929 96.792618 
+L 206.517929 93.192618 
+L 208.317929 96.792618 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 234.570455 148.345723 
+Q 259.955789 119.95409 284.595912 92.39592 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 280.85453 93.879854 
+L 284.595912 92.39592 
+L 283.53823 96.279386 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="300.032872" y="152.072046" transform="rotate(-0 300.032872 152.072046)">wood</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 235.236769 149.837671 
+Q 253.669837 149.837671 270.984871 149.837671 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 267.384871 148.037671 
+L 270.984871 149.837671 
+L 267.384871 151.637671 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="253.66832" y="170.446459" transform="rotate(-0 253.66832 170.446459)">PROPOSED</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 299.247032 92.072938 
+Q 299.247032 112.741029 299.247032 132.291086 
+" style="fill: none; stroke: #357c6e; stroke-linecap: round"/>
+    <path d="M 301.047032 128.691086 
+L 299.247032 132.291086 
+L 297.447032 128.691086 
+z
+" style="fill: #357c6e; stroke: #357c6e; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #357c6e" x="302.390391" y="114.802731" transform="rotate(-0 302.390391 114.802731)">确认</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(193.376445 193.672767)">R0 复核：关联 O1、当次检测与 wood</text>
+    <text style="font-size: 7px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif" transform="translate(206.096758 201.359642)">合法同类响应 → 唯一当前确认</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="176.656015" y="14.124062" transform="rotate(-0 176.656015 14.124062)">b  同场景确认</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_20">
+    <path d="M 351.952733 90.896537 
+L 402.875155 90.896537 
+Q 404.761171 90.896537 404.761171 88.423482 
+L 404.761171 62.868584 
+Q 404.761171 60.39553 402.875155 60.39553 
+L 351.952733 60.39553 
+Q 350.066717 60.39553 350.066717 62.868584 
+L 350.066717 88.423482 
+Q 350.066717 90.896537 351.952733 90.896537 
+z
+" clip-path="url(#pcc80a526b4)" style="fill: #edf3f6; stroke: #3d6f91; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 449.396874 90.896537 
+L 500.319297 90.896537 
+Q 502.205312 90.896537 502.205312 88.423482 
+L 502.205312 62.868584 
+Q 502.205312 60.39553 500.319297 60.39553 
+L 449.396874 60.39553 
+Q 447.510859 60.39553 447.510859 62.868584 
+L 447.510859 88.423482 
+Q 447.510859 90.896537 449.396874 90.896537 
+z
+" clip-path="url(#pcc80a526b4)" style="fill: #edf3f6; stroke: #3d6f91; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 399.103124 148.601144 
+L 453.168906 148.601144 
+Q 455.054921 148.601144 455.054921 146.128089 
+L 455.054921 118.512313 
+Q 455.054921 116.039258 453.168906 116.039258 
+L 399.103124 116.039258 
+Q 397.217108 116.039258 397.217108 118.512313 
+L 397.217108 146.128089 
+Q 397.217108 148.601144 399.103124 148.601144 
+z
+" clip-path="url(#pcc80a526b4)" style="fill: #f0ebf4; stroke: #8c6a9b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 399.103124 212.488387 
+L 453.168906 212.488387 
+Q 455.054921 212.488387 455.054921 210.015333 
+L 455.054921 180.338678 
+Q 455.054921 177.865623 453.168906 177.865623 
+L 399.103124 177.865623 
+Q 397.217108 177.865623 397.217108 180.338678 
+L 397.217108 210.015333 
+Q 397.217108 212.488387 399.103124 212.488387 
+z
+" clip-path="url(#pcc80a526b4)" style="fill: #e8f2ee; stroke: #357c6e; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="377.413944" y="77.880408" transform="rotate(-0 377.413944 77.880408)">Scene 0</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="474.858086" y="77.880408" transform="rotate(-0 474.858086 77.880408)">Scene 1</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 406.133551 75.646033 
+Q 426.135361 75.646033 445.019136 75.646033 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 441.419136 73.846033 
+L 445.019136 75.646033 
+L 441.419136 77.446033 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="426.136015" y="57.098124" transform="rotate(-0 426.136015 57.098124)">NEXT_SCENE</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="426.136015" y="134.655904" transform="rotate(-0 426.136015 134.655904)">T01 变化事件</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 402.720251 115.44751 
+Q 390.772968 103.467643 379.615177 92.279422 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 380.882768 96.099528 
+L 379.615177 92.279422 
+L 383.431817 93.557412 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 451.077221 115.408265 
+Q 462.284011 103.468575 472.725648 92.344079 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 468.949465 93.737076 
+L 472.725648 92.344079 
+L 471.574336 96.200824 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #263d4c" x="426.136015" y="197.41138" transform="rotate(-0 426.136015 197.41138)">O1：completed</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 426.136015 149.780564 
+Q 426.136015 163.234803 426.136015 175.571009 
+" style="fill: none; stroke: #7f8d98; stroke-linecap: round"/>
+    <path d="M 427.936015 171.971009 
+L 426.136015 175.571009 
+L 424.336015 171.971009 
+z
+" style="fill: #7f8d98; stroke: #7f8d98; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="432.422734" y="166.324702" transform="rotate(-0 432.422734 166.324702)">UPDATES</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="347.552029" y="14.124062" transform="rotate(-0 347.552029 14.124062)">c  人工移除后观测</text>
+   </g>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="255.24" y="252.891945" transform="rotate(-0 255.24 252.891945)">移除记录不新增 Scene 1—CONTAINS—O1；已有类别确认及 D0、R0 历史来源保留。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4fbd47b51f">
+   <rect x="5.76" y="24.124062" width="157.167971" height="206.087883"/>
+  </clipPath>
+  <clipPath id="p8f9cf95317">
+   <rect x="176.656015" y="24.124062" width="157.167971" height="206.087883"/>
+  </clipPath>
+  <clipPath id="pcc80a526b4">
+   <rect x="347.552029" y="24.124062" width="157.167971" height="206.087883"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -15,7 +15,7 @@ class UpdateTests(unittest.TestCase):
             objects=[
                 DetectedObject(
                     temp_id="t1",
-                    class_name="brick",
+                    class_name="mineral_aggregate",
                     confidence=0.92,
                     center_xyz=(0.1, 0.2, 0.3),
                 )
@@ -23,9 +23,9 @@ class UpdateTests(unittest.TestCase):
         )
         summary = graph.apply_observation(obs)
 
-        self.assertEqual(summary["created_instances"], ["brick_01"])
-        self.assertIn("brick_01", graph.instances)
-        self.assertEqual(graph.resolve_instance_category("brick_01"), "brick")
+        self.assertEqual(summary["created_instances"], ["mineral_aggregate_01"])
+        self.assertIn("mineral_aggregate_01", graph.instances)
+        self.assertEqual(graph.resolve_instance_category("mineral_aggregate_01"), "mineral_aggregate")
 
     def test_apply_observation_updates_relations(self) -> None:
         graph = KnowledgeGraph()
@@ -33,7 +33,7 @@ class UpdateTests(unittest.TestCase):
             frame_id="f2",
             source="realsense",
             objects=[
-                DetectedObject(temp_id="a", class_name="brick", confidence=0.95, center_xyz=(0.0, 0.0, 0.0)),
+                DetectedObject(temp_id="a", class_name="mineral_aggregate", confidence=0.95, center_xyz=(0.0, 0.0, 0.0)),
                 DetectedObject(temp_id="b", class_name="paint_can", confidence=0.93, center_xyz=(0.0, 0.0, 0.10), risk_level="high"),
             ],
             relations=[

@@ -1,6 +1,7 @@
 // 本文件验证三层 KG 快照到 UI 的无损映射。
 import { describe, expect, it } from "vitest";
 import { adaptKnowledgeGraphSnapshot } from "./kgAdapter";
+import measuredE4 from "../../public/data/kg-snapshot.json";
 
 const snapshot = {
   categories: { brick: { category_name: "brick", risk_level: "medium", fragility: "low", graspability_prior: "medium", vlm_review_policy: "threshold_based", default_handling_policy: "auto_allowed" } },
@@ -40,6 +41,16 @@ const snapshot = {
 };
 
 describe("adaptKnowledgeGraphSnapshot", () => {
+  it("keeps the measured E4 case distinct from the retired 11-class attribute demo", () => {
+    const data = adaptKnowledgeGraphSnapshot(measuredE4);
+    expect(data.categories).toHaveLength(10);
+    expect(data.categories.some((category) => category.category_name === "unknown")).toBe(false);
+    expect(data.provenance).toMatchObject({ evidenceLevel: "measured_e4_target_projection", modelInferenceUsed: true });
+    expect(data.caseEvidence).toMatchObject({ observedOutcome: "removed", physicalRobotAttempt: false });
+    expect(data.events.map((event) => event.event_type)).toEqual(["DetectionEvent", "SceneTransitionEvent"]);
+    expect(data.instances[0]).toMatchObject({ candidate_class: "mineral_aggregate", current_handling_policy: "human_confirmation_required", attempt_count: 0 });
+  });
+
   it("derives category from relations instead of instance property", () => {
     const data = adaptKnowledgeGraphSnapshot(snapshot);
     expect(data.instances.find((item) => item.instance_id === "brick_01")).toMatchObject({ candidate_class: "brick", recognition_status: "accepted", current_handling_policy: "auto_allowed" });

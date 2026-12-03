@@ -111,6 +111,7 @@ export default function App() {
   const eventDefinitions = kgData?.eventDefinitions ?? [];
   const kgSchema = kgData?.schema ?? { nodeFields: {}, categoryAttributeEnums: {}, instanceAttributeEnums: {}, unknownSampleReviewStatuses: [] };
   const kgProvenance = kgData?.provenance ?? { evidenceLevel: "unspecified", modelInferenceUsed: false, trainingUsed: false };
+  const caseEvidence = kgData?.caseEvidence ?? null;
   const reviewQueue = useMemo(() => deriveReviewQueue(instances), [instances]);
   const selectedAgent = agentTrace.find((node) => node.id === selectedAgentId) ?? agentTrace[0];
   const selectedRun = agentTraceRuns.find((run) => run.id === selectedRunId) ?? agentTraceRuns[0];
@@ -143,6 +144,7 @@ export default function App() {
     eventDefinitions,
     kgSchema,
     kgProvenance,
+    caseEvidence,
     reviewQueue,
     selectedInstance,
     selectedGraphNode,
@@ -245,6 +247,7 @@ interface WorkspaceDataProps {
   eventDefinitions: KgEventDefinitionView[];
   kgSchema: KgSchemaView;
   kgProvenance: AdaptedKgDashboardData["provenance"];
+  caseEvidence: AdaptedKgDashboardData["caseEvidence"];
   reviewQueue: ReviewQueueItem[];
   selectedInstance: WasteInstance;
   selectedGraphNode: GraphNode;
@@ -378,13 +381,15 @@ function SimulationWorkspace({ instances, selectedInstance, onSelectInstance }: 
   );
 }
 
-function KnowledgeWorkspace({ instances, graphNodes, graphEdges, categories, kgEvents, eventDefinitions, kgSchema, kgProvenance, selectedInstance, selectedGraphNode, connectedGraphNodeIds, selectGraphNode, kgLoadStatus, kgUpdatedAt, onRefresh }: WorkspaceDataProps & { kgLoadStatus: "loading" | "loaded" | "fallback"; kgUpdatedAt: string; onRefresh: () => void }) {
+function KnowledgeWorkspace({ instances, graphNodes, graphEdges, categories, kgEvents, eventDefinitions, kgSchema, kgProvenance, caseEvidence, selectedInstance, selectedGraphNode, connectedGraphNodeIds, selectGraphNode, kgLoadStatus, kgUpdatedAt, onRefresh }: WorkspaceDataProps & { kgLoadStatus: "loading" | "loaded" | "fallback"; kgUpdatedAt: string; onRefresh: () => void }) {
   const [activeLayer, setActiveLayer] = useState<KnowledgeLayer>("long_term");
   return (
     <div className="kg-workspace">
-      <Panel className={`full-panel kg-main-panel ${kgProvenance.evidenceLevel.startsWith("illustrative") ? "has-provenance" : ""}`} icon={Network} title="三层知识图谱" meta={kgLoadStatus === "loaded" ? `快照更新于 ${kgUpdatedAt || "等待"}` : "演示数据"} actionLabel="刷新快照" onAction={onRefresh}>
+      <Panel className="full-panel kg-main-panel" icon={Network} title="三层知识图谱" meta={kgLoadStatus === "loaded" ? `快照读取于 ${kgUpdatedAt || "等待"}` : "演示数据"} actionLabel="刷新快照" onAction={onRefresh}>
         <KgLayerSummary instances={instances} nodes={graphNodes} events={kgEvents} eventDefinitions={eventDefinitions} activeLayer={activeLayer} onSelectLayer={setActiveLayer} />
         {kgProvenance.evidenceLevel.startsWith("illustrative") && <div className="kg-provenance-note"><ShieldAlert size={13} /><span>人工标注流程夹具：未运行模型，ExecutionEvent 不代表真实机器人验证。</span></div>}
+        {kgProvenance.evidenceLevel === "measured_e4_target_projection" && <div className="kg-provenance-note measured"><ShieldAlert size={13} /><span>E4 实测单目标投影：模型 C 检测、人工对应目标、RGB 前后重观测；只展示该目标的图谱，不代表整场景跟踪或机械臂执行。详细节点与关系可在本机 Neo4j Browser 查询。</span></div>}
+        {caseEvidence && <KgCaseEvidence evidence={caseEvidence} instance={instances.find((item) => item.instance_id === caseEvidence.targetInstanceId)} />}
         <div className="kg-content-grid">
           <KnowledgeGraphView nodes={graphNodes} edges={graphEdges} selectedNodeId={selectedGraphNode.id} connectedNodeIds={connectedGraphNodeIds} onSelectNode={selectGraphNode} />
           <KnowledgeLedger activeLayer={activeLayer} categories={categories} events={kgEvents} eventDefinitions={eventDefinitions} schema={kgSchema} nodes={graphNodes} edges={graphEdges} selectedNodeId={selectedGraphNode.id} onSelectNode={selectGraphNode} />
@@ -397,6 +402,13 @@ function KnowledgeWorkspace({ instances, graphNodes, graphEdges, categories, kgE
       </Panel>
     </div>
   );
+}
+
+function KgCaseEvidence({ evidence, instance }: { evidence: NonNullable<AdaptedKgDashboardData["caseEvidence"]>; instance?: WasteInstance }) {
+  return <div className="kg-case-evidence">
+    <div className="kg-case-images"><figure><img src={evidence.beforeImage} alt="E4目标移除前的RGB实测图" /><figcaption>Scene C0 · 移除前</figcaption></figure><ArrowRight size={17} /><figure><img src={evidence.afterImage} alt="E4人工移除目标后的RGB实测图" /><figcaption>Scene C1 · 人工移除后</figcaption></figure></div>
+    <div className="kg-case-facts"><strong>实测事件路径 · {evidence.caseId.split("_").slice(-2).join("_")}</strong><span>YOLO {instance?.candidate_class ?? "—"} · C={instance?.yolo_confidence.toFixed(3) ?? "—"} · 高置信直通</span><span>DetectionEvent 与 SceneTransitionEvent 分别关联该实例</span><span>图像结局 {evidence.observedOutcome} · 机器人尝试 {evidence.physicalRobotAttempt ? "有" : "0 次"}</span></div>
+  </div>;
 }
 
 function ReviewWorkspace({ reviewQueue, selectedInstance, ros2Preview, reviewAction, onSelectInstance, onReviewAction }: { reviewQueue: ReviewQueueItem[]; selectedInstance: WasteInstance; ros2Preview: ReturnType<typeof buildRos2CommandPreview>; reviewAction: string; onSelectInstance: (id: string) => void; onReviewAction: (action: string) => void }) {
@@ -459,11 +471,15 @@ function CompactReviewList({ queue, selectedId, onSelect }: { queue: ReviewQueue
   return <div className="compact-review-list">{queue.slice(0, 3).map((item) => <button key={item.instance_id} className={selectedId === item.instance_id ? "selected" : ""} onClick={() => onSelect(item.instance_id)} type="button"><AlertIcon status={item.vlm_consistency} /><span><strong>{item.instance_id}</strong><small>{item.review_reasons.slice(0, 2).join(" · ")}</small></span><ArrowRight size={14} /></button>)}</div>;
 }
 
-function AlertIcon({ status }: { status: string }) { return status === "conflict" ? <ShieldAlert size={16} /> : <CircleHelp size={16} />; }
+function AlertIcon({ status }: { status: string }) {
+  return ["disagree", "unknown", "invalid", "conflict"].includes(status)
+    ? <ShieldAlert size={16} />
+    : <CircleHelp size={16} />;
+}
 
 function KgLayerSummary({ instances, nodes, events, eventDefinitions, activeLayer, onSelectLayer }: { instances: WasteInstance[]; nodes: GraphNode[]; events: KgEventView[]; eventDefinitions: KgEventDefinitionView[]; activeLayer: KnowledgeLayer; onSelectLayer: (layer: KnowledgeLayer) => void }) {
   const categories = nodes.filter((node) => node.kind === "category").length;
-  return <div className="kg-layer-summary"><button className={activeLayer === "long_term" ? "active" : ""} onClick={() => onSelectLayer("long_term")} type="button"><span>长期知识层</span><strong>{categories} 类</strong><small>稳定先验与视觉原型</small></button><ArrowRight size={15} /><button className={activeLayer === "short_term" ? "active" : ""} onClick={() => onSelectLayer("short_term")} type="button"><span>短期记忆层</span><strong>{instances.length} 实例</strong><small>Scene、实例与 unknown</small></button><ArrowRight size={15} /><button className={activeLayer === "event_log" ? "active" : ""} onClick={() => onSelectLayer("event_log")} type="button"><span>事件日志层</span><strong>{events.length} 实例</strong><small>{eventDefinitions.length} 类事件定义</small></button></div>;
+  return <div className="kg-layer-summary"><button className={activeLayer === "long_term" ? "active" : ""} onClick={() => onSelectLayer("long_term")} type="button"><span>长期知识层</span><strong>{categories} 类</strong><small>风险、易碎性与处理策略</small></button><ArrowRight size={15} /><button className={activeLayer === "short_term" ? "active" : ""} onClick={() => onSelectLayer("short_term")} type="button"><span>短期记忆层</span><strong>{instances.length} 实例</strong><small>Scene、实例与 unknown</small></button><ArrowRight size={15} /><button className={activeLayer === "event_log" ? "active" : ""} onClick={() => onSelectLayer("event_log")} type="button"><span>事件日志层</span><strong>{events.length} 事件</strong><small>{eventDefinitions.length} 类事件定义</small></button></div>;
 }
 
 function SchemaCatalog({ schema, scope }: { schema: KgSchemaView; scope: "long_term" | "short_term" }) {
@@ -473,9 +489,9 @@ function SchemaCatalog({ schema, scope }: { schema: KgSchemaView; scope: "long_t
 
 function KnowledgeLedger({ activeLayer, categories, events, eventDefinitions, schema, nodes, edges, selectedNodeId, onSelectNode }: { activeLayer: KnowledgeLayer; categories: KgCategoryView[]; events: KgEventView[]; eventDefinitions: KgEventDefinitionView[]; schema: KgSchemaView; nodes: GraphNode[]; edges: Array<{ from: string; to: string; relation?: string }>; selectedNodeId: string; onSelectNode: (node: GraphNode) => void }) {
   const nodeById = (id: string) => nodes.find((node) => node.id === id);
-  if (activeLayer === "long_term") return <div className="kg-ledger"><div className="kg-ledger-title"><strong>11 类知识目录</strong><small>点击查看属性</small></div><div className="kg-ledger-list"><SchemaCatalog schema={schema} scope="long_term" />{categories.map((category) => { const node = nodeById(category.category_name); return <button key={category.category_name} className={selectedNodeId === category.category_name ? "selected" : ""} onClick={() => node && onSelectNode(node)} type="button"><span>{category.category_name}</span><small>{category.risk_level} · {category.default_handling_policy}</small></button>; })}</div></div>;
+  if (activeLayer === "long_term") return <div className="kg-ledger"><div className="kg-ledger-title"><strong>{categories.length} 类知识目录</strong><small>点击查看属性</small></div><div className="kg-ledger-list"><SchemaCatalog schema={schema} scope="long_term" />{categories.map((category) => { const node = nodeById(category.category_name); return <button key={category.category_name} className={selectedNodeId === category.category_name ? "selected" : ""} onClick={() => node && onSelectNode(node)} type="button"><span>{category.category_name}</span><small>{category.risk_level} · {category.default_handling_policy}</small></button>; })}</div></div>;
   if (activeLayer === "short_term") return <div className="kg-ledger"><div className="kg-ledger-title"><strong>当前场景记忆</strong><small>Scene / Instance / Unknown</small></div><div className="kg-ledger-list"><SchemaCatalog schema={schema} scope="short_term" />{nodes.filter((node) => node.layer === "short_term").map((node) => <button key={node.id} className={selectedNodeId === node.id ? "selected" : ""} onClick={() => onSelectNode(node)} type="button"><span>{node.label}</span><small>{nodeKindLabel(node.kind)}</small></button>)}</div></div>;
-  return <div className="kg-ledger event-ledger"><div className="kg-ledger-title"><strong>七类事件目录</strong><small>{events.length} 个实际事件</small></div><div className="kg-event-definitions">{eventDefinitions.map((definition) => <details key={definition.event_type}><summary><strong>{definition.event_type}</strong><small>{definition.source}</small></summary><p>{definition.trigger}</p><dl><div><dt>前置</dt><dd>{definition.preconditions.join("；")}</dd></div><div><dt>关系</dt><dd>{definition.relations.join("；")}</dd></div><div><dt>变更</dt><dd>{definition.effects.join("；")}</dd></div></dl></details>)}</div><div className="kg-ledger-title"><strong>实际事件流</strong><small>最新优先</small></div><div className="kg-event-stream">{[...events].reverse().map((event) => { const node = nodeById(event.event_id); const link = edges.find((edge) => edge.from === event.event_id); return <button key={event.event_id} className={selectedNodeId === event.event_id ? "selected" : ""} onClick={() => node && onSelectNode(node)} type="button"><span className="event-dot" /><span><strong>{event.event_type}</strong><small>{event.event_source}</small><em>{link ? `${link.relation} → ${link.to}` : "已追加，未关联目标"}</em></span></button>; })}</div></div>;
+  return <div className="kg-ledger event-ledger"><div className="kg-ledger-title"><strong>{eventDefinitions.length}类事件目录</strong><small>{events.length} 个实际事件</small></div><div className="kg-event-definitions">{eventDefinitions.map((definition) => <details key={definition.event_type}><summary><strong>{definition.event_type}</strong><small>{definition.source}</small></summary><p>{definition.trigger}</p><dl><div><dt>前置</dt><dd>{definition.preconditions.join("；")}</dd></div><div><dt>关系</dt><dd>{definition.relations.join("；")}</dd></div><div><dt>变更</dt><dd>{definition.effects.join("；")}</dd></div></dl></details>)}</div><div className="kg-ledger-title"><strong>实际事件流</strong><small>最新优先</small></div><div className="kg-event-stream">{[...events].reverse().map((event) => { const node = nodeById(event.event_id); const link = edges.find((edge) => edge.from === event.event_id); return <button key={event.event_id} className={selectedNodeId === event.event_id ? "selected" : ""} onClick={() => node && onSelectNode(node)} type="button"><span className="event-dot" /><span><strong>{event.event_type}</strong><small>{event.event_source}</small><em>{link ? `${link.relation} → ${link.to}` : "已追加，未关联目标"}</em></span></button>; })}</div></div>;
 }
 
 function KnowledgeGraphView({ nodes, edges, selectedNodeId, connectedNodeIds, onSelectNode }: { nodes: GraphNode[]; edges: Array<{ from: string; to: string; relation?: string }>; selectedNodeId: string; connectedNodeIds: Set<string>; onSelectNode: (node: GraphNode) => void }) {
@@ -489,16 +505,23 @@ function KnowledgeGraphView({ nodes, edges, selectedNodeId, connectedNodeIds, on
     positions.set(node.id, { x: 320 + Math.cos(angle) * 220, y: 155 + Math.sin(angle) * 105 });
   });
   const visibleIds = new Set(visible.map((node) => node.id));
+  const edgeGroups = new Map<string, { from: string; to: string; relations: string[] }>();
+  edges.filter((edge) => visibleIds.has(edge.from) && visibleIds.has(edge.to)).forEach((edge) => {
+    const key = `${edge.from}\u0000${edge.to}`;
+    const group = edgeGroups.get(key) ?? { from: edge.from, to: edge.to, relations: [] };
+    if (edge.relation && !group.relations.includes(edge.relation)) group.relations.push(edge.relation);
+    edgeGroups.set(key, group);
+  });
   return <div className="kg-canvas"><svg viewBox="0 0 640 310" role="img" aria-label="选中节点的知识图谱局部关系">
     <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" /></marker></defs>
-    {edges.filter((edge) => visibleIds.has(edge.from) && visibleIds.has(edge.to)).map((edge) => { const from = positions.get(edge.from)!; const to = positions.get(edge.to)!; return <g key={`${edge.from}-${edge.relation}-${edge.to}`}><line x1={from.x} y1={from.y} x2={to.x} y2={to.y} markerEnd="url(#arrow)" /><text className="edge-label" x={(from.x + to.x) / 2} y={(from.y + to.y) / 2 - 4} textAnchor="middle">{edge.relation}</text></g>; })}
+    {[...edgeGroups.values()].map((edge) => { const from = positions.get(edge.from)!; const to = positions.get(edge.to)!; return <g key={`${edge.from}-${edge.to}`}><line x1={from.x} y1={from.y} x2={to.x} y2={to.y} markerEnd="url(#arrow)" /><text className="edge-label" x={(from.x + to.x) / 2} y={(from.y + to.y) / 2 - 4} textAnchor="middle">{edge.relations.join(" + ")}</text></g>; })}
     {visible.map((node) => { const point = positions.get(node.id)!; const label = node.label.length > 22 ? `${node.label.slice(0, 20)}…` : node.label; return <g key={node.id} className={`svg-node ${node.kind} ${node.id === selected.id ? "selected" : ""}`} transform={`translate(${point.x},${point.y})`} role="button" tabIndex={0} onClick={() => onSelectNode(node)} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") onSelectNode(node); }}><rect x="-68" y="-20" width="136" height="40" rx="6" /><text textAnchor="middle" dominantBaseline="middle">{label}</text></g>; })}
   </svg><span className="kg-canvas-caption">仅展示选中节点的一跳关系，避免完整图谱挤出画布</span></div>;
 }
 
 function nodeKindLabel(kind: GraphNode["kind"]): string { return ({ category: "长期类别节点", scene: "场景节点", instance: "对象实例节点", unknown_sample: "未知样本节点", unknown_cluster: "未知聚类节点", event: "事件实例节点" })[kind]; }
 
-function GraphNodeInspector({ node }: { node: GraphNode }) { const properties = Object.entries(node.properties ?? {}); return <div className="graph-node-inspector"><div><strong>{node.label}</strong><span>{nodeKindLabel(node.kind)}</span></div><p>{node.description}</p>{properties.length > 0 && <dl>{properties.map(([key, value]) => <div key={key}><dt>{key}</dt><dd>{String(value ?? "尚未赋值")}</dd></div>)}</dl>}</div>; }
+function GraphNodeInspector({ node }: { node: GraphNode }) { const properties = Object.entries(node.properties ?? {}); const noDepth = node.kind === "instance" && Number(node.properties?.depth_valid_ratio ?? 0) === 0; return <div className="graph-node-inspector"><div><strong>{node.label}</strong><span>{nodeKindLabel(node.kind)}</span></div><p>{node.description}</p>{properties.length > 0 && <dl>{properties.map(([key, value]) => <div key={key}><dt>{key}</dt><dd>{noDepth && (key === "center_xyz_camera" || key === "observed_extent_3d") ? "未观测（仅 RGB）" : String(value ?? "尚未赋值")}</dd></div>)}</dl>}</div>; }
 
 function SimulationViewport({ instances, selectedInstanceId, onSelectInstance }: { instances: WasteInstance[]; selectedInstanceId: string; onSelectInstance: (id: string) => void }) {
   return <div className="sim-viewport"><div className="camera-frustum" /><div className="robot-arm"><span className="joint base" /><span className="arm upper" /><span className="joint elbow" /><span className="arm lower" /><span className="gripper" /></div><div className="lab-table">{instances.slice(0, 4).map((instance, index) => <Debris key={instance.instance_id} className={`debris item-${index} ${instance.candidate_class}`} id={instance.instance_id} selected={selectedInstanceId === instance.instance_id} onSelect={onSelectInstance} />)}</div><div className="viewport-hud left"><span>D435i frame</span><strong>camera_color_optical_frame</strong></div><div className="viewport-hud right"><span>Selected</span><strong>{selectedInstanceId}</strong></div><div className="timeline"><button title="回放" type="button"><Play size={14} /></button><div><span /></div><small>00:14 / 01:20</small></div></div>;

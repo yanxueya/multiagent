@@ -1,0 +1,86 @@
+{
+  "status": "prepared; B not trained or evaluated by prepare",
+  "initial_weights": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\outputs\\yolo_runs\\waste10_full_public\\yolo11n_seg_A_full_seed0\\weights\\best.pt",
+  "initial_weights_sha256": "7e11b2e44182f5e68a10c39bd86ded4383d9b84a0385217cdc709037c68ca3cc",
+  "lab": {
+    "yaml_sha256": "43204d1d44d2f9a41d623ddbb9e6fe785b7d1c21cacb939ebc8c9b38e6b36ac8",
+    "names": [
+      "mineral_aggregate",
+      "tile",
+      "wood",
+      "gypsum_board",
+      "foam",
+      "metal",
+      "soft_plastic",
+      "hard_plastic",
+      "paperboard",
+      "glass"
+    ],
+    "splits": {
+      "train": {
+        "images": 167,
+        "raw_label_rows": 475,
+        "image_label_fingerprint": "131089115a093ac43e06fbbb22c297b01cc17aaa15413c0b74069682423520d2"
+      },
+      "val": {
+        "images": 36,
+        "raw_label_rows": 92,
+        "image_label_fingerprint": "dce089ae75054e041cdc6c49154200f6c7e9d09bd53a64d3e28cdc3748ac2d6b"
+      },
+      "test": {
+        "images": 36,
+        "raw_label_rows": 107,
+        "image_label_fingerprint": "43202699ad589b9f09ef1e2ee865d52f5b88f5641a12b6accb71246a34d3d753"
+      }
+    }
+  },
+  "public": {
+    "yaml_sha256": "dcc15eca326cf0ae415a313acbf22a9101071fb055282456599a9f092ecb173c",
+    "names": [
+      "mineral_aggregate",
+      "tile",
+      "wood",
+      "gypsum_board",
+      "foam",
+      "metal",
+      "soft_plastic",
+      "hard_plastic",
+      "paperboard",
+      "glass"
+    ],
+    "splits": {
+      "train": {
+        "images": 3774,
+        "raw_label_rows": 89316,
+        "image_label_fingerprint": "2044e0ddd5884309d3288fe6735d027bf66a6ec425e155358d592e3bd8b28260"
+      },
+      "val": {
+        "images": 797,
+        "raw_label_rows": 20615,
+        "image_label_fingerprint": "721a0f5d515597b4e08574ff090a8e28295e5d5c46dc53baf9f586ff93a71bde"
+      },
+      "test": {
+        "images": 838,
+        "raw_label_rows": 17689,
+        "image_label_fingerprint": "311ce172e2ad274dad6bb2d3f9fea6e69a6f74094b35247a197b7f7ab5eb6c6e"
+      }
+    }
+  },
+  "run": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\outputs\\yolo_runs\\waste10_full_lab\\model_b_full_mineral10_seed0",
+  "training": {
+    "epochs": 60,
+    "patience": 60,
+    "imgsz": 640,
+    "batch": 4,
+    "workers": 2,
+    "optimizer": "AdamW",
+    "lr0": 0.0001,
+    "lrf": 0.1,
+    "seed": 0,
+    "close_mosaic": 10,
+    "save_period": 5
+  },
+  "selection": "training best.pt from lab val; neither test selects checkpoint",
+  "evaluation": "official segmentation validator, no size/border or additional mask-NMS filter",
+  "budget_note": "Same epochs and hyperparameters as C; fewer training entries and optimizer steps. Not an equal-compute replay ablation."
+}

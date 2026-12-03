@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "conditional_verifier_v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "target_status",
+    "verdict",
+    "visible_evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "conditional_verifier_v1"
+    },
+    "target_status": {
+      "enum": [
+        "single_target",
+        "mixed_or_ambiguous",
+        "not_target",
+        "unobservable"
+      ]
+    },
+    "verdict": {
+      "enum": [
+        "support",
+        "conflict",
+        "insufficient"
+      ]
+    },
+    "visible_evidence": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "target_status": {
+            "not": {
+              "const": "single_target"
+            }
+          }
+        },
+        "required": ["target_status"]
+      },
+      "then": {
+        "properties": {
+          "verdict": {
+            "const": "insufficient"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "enum": ["support", "conflict"]
+          }
+        },
+        "required": ["verdict"]
+      },
+      "then": {
+        "properties": {
+          "visible_evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

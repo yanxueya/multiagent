@@ -1,4 +1,4 @@
-"""验证权威枚举和七类事件定义不会在代码与展示间丢失。"""
+"""验证权威枚举和事件定义不会在代码与展示间丢失。"""
 
 import unittest
 
@@ -16,22 +16,38 @@ class KnowledgeSchemaTests(unittest.TestCase):
         self.assertEqual(CATEGORY_ATTRIBUTE_ENUMS["graspability_prior"], ("low", "medium", "high"))
 
     def test_instance_status_domains_match_authoritative_document(self) -> None:
-        self.assertEqual(INSTANCE_ATTRIBUTE_ENUMS["vlm_consistency"], ("support", "conflict", "not_checked"))
+        self.assertEqual(
+            INSTANCE_ATTRIBUTE_ENUMS["vlm_consistency"][:5],
+            ("agree", "disagree", "unknown", "invalid", "not_checked"),
+        )
         self.assertEqual(INSTANCE_ATTRIBUTE_ENUMS["task_status"], ("pending", "processing", "completed", "failed"))
 
-    def test_all_seven_event_definitions_include_transition_information(self) -> None:
-        self.assertEqual(len(EVENT_DEFINITIONS), 7)
+    def test_all_eight_event_definitions_include_transition_information(self) -> None:
+        self.assertEqual(len(EVENT_DEFINITIONS), 8)
         for definition in EVENT_DEFINITIONS.values():
             self.assertTrue(definition["trigger"])
             self.assertTrue(definition["preconditions"])
             self.assertTrue(definition["relations"])
             self.assertTrue(definition["effects"])
 
+    def test_scene_transition_has_observation_outcomes(self) -> None:
+        self.assertEqual(
+            EVENT_DEFINITIONS["SceneTransitionEvent"]["attribute_enums"]["observed_outcome"],
+            ("removed", "still_present", "uncertain"),
+        )
+
     def test_event_enum_validation_rejects_undefined_values(self) -> None:
         with self.assertRaisesRegex(ValueError, "VLMReviewEvent.consistency"):
             GraphEvent(
                 "VLMReviewEvent",
-                attributes={"image_quality": "clear", "visual_attributes": {}, "consistency": "insufficient", "reason": ""},
+                attributes={"image_quality": "clear", "visual_attributes": {}, "consistency": "invalid_value", "reason": ""},
+            )
+
+    def test_current_vlm_event_requires_complete_audit_profile(self) -> None:
+        with self.assertRaisesRegex(ValueError, "Missing VLMReviewEvent attributes"):
+            GraphEvent(
+                "VLMReviewEvent",
+                attributes={"protocol_version": "pure_qwen_top1_v3", "agreement": "agree"},
             )
 
     def test_category_enum_validation_accepts_high_graspability(self) -> None:

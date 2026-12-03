@@ -1,0 +1,18 @@
+pair_id,stored_transition,visual_target,tentative_runtime_class,audit_status,needs_class_confirmation
+comparison_scene_001,removed,white rectangular strip,unknown,usable,yes
+comparison_scene_001_20260717_003122,removed,wood board,wood,usable,no
+comparison_scene_001_20260717_003218,removed,coarse aggregate fragment,mineral_aggregate,usable,no
+comparison_scene_001_20260717_003229,removed,white cylindrical pipe,hard_plastic,usable,no
+comparison_scene_001_20260717_003324,appeared,coarse aggregate fragment,mineral_aggregate,directional_control,no
+comparison_scene_001_20260717_003356,removed,gray mineral fragment,mineral_aggregate,usable,no
+comparison_scene_001_20260717_003408,removed,short white cylindrical pipe,hard_plastic,usable,no
+comparison_scene_001_20260717_003508,removed,coarse aggregate fragment,mineral_aggregate,usable,no
+comparison_scene_001_20260717_003516,removed,porous white block,foam,usable,no
+comparison_scene_001_20260717_003549,removed,transparent soft plastic bag,soft_plastic,usable,no
+comparison_scene_001_20260717_003646,removed,gray mineral fragment,mineral_aggregate,usable,no
+comparison_scene_001_20260717_003653,removed,wood board,wood,usable,no
+comparison_scene_001_20260717_003705,removed,bent white pipe or strip,hard_plastic,usable,yes
+comparison_scene_001_20260717_003744,removed,square brown board,paperboard,usable,yes
+comparison_scene_001_20260717_003818,removed,gray mineral fragment,mineral_aggregate,usable,no
+comparison_scene_001_20260717_003845,removed,transparent soft plastic bag,soft_plastic,usable,no
+comparison_scene_001_20260717_003853,removed,red-brown block,mineral_aggregate,usable,no

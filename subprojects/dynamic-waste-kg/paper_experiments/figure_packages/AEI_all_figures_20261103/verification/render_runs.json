@@ -1,0 +1,73 @@
+[
+  {
+    "module": "01_framework",
+    "script": "build_figures.py",
+    "returncode": 0,
+    "seconds": 35.65,
+    "log": "verification\\01_framework__build_figures.log"
+  },
+  {
+    "module": "02_thresholds",
+    "script": "draw_figures.py",
+    "returncode": 0,
+    "seconds": 26.47,
+    "log": "verification\\02_thresholds__draw_figures.log"
+  },
+  {
+    "module": "03_quantitative",
+    "script": "scripts/draw_figures.py",
+    "returncode": 0,
+    "seconds": 56.93,
+    "log": "verification\\03_quantitative__draw_figures.log"
+  },
+  {
+    "module": "04_selected",
+    "script": "draw_figures.py",
+    "returncode": 0,
+    "seconds": 31.26,
+    "log": "verification\\04_selected__draw_figures.log"
+  },
+  {
+    "module": "04_selected",
+    "script": "draw_kg_history_compact.py",
+    "returncode": 0,
+    "seconds": 3.13,
+    "log": "verification\\04_selected__draw_kg_history_compact.log"
+  },
+  {
+    "module": "05_color_masks",
+    "script": "draw_color_masks.py",
+    "returncode": 0,
+    "seconds": 104.55,
+    "log": "verification\\05_color_masks__draw_color_masks.log"
+  },
+  {
+    "module": "06_execution_contract",
+    "script": "draw_mechanisms.py",
+    "returncode": 0,
+    "seconds": 16.71,
+    "log": "verification\\06_execution_contract__draw_mechanisms.log"
+  },
+  {
+    "module": "07_manuscript_support",
+    "script": "make_figures.py",
+    "returncode": 0,
+    "seconds": 190.23,
+    "log": "verification\\07_manuscript_support__make_figures.log"
+  },
+  {
+    "module": "08_risk_retention",
+    "script": "draw_risk_retention.py",
+    "returncode": 0,
+    "seconds": 41.57,
+    "log": "verification\\08_risk_retention__draw_risk_retention.log"
+  },
+  {
+    "module": "09_kg_network",
+    "script": "draw_kg_network.py",
+    "returncode": 0,
+    "seconds": null,
+    "log": "modules/09_kg_network/QA.json",
+    "note": "Direct rendering and source-edge assertions passed; duration not recorded."
+  }
+]

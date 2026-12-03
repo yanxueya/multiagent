@@ -20,9 +20,9 @@ cd C:\Users\12279\Documents\multiagent\subprojects\dynamic-waste-kg
 
 ### 已确认一致
 
-- 长期层固定为 11 个 `WasteCategory`；`unknown` 仅为短期状态。
+- 长期层固定为 10 个 `WasteCategory`；`unknown` 仅为短期状态。历史 `concrete/brick` 在运行时统一为 `mineral_aggregate`。
 - 类别通过 `CANDIDATE_OF` / `CONFIRMED_AS` 表达，不作为 Neo4j `ObjectInstance` 属性持久化。
-- 七类事件具有固定来源、字段枚举和追加式语义。
+- 八类事件具有固定来源、字段枚举和追加式语义，其中`SceneTransitionEvent`独立保存动作后视觉结果。
 - KG 保存领域事实；LangGraph State 保存线程控制字段和 KG 引用。
 - 规划器先做确定性硬过滤，再以无权重字典序选择唯一下一步动作。
 - Agent 不能提交任意 Cypher；`kg_writer` 是唯一受控写入口。

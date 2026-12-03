@@ -1,0 +1,9 @@
+﻿dataset,method,correct,total,accuracy
+Eligible medium 213,YOLO,146,213,0.6854460093896714
+Eligible medium 213,Qwen Top-1,158,213,0.7417840375586855
+Eligible medium 213,Qwen replacement,166,213,0.7793427230046949
+Eligible medium 213,Conservative accepted,106,108,0.9814814814814815
+Eligible medium 213,Effective auto coverage,106,213,0.49765258215962443
+Eligible medium 213,YOLO error capture,65,67,0.9701492537313433
+Full validation same-count,YOLO,2148,2842,0.7558057705840957
+Full validation same-count,Three-threshold + Qwen,2152,2842,0.757213230119634

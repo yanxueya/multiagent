@@ -1,0 +1,11 @@
+{
+  "public_only": true,
+  "laboratory_series": false,
+  "new_api_calls": 0,
+  "word_modified": false,
+  "selected_precision": 0.9539007092198581,
+  "selected_coverage": 0.6911764705882353,
+  "calls_full_panel": 400,
+  "budget_gt": 206,
+  "visual_review": "Four-panel preview inspected; moved panel-d annotation away from points"
+}

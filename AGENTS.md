@@ -21,17 +21,16 @@ subprojects/dynamic-waste-ros2
 subprojects/dynamic-waste-sim
 ```
 
-当前稳定类别设计：
+当前稳定运行时类别设计：
 
 ```text
-11 个明确视觉类别 + 系统逻辑生成 unknown
+10 个明确视觉类别 + 系统逻辑生成 unknown
 ```
 
-11 个明确视觉类别：
+10 个明确视觉类别：
 
 ```text
-concrete
-brick
+mineral_aggregate
 tile
 wood
 gypsum_board
@@ -43,7 +42,7 @@ paperboard
 glass
 ```
 
-`unknown` 不是 YOLO 训练类别，而是 VLM 冲突、人工标记未知或无法归入 11 类时的短期状态。`0.05 <= conf < 0.30` 的低置信度候选先进入 `review_required`，不自动成为 unknown。`asbestos_suspect` 当前不是 YOLO 训练类别；除非用户明确要求查看旧实验，否则只视为历史记录或风险复核概念。
+`mineral_aggregate` 合并历史 `concrete`、`brick` 以及来源数据中的宽口径矿物骨料；历史名称仅保留在数据来源和旧实验中，并在运行时边界映射为 `mineral_aggregate`。`unknown` 不是 YOLO 训练类别。当前纯Qwen复核入口为 `scripts/llm/run_pure_qwen_verifier.py`：无玻璃/石膏板强制复核例外；有效响应的VLM Top-1与YOLO类别一致时确认，不使用`supported/ambiguous/unknown`决定接受，Top-1不一致或调用失败进入 `review_required`，不自动改类。阈值必须显式传入。完整标注模型C、640输入和固定NMS下的冻结测试工作点为`Tp=0.02, Tr=0.40, Ta=0.80`。2026-09-25独立公开test的400项概率样本支持“定位有效实例上的高精度语义确认”，但同自动输出量下相对纯YOLO的端到端增益区间跨0，不能声称显著提高总体性能；详见`paper_experiments/docs/model_c_selective_qwen_independent_test_20260925_zh.md`。该路径不调用旧属性/KG融合路径。`asbestos_suspect` 当前不是YOLO训练类别。
 
 ## 2. 用户电脑约束
 

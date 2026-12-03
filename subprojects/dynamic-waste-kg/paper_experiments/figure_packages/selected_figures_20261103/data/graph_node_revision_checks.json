@@ -1,0 +1,155 @@
+{
+  "checked_edges": [
+    [
+      0,
+      "Scene 0",
+      "CONTAINS",
+      "O1"
+    ],
+    [
+      0,
+      "D0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      0,
+      "D0",
+      "DETECTED",
+      "O1"
+    ],
+    [
+      0,
+      "D0",
+      "PROPOSED",
+      "wood"
+    ],
+    [
+      0,
+      "O1",
+      "CANDIDATE_OF",
+      "wood"
+    ],
+    [
+      1,
+      "Scene 0",
+      "CONTAINS",
+      "O1"
+    ],
+    [
+      1,
+      "D0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      1,
+      "D0",
+      "DETECTED",
+      "O1"
+    ],
+    [
+      1,
+      "D0",
+      "PROPOSED",
+      "wood"
+    ],
+    [
+      1,
+      "O1",
+      "CONFIRMED_AS",
+      "wood"
+    ],
+    [
+      1,
+      "R0",
+      "REVIEWS",
+      "O1"
+    ],
+    [
+      1,
+      "R0",
+      "CHECKS_AGAINST",
+      "wood"
+    ],
+    [
+      1,
+      "R0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      2,
+      "Scene 0",
+      "CONTAINS",
+      "O1"
+    ],
+    [
+      2,
+      "D0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      2,
+      "D0",
+      "DETECTED",
+      "O1"
+    ],
+    [
+      2,
+      "D0",
+      "PROPOSED",
+      "wood"
+    ],
+    [
+      2,
+      "O1",
+      "CONFIRMED_AS",
+      "wood"
+    ],
+    [
+      2,
+      "R0",
+      "REVIEWS",
+      "O1"
+    ],
+    [
+      2,
+      "R0",
+      "CHECKS_AGAINST",
+      "wood"
+    ],
+    [
+      2,
+      "R0",
+      "IN_SCENE",
+      "Scene 0"
+    ],
+    [
+      2,
+      "T01",
+      "TO_SCENE",
+      "Scene 1"
+    ],
+    [
+      2,
+      "T01",
+      "UPDATES",
+      "O1"
+    ],
+    [
+      2,
+      "Scene 0",
+      "NEXT_SCENE",
+      "Scene 1"
+    ],
+    [
+      2,
+      "T01",
+      "FROM_SCENE",
+      "Scene 0"
+    ]
+  ],
+  "duplicate_O1_in_panel_c": false
+}

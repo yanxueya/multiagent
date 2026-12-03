@@ -9,6 +9,21 @@ from agent_system.state import build_thread_config
 
 
 class LangGraphArchitectureTests(unittest.TestCase):
+    def test_unresolved_post_action_instance_does_not_become_task_complete(self) -> None:
+        decision = choose_supervisor_decision(
+            {
+                "operation_mode": "supervised_execution",
+                "current_scene_id": "scene_after",
+                "scene_is_fresh": True,
+                "perception_completed": True,
+                "review_instance_ids": [],
+                "eligible_instance_ids": [],
+                "unresolved_instance_ids": ["wood_01"],
+            }
+        )
+        self.assertEqual(decision.next_step, "abort")
+        self.assertIn("Unresolved", decision.reason)
+
     def test_graph_has_four_agents_and_two_deterministic_nodes(self) -> None:
         description = describe_graph()
 

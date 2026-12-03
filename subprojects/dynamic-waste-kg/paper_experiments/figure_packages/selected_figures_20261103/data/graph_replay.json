@@ -1,0 +1,1547 @@
+{
+  "snapshots": [
+    {
+      "categories": {
+        "mineral_aggregate": {
+          "category_name": "mineral_aggregate",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "rough",
+              "granular"
+            ],
+            "edge_shape": [
+              "irregular",
+              "angular",
+              "regular"
+            ],
+            "shape_hint": [
+              "irregular_fragment",
+              "block_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [
+              "fibrous",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn"
+            ],
+            "shape_hint": [
+              "film_like"
+            ]
+          }
+        },
+        "tile": {
+          "category_name": "tile",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "medium",
+              "low"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "angular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "shard_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "wood": {
+          "category_name": "wood",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low",
+              "medium"
+            ],
+            "surface_texture": [
+              "fibrous",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "rod_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "gypsum_board": {
+          "category_name": "gypsum_board",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "smooth",
+              "layered"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "foam": {
+          "category_name": "foam",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "porous"
+            ],
+            "edge_shape": [
+              "irregular",
+              "rounded"
+            ],
+            "shape_hint": [
+              "block_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "metal": {
+          "category_name": "metal",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "soft_plastic": {
+          "category_name": "soft_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [
+              "smooth",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn",
+              "irregular"
+            ],
+            "shape_hint": [
+              "film_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "hard_plastic": {
+          "category_name": "hard_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "regular",
+              "rounded",
+              "irregular"
+            ],
+            "shape_hint": [
+              "block_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "paperboard": {
+          "category_name": "paperboard",
+          "risk_level": "low",
+          "fragility": "medium",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "layered",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "slab_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "glass": {
+          "category_name": "glass",
+          "risk_level": "high",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "transparent",
+              "translucent"
+            ],
+            "glossiness": [
+              "high"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "irregular"
+            ],
+            "shape_hint": [
+              "shard_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        }
+      },
+      "scenes": {
+        "scene_0": {
+          "scene_id": "scene_0",
+          "captured_at": "2026-11-03T06:51:29.216479+00:00",
+          "rgb_ref": "simulation://scene_0/rgb",
+          "depth_ref": ""
+        }
+      },
+      "instances": {
+        "ins_figure_revision_demo_01": {
+          "instance_id": "ins_figure_revision_demo_01",
+          "yolo_confidence": 0.62,
+          "recognition_status": "review_required",
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://scene_0/target-mask",
+          "crop_ref": "",
+          "center_xyz_camera": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "depth_valid_ratio": 0.0,
+          "observed_extent_3d": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occlusion_state": "unknown",
+          "vlm_consistency": "not_checked",
+          "current_handling_policy": "human_review_required",
+          "task_status": "pending",
+          "attempt_count": 0
+        }
+      },
+      "unknown_samples": {},
+      "unknown_clusters": {},
+      "edges": [
+        {
+          "source_id": "scene_0",
+          "relation": "CONTAINS",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "ins_figure_revision_demo_01",
+          "relation": "CANDIDATE_OF",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "IN_SCENE",
+          "target_id": "scene_0"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "DETECTED",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "PROPOSED",
+          "target_id": "wood"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt_503fb62d9acd",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-11-03T06:51:29.216562+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://scene_0/target-mask",
+          "crop_ref": "",
+          "state_before": {},
+          "recognition_status_after": "review_required"
+        }
+      ]
+    },
+    {
+      "categories": {
+        "mineral_aggregate": {
+          "category_name": "mineral_aggregate",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "rough",
+              "granular"
+            ],
+            "edge_shape": [
+              "irregular",
+              "angular",
+              "regular"
+            ],
+            "shape_hint": [
+              "irregular_fragment",
+              "block_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [
+              "fibrous",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn"
+            ],
+            "shape_hint": [
+              "film_like"
+            ]
+          }
+        },
+        "tile": {
+          "category_name": "tile",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "medium",
+              "low"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "angular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "shard_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "wood": {
+          "category_name": "wood",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low",
+              "medium"
+            ],
+            "surface_texture": [
+              "fibrous",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "rod_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "gypsum_board": {
+          "category_name": "gypsum_board",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "smooth",
+              "layered"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "foam": {
+          "category_name": "foam",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "porous"
+            ],
+            "edge_shape": [
+              "irregular",
+              "rounded"
+            ],
+            "shape_hint": [
+              "block_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "metal": {
+          "category_name": "metal",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "soft_plastic": {
+          "category_name": "soft_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [
+              "smooth",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn",
+              "irregular"
+            ],
+            "shape_hint": [
+              "film_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "hard_plastic": {
+          "category_name": "hard_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "regular",
+              "rounded",
+              "irregular"
+            ],
+            "shape_hint": [
+              "block_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "paperboard": {
+          "category_name": "paperboard",
+          "risk_level": "low",
+          "fragility": "medium",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "layered",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "slab_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "glass": {
+          "category_name": "glass",
+          "risk_level": "high",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "transparent",
+              "translucent"
+            ],
+            "glossiness": [
+              "high"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "irregular"
+            ],
+            "shape_hint": [
+              "shard_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        }
+      },
+      "scenes": {
+        "scene_0": {
+          "scene_id": "scene_0",
+          "captured_at": "2026-11-03T06:51:29.216479+00:00",
+          "rgb_ref": "simulation://scene_0/rgb",
+          "depth_ref": ""
+        }
+      },
+      "instances": {
+        "ins_figure_revision_demo_01": {
+          "instance_id": "ins_figure_revision_demo_01",
+          "yolo_confidence": 0.62,
+          "recognition_status": "accepted",
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://scene_0/target-mask",
+          "crop_ref": "",
+          "center_xyz_camera": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "depth_valid_ratio": 0.0,
+          "observed_extent_3d": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occlusion_state": "unknown",
+          "vlm_consistency": "agree",
+          "current_handling_policy": "auto_allowed",
+          "task_status": "pending",
+          "attempt_count": 0
+        }
+      },
+      "unknown_samples": {},
+      "unknown_clusters": {},
+      "edges": [
+        {
+          "source_id": "scene_0",
+          "relation": "CONTAINS",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "ins_figure_revision_demo_01",
+          "relation": "CANDIDATE_OF",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "IN_SCENE",
+          "target_id": "scene_0"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "DETECTED",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "PROPOSED",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "ins_figure_revision_demo_01",
+          "relation": "CONFIRMED_AS",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_fcab1110fffd",
+          "relation": "REVIEWS",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "evt_fcab1110fffd",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_fcab1110fffd",
+          "relation": "IN_SCENE",
+          "target_id": "scene_0"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt_503fb62d9acd",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-11-03T06:51:29.216562+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://scene_0/target-mask",
+          "crop_ref": "",
+          "state_before": {},
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_fcab1110fffd",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-11-03T06:51:29.217650+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "wood",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_503fb62d9acd",
+          "state_before": {
+            "class_name": "wood",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "scene_0"
+          },
+          "state_after": {
+            "class_name": "wood",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "wood",
+            "scene_id": "scene_0"
+          }
+        }
+      ]
+    },
+    {
+      "categories": {
+        "mineral_aggregate": {
+          "category_name": "mineral_aggregate",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "rough",
+              "granular"
+            ],
+            "edge_shape": [
+              "irregular",
+              "angular",
+              "regular"
+            ],
+            "shape_hint": [
+              "irregular_fragment",
+              "block_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [
+              "fibrous",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn"
+            ],
+            "shape_hint": [
+              "film_like"
+            ]
+          }
+        },
+        "tile": {
+          "category_name": "tile",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "medium",
+              "low"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "angular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "shard_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "wood": {
+          "category_name": "wood",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low",
+              "medium"
+            ],
+            "surface_texture": [
+              "fibrous",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "rod_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "gypsum_board": {
+          "category_name": "gypsum_board",
+          "risk_level": "medium",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "smooth",
+              "layered"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "slab_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "foam": {
+          "category_name": "foam",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "porous"
+            ],
+            "edge_shape": [
+              "irregular",
+              "rounded"
+            ],
+            "shape_hint": [
+              "block_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "metal": {
+          "category_name": "metal",
+          "risk_level": "medium",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "regular",
+              "irregular"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "soft_plastic": {
+          "category_name": "soft_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [
+              "smooth",
+              "wrinkled"
+            ],
+            "edge_shape": [
+              "torn",
+              "irregular"
+            ],
+            "shape_hint": [
+              "film_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "hard_plastic": {
+          "category_name": "hard_plastic",
+          "risk_level": "low",
+          "fragility": "low",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [],
+            "glossiness": [
+              "high",
+              "medium"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "regular",
+              "rounded",
+              "irregular"
+            ],
+            "shape_hint": [
+              "block_like",
+              "rod_like",
+              "irregular_fragment"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "paperboard": {
+          "category_name": "paperboard",
+          "risk_level": "low",
+          "fragility": "medium",
+          "graspability_prior": "medium",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "auto_allowed",
+          "visual_prototype": {
+            "transparency": [
+              "opaque"
+            ],
+            "glossiness": [
+              "low"
+            ],
+            "surface_texture": [
+              "layered",
+              "rough"
+            ],
+            "edge_shape": [
+              "regular",
+              "torn"
+            ],
+            "shape_hint": [
+              "sheet_like",
+              "slab_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [
+              "transparent"
+            ],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        },
+        "glass": {
+          "category_name": "glass",
+          "risk_level": "high",
+          "fragility": "high",
+          "graspability_prior": "low",
+          "vlm_review_policy": "threshold_based",
+          "default_handling_policy": "human_confirmation_required",
+          "visual_prototype": {
+            "transparency": [
+              "transparent",
+              "translucent"
+            ],
+            "glossiness": [
+              "high"
+            ],
+            "surface_texture": [
+              "smooth"
+            ],
+            "edge_shape": [
+              "sharp",
+              "irregular"
+            ],
+            "shape_hint": [
+              "shard_like",
+              "sheet_like"
+            ]
+          },
+          "visual_conflicts": {
+            "transparency": [],
+            "glossiness": [],
+            "surface_texture": [],
+            "edge_shape": [],
+            "shape_hint": []
+          }
+        }
+      },
+      "scenes": {
+        "scene_0": {
+          "scene_id": "scene_0",
+          "captured_at": "2026-11-03T06:51:29.216479+00:00",
+          "rgb_ref": "simulation://scene_0/rgb",
+          "depth_ref": ""
+        },
+        "scene_1": {
+          "scene_id": "scene_1",
+          "captured_at": "2026-11-03T06:51:29.218076+00:00",
+          "rgb_ref": "simulation://scene_1/rgb",
+          "depth_ref": ""
+        }
+      },
+      "instances": {
+        "ins_figure_revision_demo_01": {
+          "instance_id": "ins_figure_revision_demo_01",
+          "yolo_confidence": 0.62,
+          "recognition_status": "accepted",
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://scene_0/target-mask",
+          "crop_ref": "",
+          "center_xyz_camera": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "depth_valid_ratio": 0.0,
+          "observed_extent_3d": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occlusion_state": "unknown",
+          "vlm_consistency": "agree",
+          "current_handling_policy": "auto_allowed",
+          "task_status": "completed",
+          "attempt_count": 0
+        }
+      },
+      "unknown_samples": {},
+      "unknown_clusters": {},
+      "edges": [
+        {
+          "source_id": "scene_0",
+          "relation": "CONTAINS",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "ins_figure_revision_demo_01",
+          "relation": "CANDIDATE_OF",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "IN_SCENE",
+          "target_id": "scene_0"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "DETECTED",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "evt_503fb62d9acd",
+          "relation": "PROPOSED",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "ins_figure_revision_demo_01",
+          "relation": "CONFIRMED_AS",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_fcab1110fffd",
+          "relation": "REVIEWS",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "evt_fcab1110fffd",
+          "relation": "CHECKS_AGAINST",
+          "target_id": "wood"
+        },
+        {
+          "source_id": "evt_fcab1110fffd",
+          "relation": "IN_SCENE",
+          "target_id": "scene_0"
+        },
+        {
+          "source_id": "evt_f11ccbdb7065",
+          "relation": "FROM_SCENE",
+          "target_id": "scene_0"
+        },
+        {
+          "source_id": "evt_f11ccbdb7065",
+          "relation": "TO_SCENE",
+          "target_id": "scene_1"
+        },
+        {
+          "source_id": "evt_f11ccbdb7065",
+          "relation": "UPDATES",
+          "target_id": "ins_figure_revision_demo_01"
+        },
+        {
+          "source_id": "scene_0",
+          "relation": "NEXT_SCENE",
+          "target_id": "scene_1"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt_503fb62d9acd",
+          "event_type": "DetectionEvent",
+          "event_time": "2026-11-03T06:51:29.216562+00:00",
+          "event_source": "yolo_detector",
+          "yolo_confidence": 0.62,
+          "bbox_2d": [
+            10,
+            10,
+            90,
+            70
+          ],
+          "mask_ref": "simulation://scene_0/target-mask",
+          "crop_ref": "",
+          "state_before": {},
+          "recognition_status_after": "review_required"
+        },
+        {
+          "event_id": "evt_fcab1110fffd",
+          "event_type": "VLMReviewEvent",
+          "event_time": "2026-11-03T06:51:29.217650+00:00",
+          "event_source": "vlm_service",
+          "protocol_version": "pure_qwen_top1_v3",
+          "model_name": "SIMULATED_RESPONSE_NO_API",
+          "prompt_version": "pure_qwen_top1_v3",
+          "response_valid": true,
+          "top_1_class": "wood",
+          "top_2_class": "unknown",
+          "evidence_for_top_1": [
+            "scripted visible-evidence placeholder"
+          ],
+          "evidence_against_top_1": [],
+          "agreement": "agree",
+          "reason": "top1_agreement",
+          "latency_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thresholds": {
+            "tp": 0.02,
+            "tr": 0.4,
+            "ta": 0.8
+          },
+          "detection_event_id": "evt_503fb62d9acd",
+          "state_before": {
+            "class_name": "wood",
+            "recognition_status": "review_required",
+            "task_status": "pending",
+            "confirmed_category": null,
+            "scene_id": "scene_0"
+          },
+          "state_after": {
+            "class_name": "wood",
+            "recognition_status": "accepted",
+            "task_status": "pending",
+            "confirmed_category": "wood",
+            "scene_id": "scene_0"
+          }
+        },
+        {
+          "event_id": "evt_f11ccbdb7065",
+          "event_type": "SceneTransitionEvent",
+          "event_time": "2026-11-03T06:51:29.218107+00:00",
+          "event_source": "scene_comparator",
+          "transition_type": "manual_removal",
+          "observed_outcome": "removed",
+          "matching_method": "manual_correspondence",
+          "change_summary": {
+            "evidence_kind": "ILLUSTRATIVE_CONTRACT_REPLAY_NOT_REAL_IMAGES"
+          }
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "class_name": "wood",
+      "recognition_status": "review_required",
+      "task_status": "pending",
+      "confirmed_category": null,
+      "scene_id": "scene_0"
+    },
+    {
+      "class_name": "wood",
+      "recognition_status": "accepted",
+      "task_status": "pending",
+      "confirmed_category": "wood",
+      "scene_id": "scene_0"
+    },
+    {
+      "class_name": "wood",
+      "recognition_status": "accepted",
+      "task_status": "completed",
+      "confirmed_category": "wood",
+      "scene_id": "scene_0"
+    }
+  ],
+  "aliases": {
+    "O1": "ins_figure_revision_demo_01",
+    "D0": "evt_503fb62d9acd",
+    "R0": "evt_fcab1110fffd",
+    "T01": "evt_f11ccbdb7065"
+  },
+  "purpose": "Illustrative replay through current graph writer; not new physical or VLM experiment"
+}

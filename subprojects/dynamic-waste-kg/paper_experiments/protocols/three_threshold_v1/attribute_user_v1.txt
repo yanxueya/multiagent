@@ -1,0 +1,57 @@
+请记录图2标记所对应的同一个目标，外观从图1读取。只处理当前目标，不描述整幅场景，不利用其他物体补全证据。
+
+一、目标对应
+target_status只允许：
+- clear：能在图1中将标记区域对应到一个明确目标；只表示目标对应清楚，不表示属性都清楚或分割一定正确。
+- ambiguous：标记跨越多个可能目标，或无法确定应观察哪一个；不能自行选择最像某种材料的目标。
+- unobservable：没有足够可见目标区域，或无法从图像观察目标。
+target_reason用不超过60个字符的一句简短中文说明目标对应依据或困难，不提材料类别。
+target_status不是clear时，下面13个记录全部填写value=unknown、observability=unknown，evidence简述原因。不要输出“非垃圾”或其他类别判断。
+
+二、共同填写要求
+visual_attributes包含7项，structure_cues包含6项。每项必须同时含value、observability、evidence，不得省略。
+observability只允许high、medium、low、unknown：
+- high：该项现象在目标相应区域清楚可见，可指出直接视觉依据。
+- medium：有可辨线索，但受遮挡、反光、距离或分辨率影响。
+- low：仅有微弱线索，无法清楚确认。
+- unknown：没有足够图像证据。
+value=unknown时observability必须为unknown；observability=unknown时value也必须为unknown。medium或low可记录有视觉线索的暂定值，不可凭材料常识补填。
+evidence用不超过30个字符的简短中文，指出目标的部位和可见现象；unknown时说明看不清的原因。不写材料名称或“因为像某类”。不输出数值置信度。
+七维value均为单个枚举值。依据目标的主要可见状态填写；没有可确定的主状态时用unknown，不输出多个值。某处的局部结构可单独填写structure_cues，不强行改写主要表面属性。所有证据必须属于同一个目标；不同部位可以记录，但不能把相邻物体的证据拼接。
+
+三、visual_attributes词表及操作定义
+1. dominant_color：white|light_gray|gray|dark_gray|black|brown|red_brown|yellow_brown|red|yellow|green|blue|beige|mixed|colorless|unknown。
+记录目标实际可见的主要颜色。mixed表示清楚可见的多色且没有明显主色，不表示不确定。colorless只表示近无色；不得用它代替透明度判断。涂层和沾污存在时记录可见颜色，不推断下面的本体颜色。忽略图2标记颜色。
+
+2. transparency：transparent|translucent|opaque|unknown。
+transparent：可透过目标连续材料区域辨认其后方细节；translucent：可见透光，但不能辨认后方细节；opaque：可见的连续目标区域明确遮挡其后方内容。孔洞、缝隙和目标外背景不算透过材料。只有亮斑或白色区域，无法判断透光时用unknown。
+
+3. glossiness：low|medium|high|unknown。
+low：可观察表面呈漫反射，无明显局部高光；medium：存在柔和局部反光；high：存在清晰局部近镜面高光。不要把颜色明亮、曝光过度或图2轮廓当成光泽。照明不足以判断时用unknown；这里的value=high与observability=high是两个不同概念。
+
+4. surface_texture：smooth|rough|powdery|granular|fibrous|porous|wrinkled|layered|grooved|unknown。
+smooth：主要表面平整，观察尺度下没有明显纹理起伏；rough：不规则粗糙起伏；powdery：暴露的目标本体呈细粉状外观；granular：可辨颗粒；fibrous：可辨细丝或纤维束；porous：可辨孔隙；wrinkled：有连续褶皱；layered：有可辨叠层；grooved：有可辨沟槽。表面浮尘不等于本体powdery。条纹不自动等于纤维，阴影不自动等于孔隙，低分辨率不自动等于光滑。并存且无明确主要纹理时用unknown，在evidence指出原因。
+
+5. edge_fracture：smooth_edge|sharp_edge|flat_edge|broken_edge|torn_edge|folded_edge|layered_edge|unknown。
+smooth_edge：连续圆滑边缘；sharp_edge：视觉上呈尖薄或尖角边缘，不断言实际锋利；flat_edge：平直边缘，不推断形成原因；broken_edge：不规则缺口或破碎外观；torn_edge：可见拉裂状边缘；folded_edge：边缘翻折；layered_edge：边缘可见分层。观察真实边缘，不照抄预测mask轮廓。边缘被遮挡或多种状态无明显主状态时用unknown。
+
+6. shape_form：block_like|thin_plate|sheet_like|film_like|irregular_chunk|rod_like|fragment|unknown。
+block_like：有可见厚度的块状；thin_plate：有可辨厚度且大致平展的薄板外形；sheet_like：片状，但不能明确归入thin_plate或film_like；film_like：极薄且可见垂落或折叠的膜状外形，不据此断言力学柔性；irregular_chunk：不规则三维块体；rod_like：细长条杆外形；fragment：可见残片但缺乏更具体形态依据。能明确使用具体形态时不用fragment。不得从类别猜形状，遮挡区域不补全。
+
+7. contamination_hint：clean|dusty|paint_residue|soil_contaminated|oil_like|mixed_contamination|unknown。
+clean：可见表面没有明显附着物，不表示化学洁净；dusty：浮尘状覆盖；paint_residue：残留涂层外观；soil_contaminated：泥土状附着；oil_like：油膜样外观，不确认成分；mixed_contamination：多种附着外观并存。无法区分本体纹理与附着物时用unknown。
+
+四、structure_cues词表及操作定义
+六项的value均只允许present|absent|unknown。
+present：直接看见定义中的结构；absent：相关部位清楚暴露但没有看到该结构，仅描述可见区域；unknown：相关部位未暴露、太小或不清楚。没有看到截面不等于截面结构absent。不要推断隐藏内部，也不要将轮廓标记当结构。
+- parallel_grain：目标上可见连续走向或纹理条带。只记录纹理，不推断它是天然还是印刷。
+- corrugated_core：暴露截面可见周期性波纹夹芯及面层。
+- facing_core_layers：暴露截面可见薄面层包覆较厚且外观不同的芯层。
+- bead_or_cell_structure：可见结合珠粒或明显连续泡孔结构；普通单个孔洞不足以确认。
+- embedded_aggregate：可见不同粒块嵌在连续基体内；表面散落颗粒不足以确认。
+- surface_body_contrast：同一目标上可见表面薄层与暴露本体在纹理或光泽上的差异；只有光照明暗差异不足以确认。
+
+五、输出格式
+schema_version固定为attribute_evidence_v1。顶层只能包含schema_version、target_status、target_reason、visual_attributes、structure_cues。
+visual_attributes必须包含上列7个标准英文键；structure_cues必须包含上列6个标准英文键。每项格式均为{"value":"所选合法值","observability":"所选合法等级","evidence":"简短中文观察依据或缺失原因"}。这个格式说明中的中文占位词不能原样输出。
+仅返回完整JSON对象。不要输出材料名称、类别候选、类别关系、一致性得分、最终判断或额外解释。

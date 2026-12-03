@@ -80,7 +80,7 @@ class PerceptionPipelineTests(unittest.TestCase):
             yolo_records=[
                 {
                     "temp_id": "d1",
-                    "yolo_class_name": "brick",
+                    "yolo_class_name": "mineral_aggregate",
                     "yolo_confidence": 0.60,
                     "center_xyz": [0.1, 0.2, 0.3],
                 }
@@ -88,19 +88,19 @@ class PerceptionPipelineTests(unittest.TestCase):
             reviewer=FakeReviewer(),
         )
 
-        self.assertEqual(packet.detections[0].resolved_class_name(), "brick")
+        self.assertEqual(packet.detections[0].resolved_class_name(), "mineral_aggregate")
         self.assertEqual(packet.detections[0].recognition_status(), "unknown")
         self.assertEqual(result["created_instances"], ["unknown_01"])
         self.assertIn("unknown_01", graph.instances)
         self.assertEqual(graph.instances["unknown_01"].current_handling_policy, "robot_forbidden")
-        self.assertIn(("unknown_01", "CANDIDATE_OF", "brick"), graph.edges)
+        self.assertIn(("unknown_01", "CANDIDATE_OF", "mineral_aggregate"), graph.edges)
         self.assertTrue(graph.unknown_samples)
 
     def test_apply_pipeline_forwards_paper_visual_class_whitelist(self) -> None:
         graph = KnowledgeGraph()
         seed_default_categories(graph)
         reviewer = CapturingReviewer()
-        visual_classes = ["concrete", "brick", "glass"]
+        visual_classes = ["mineral_aggregate", "glass"]
 
         apply_perception_records_to_graph(
             graph,
@@ -143,7 +143,7 @@ class PerceptionPipelineTests(unittest.TestCase):
                 }
             ],
             reviewer=UnknownReviewer(),
-            allowed_classes=["concrete", "brick", "gypsum_board", "unknown"],
+            allowed_classes=["mineral_aggregate", "gypsum_board", "unknown"],
         )
 
         self.assertEqual(packet.detections[0].resolved_class_name(), "gypsum_board")
@@ -157,15 +157,15 @@ class PerceptionPipelineTests(unittest.TestCase):
 
     def test_low_confidence_detection_requires_review_without_becoming_unknown(self) -> None:
         records = build_records_with_optional_review(
-            [{"temp_id": "d1", "yolo_class_name": "brick", "yolo_confidence": 0.20}],
+            [{"temp_id": "d1", "yolo_class_name": "mineral_aggregate", "yolo_confidence": 0.27}],
             reviewer=FakeReviewer(),
         )
 
-        self.assertEqual(records[0]["yolo_class_name"], "brick")
+        self.assertEqual(records[0]["yolo_class_name"], "mineral_aggregate")
         self.assertTrue(records[0]["metadata"]["need_human_review"])
         self.assertEqual(records[0]["metadata"]["review_decision"], "not_checked")
         self.assertEqual(records[0]["metadata"]["recognition_status"], "review_required")
-        self.assertEqual(records[0]["metadata"]["original_yolo_class_name"], "brick")
+        self.assertEqual(records[0]["metadata"]["original_yolo_class_name"], "mineral_aggregate")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,57 @@
+{
+  "source": "saved illustrative graph-writer snapshot",
+  "category_nodes": 10,
+  "scene_nodes": 1,
+  "object_nodes": 1,
+  "event_nodes": 2,
+  "checked_edges": [
+    [
+      "scene_0",
+      "CONTAINS",
+      "ins_figure_revision_demo_01"
+    ],
+    [
+      "evt_503fb62d9acd",
+      "IN_SCENE",
+      "scene_0"
+    ],
+    [
+      "evt_503fb62d9acd",
+      "DETECTED",
+      "ins_figure_revision_demo_01"
+    ],
+    [
+      "evt_503fb62d9acd",
+      "PROPOSED",
+      "wood"
+    ],
+    [
+      "ins_figure_revision_demo_01",
+      "CANDIDATE_OF",
+      "wood"
+    ],
+    [
+      "ins_figure_revision_demo_01",
+      "CONFIRMED_AS",
+      "wood"
+    ],
+    [
+      "evt_fcab1110fffd",
+      "REVIEWS",
+      "ins_figure_revision_demo_01"
+    ],
+    [
+      "evt_fcab1110fffd",
+      "CHECKS_AGAINST",
+      "wood"
+    ],
+    [
+      "evt_fcab1110fffd",
+      "IN_SCENE",
+      "scene_0"
+    ]
+  ],
+  "outside_canvas": [],
+  "editable_text_elements": 69,
+  "new_experiments": 0
+}

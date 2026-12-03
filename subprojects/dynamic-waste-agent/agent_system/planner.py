@@ -27,15 +27,16 @@ def build_single_action_plan(
     review_instance_ids: Iterable[str] = (),
     max_attempts: int = 2,
     depth_threshold: float = 0.30,
+    action_id: str | None = None,
 ) -> ActionPlan:
     """返回一个 robot_grasp、request_human_review、rescan 或 no_action。"""
 
     goal = dict(user_goal or {})
     if not scene_id or not scene_is_fresh:
-        return _control_plan(scene_id, "rescan", "Current scene is missing or stale.")
+        return _control_plan(scene_id, "rescan", "Current scene is missing or stale.", action_id=action_id)
     review_ids = [str(item) for item in review_instance_ids]
     if review_ids:
-        return ActionPlan(_action_id(), scene_id, "request_human_review", review_ids[0], "", "A review-required object affects the current task.")
+        return ActionPlan(action_id or _action_id(), scene_id, "request_human_review", review_ids[0], "", "A review-required object affects the current task.")
 
     snapshots = [item if isinstance(item, CandidateSnapshot) else CandidateSnapshot.from_mapping(item, default_scene_id=scene_id) for item in candidates]
     target_categories = {str(item) for item in goal.get("target_categories", [])}
@@ -44,13 +45,13 @@ def build_single_action_plan(
     eligible = [item for item in snapshots if _is_robot_eligible(item, scene_id=scene_id, max_attempts=max_attempts, depth_threshold=depth_threshold)]
     ranked = rank_candidates(eligible)
     if not ranked:
-        return _control_plan(scene_id, "no_action", "No object satisfies every robot eligibility constraint.")
+        return _control_plan(scene_id, "no_action", "No object satisfies every robot eligibility constraint.", action_id=action_id)
 
     target = ranked[0]
     destination_map = dict(goal.get("destination_by_category", {}))
     destination = str(destination_map.get(target.class_name, f"{target.class_name}_bin"))
     return ActionPlan(
-        _action_id(),
+        action_id or _action_id(),
         scene_id,
         "robot_grasp",
         target.instance_id,
@@ -71,8 +72,8 @@ def _is_robot_eligible(candidate: CandidateSnapshot, *, scene_id: str, max_attem
     )
 
 
-def _control_plan(scene_id: str, action_type: str, reason: str) -> ActionPlan:
-    return ActionPlan(_action_id(), scene_id, action_type, "", "", reason)
+def _control_plan(scene_id: str, action_type: str, reason: str, *, action_id: str | None = None) -> ActionPlan:
+    return ActionPlan(action_id or _action_id(), scene_id, action_type, "", "", reason)
 
 
 def _action_id() -> str:

@@ -46,6 +46,16 @@ class ExporterTests(unittest.TestCase):
         for statement in graph_to_neo4j_cypher(self.graph):
             statement.encode("ascii")
 
+    def test_neo4j_keeps_geometry_as_numeric_arrays(self) -> None:
+        instances = [
+            statement for statement in graph_to_neo4j_cypher(self.graph)
+            if statement.startswith("MERGE (n:ObjectInstance")
+        ]
+        self.assertTrue(instances)
+        self.assertTrue(all("center_xyz_camera: [" in statement for statement in instances))
+        self.assertTrue(all("observed_extent_3d: [" in statement for statement in instances))
+        self.assertTrue(all("center_xyz_camera: '[" not in statement for statement in instances))
+
     def test_jsonl_contains_only_supported_event_types(self) -> None:
         lines = [line for line in graph_events_to_jsonl(self.graph).splitlines() if line]
         self.assertTrue(lines)

@@ -33,6 +33,7 @@ export interface KgSnapshot {
   events?: KgEventRecord[];
   schema?: KgSchemaRecord;
   provenance?: { evidence_level?: string; model_inference_used?: boolean; training_used?: boolean; };
+  ui_case?: { case_id?: string; target_instance_id?: string; before_image?: string; after_image?: string; target_route?: string; observed_outcome?: string; scope?: string; physical_robot_attempt?: boolean; };
 }
 
 export interface KgCategoryView extends KgCategoryRecord { category_name: string; }
@@ -49,6 +50,7 @@ export interface AdaptedKgDashboardData {
   eventDefinitions: KgEventDefinitionView[];
   schema: KgSchemaView;
   provenance: { evidenceLevel: string; modelInferenceUsed: boolean; trainingUsed: boolean; };
+  caseEvidence: { caseId: string; targetInstanceId: string; beforeImage: string; afterImage: string; route: string; observedOutcome: string; scope: string; physicalRobotAttempt: boolean; } | null;
 }
 
 export function adaptKnowledgeGraphSnapshot(snapshot: KgSnapshot): AdaptedKgDashboardData {
@@ -73,6 +75,16 @@ export function adaptKnowledgeGraphSnapshot(snapshot: KgSnapshot): AdaptedKgDash
       modelInferenceUsed: Boolean(snapshot.provenance?.model_inference_used),
       trainingUsed: Boolean(snapshot.provenance?.training_used),
     },
+    caseEvidence: snapshot.ui_case ? {
+      caseId: String(snapshot.ui_case.case_id ?? ""),
+      targetInstanceId: String(snapshot.ui_case.target_instance_id ?? ""),
+      beforeImage: String(snapshot.ui_case.before_image ?? ""),
+      afterImage: String(snapshot.ui_case.after_image ?? ""),
+      route: String(snapshot.ui_case.target_route ?? ""),
+      observedOutcome: String(snapshot.ui_case.observed_outcome ?? ""),
+      scope: String(snapshot.ui_case.scope ?? ""),
+      physicalRobotAttempt: Boolean(snapshot.ui_case.physical_robot_attempt),
+    } : null,
   };
 }
 
@@ -104,7 +116,7 @@ function buildGraphNodes(snapshot: KgSnapshot, instances: WasteInstance[]): Grap
     description: `${category.risk_level ?? "unknown"} risk / ${category.default_handling_policy ?? "unknown"}`,
     properties: displayProperties(category, schemaFields(snapshot, "WasteCategory")),
   }));
-  Object.entries(snapshot.scenes ?? {}).forEach(([id, scene]) => nodes.push({ id, label: `Scene: ${id}`, kind: "scene", layer: "short_term", x: 0, y: 0, description: `观测时间 ${scene.captured_at ?? "unknown"}`, properties: displayProperties(scene, schemaFields(snapshot, "Scene")) }));
+  Object.entries(snapshot.scenes ?? {}).forEach(([id, scene]) => nodes.push({ id, label: id.endsWith(":C0") ? "Scene C0 · 移除前" : id.endsWith(":C1") ? "Scene C1 · 移除后" : `Scene: ${id}`, kind: "scene", layer: "short_term", x: 0, y: 0, description: `观测时间 ${scene.captured_at ?? "unknown"}`, properties: displayProperties(scene, schemaFields(snapshot, "Scene")) }));
   instances.forEach((instance) => nodes.push({ id: instance.instance_id, label: instance.instance_id, kind: "instance", layer: "short_term", x: 0, y: 0, description: `${instance.recognition_status} / ${instance.current_handling_policy}`, properties: displayProperties(instance, schemaFields(snapshot, "ObjectInstance")) }));
   Object.entries(snapshot.unknown_samples ?? {}).forEach(([id, sample]) => nodes.push({ id, label: `UnknownSample: ${id}`, kind: "unknown_sample", layer: "short_term", x: 0, y: 0, description: "无法可靠分类的未知样本", properties: displayProperties(sample, schemaFields(snapshot, "UnknownSample")) }));
   Object.entries(snapshot.unknown_clusters ?? {}).forEach(([id, cluster]) => nodes.push({ id, label: `UnknownCluster: ${id}`, kind: "unknown_cluster", layer: "short_term", x: 0, y: 0, description: "相似未知样本聚类", properties: displayProperties(cluster, schemaFields(snapshot, "UnknownCluster")) }));
@@ -174,9 +186,12 @@ function resolveCategory(instanceId: string, edges: KgEdgeRecord[]): string {
 }
 
 function normalizeRecognition(value: unknown): RecognitionStatus { return value === "accepted" || value === "unknown" ? value : "review_required"; }
-function normalizePolicy(value: unknown): HandlingPolicy { return value === "auto_allowed" || value === "robot_forbidden" ? value : "human_review_required"; }
+function normalizePolicy(value: unknown): HandlingPolicy { return value === "auto_allowed" || value === "human_confirmation_required" || value === "robot_forbidden" ? value : "human_review_required"; }
 function normalizeTask(value: unknown): TaskStatus { return value === "processing" || value === "completed" || value === "failed" ? value : "pending"; }
-function normalizeVlm(value: unknown): VlmConsistencyStatus { return value === "support" || value === "conflict" ? value : "not_checked"; }
+function normalizeVlm(value: unknown): VlmConsistencyStatus {
+  return value === "agree" || value === "disagree" || value === "unknown" || value === "invalid" ||
+    value === "support" || value === "conflict" ? value : "not_checked";
+}
 function normalizeOcclusion(value: unknown): "none" | "partial" | "unknown" { return value === "none" || value === "partial" ? value : "unknown"; }
 function numberFrom(value: unknown): number { return typeof value === "number" && Number.isFinite(value) ? value : 0; }
 function vectorFrom(value: unknown): number[] { return Array.isArray(value) ? value.slice(0, 3).map((item) => Number(item) || 0) : [0, 0, 0]; }

@@ -25,13 +25,17 @@ from .interfaces import (
     ExecutionFeedback,
     PlannerRequest,
     Ros2ActionCommand,
+    SceneTransitionFeedback,
     VisionDetection,
     VisionPacket,
     VisionRelationHint,
+    VLMCallAudit,
     apply_execution_feedback,
+    apply_scene_transition_feedback,
     build_langgraph_state,
     build_ros2_action_command,
     vision_packet_to_observation,
+    selective_qwen_to_vision_detection,
 )
 from .llm import DeepSeekReviewer, LLMReviewerConfig, OpenAICompatibleReviewer
 from .perception import (
@@ -74,10 +78,13 @@ __all__ = [
     "UnknownSample",
     "ReviewResult",
     "Ros2ActionCommand",
+    "SceneTransitionFeedback",
     "VisionDetection",
     "VisionPacket",
     "VisionRelationHint",
+    "VLMCallAudit",
     "apply_execution_feedback",
+    "apply_scene_transition_feedback",
     "apply_perception_records_to_graph",
     "build_langgraph_state",
     "build_planning_context",
@@ -97,4 +104,5 @@ __all__ = [
     "seed_default_categories",
     "vision_detection_from_record",
     "vision_packet_to_observation",
+    "selective_qwen_to_vision_detection",
 ]

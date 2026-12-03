@@ -1,0 +1,28 @@
+{
+  "figures": 3,
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "new_api_calls": 0,
+  "selected_masks_and_classes_unchanged": true,
+  "whole_vlm_box_only": true,
+  "counts": [
+    [
+      41,
+      34,
+      34
+    ],
+    [
+      38,
+      35,
+      31
+    ]
+  ],
+  "source_image_resolution": [
+    1280,
+    720
+  ],
+  "visual_check": "Previews inspected; border labels repositioned within image; same detail ROI across methods"
+}

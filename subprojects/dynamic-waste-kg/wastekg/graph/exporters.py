@@ -28,7 +28,13 @@ def _neo4j_literal(value: Any) -> str:
         return "true" if value else "false"
     if isinstance(value, (int, float)):
         return str(value)
-    if isinstance(value, (list, dict, tuple)):
+    if isinstance(value, (list, tuple)):
+        # Neo4j supports homogeneous scalar arrays. Keep geometry as arrays so
+        # an online snapshot has the same types as the in-memory/UI snapshot.
+        if all(item is not None and not isinstance(item, (list, dict, tuple)) for item in value):
+            return "[" + ", ".join(_neo4j_literal(item) for item in value) + "]"
+        value = json.dumps(value, ensure_ascii=True, sort_keys=True)
+    elif isinstance(value, dict):
         value = json.dumps(value, ensure_ascii=True, sort_keys=True)
     return "'" + str(value).replace("\\", "\\\\").replace("'", "\\'").replace("\n", "\\n") + "'"
 
@@ -122,6 +128,7 @@ def graph_to_neo4j_cypher(graph: KnowledgeGraph) -> List[str]:
     for name, spec in graph.categories.items():
         props = spec.to_dict()
         props["visual_prototype_json"] = json.dumps(props.pop("visual_prototype"), ensure_ascii=True, sort_keys=True)
+        props["visual_conflicts_json"] = json.dumps(props.pop("visual_conflicts"), ensure_ascii=True, sort_keys=True)
         statements.append(f"MERGE (n:WasteCategory {{category_name: {_neo4j_literal(name)}}}) SET n += {_neo4j_map(props)}")
         node_refs[name] = ("WasteCategory", "category_name", name)
     for scene_id, scene in graph.scenes.items():
@@ -146,6 +153,14 @@ def graph_to_neo4j_cypher(graph: KnowledgeGraph) -> List[str]:
         label = event.event_type
         statements.append(f"MERGE (n:Event:{label} {{event_id: {_neo4j_literal(event.event_id)}}}) SET n += {_neo4j_map(props)}")
         node_refs[event.event_id] = (label, "event_id", event.event_id)
+    # MERGE alone would retain superseded class links in incremental mirrors.
+    # Refresh only the current class links of instances in this snapshot;
+    # DetectionEvent/ReviewEvent evidence and unrelated records are untouched.
+    for instance_id in graph.instances:
+        statements.append(
+            f"MATCH (n:ObjectInstance {{instance_id: {_neo4j_literal(instance_id)}}})"
+            "-[r:CANDIDATE_OF|CONFIRMED_AS]->() DELETE r"
+        )
     for edge in graph.edges.values():
         source = node_refs.get(edge.source_id)
         target = node_refs.get(edge.target_id)

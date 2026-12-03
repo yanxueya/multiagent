@@ -1,0 +1,1177 @@
+[
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\build_figures.py",
+    "destination": "modules\\01_framework\\build_figures.py",
+    "source_sha256": "aeaae93821946861c2e0fcddd7d01e21315c81cbf9775d96ed0c3610b5ce6ac2"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\draw_framework_reference.py",
+    "destination": "modules\\01_framework\\draw_framework_reference.py",
+    "source_sha256": "5a60e53999d2d833d1743923a7510767fae87ad90aff9829c60644c069a15a1b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\QA.json",
+    "destination": "modules\\01_framework\\QA.json",
+    "source_sha256": "4f1132a1a474bc6aea4f8da0484d1f91dbc2d32c99b37722b3bafde553c63a08"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\README.md",
+    "destination": "modules\\01_framework\\README.md",
+    "source_sha256": "37f09cc747fc247e2eb9e00f8bef18cd41671bbeba3b304fd58e1291b7f202ec"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\assets\\after.jpg",
+    "destination": "modules\\01_framework\\assets\\after.jpg",
+    "source_sha256": "f592914d8671cc4061168bf72c60e634787da884e35de056c80f9b317cc17f1c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\assets\\before.jpg",
+    "destination": "modules\\01_framework\\assets\\before.jpg",
+    "source_sha256": "35db321e16ac9c4871d5d4573eca1bb5ae6431d8af861238e90fdd8c56648d9f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\01_选择性复核与知识图谱_原构图_zh.pdf",
+    "destination": "modules\\01_framework\\figures\\01_选择性复核与知识图谱_原构图_zh.pdf",
+    "source_sha256": "569200b24823a600ef70a55f9692dde84ae392dd1b673793a1278cfa358815a1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\01_选择性复核与知识图谱_原构图_zh.png",
+    "destination": "modules\\01_framework\\figures\\01_选择性复核与知识图谱_原构图_zh.png",
+    "source_sha256": "fce4908ee5c4e26655ba588b570f6e3a704e632e1b222744b524cae84ee7cb1f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\01_选择性复核与知识图谱_原构图_zh.svg",
+    "destination": "modules\\01_framework\\figures\\01_选择性复核与知识图谱_原构图_zh.svg",
+    "source_sha256": "b3f7d480f0f42ce676169da584008495a7f308ba77493738227828b3a91aa1e4"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\01_选择性复核与知识图谱_原构图_zh.tiff",
+    "destination": "modules\\01_framework\\figures\\01_选择性复核与知识图谱_原构图_zh.tiff",
+    "source_sha256": "a16c19c2b656dfe653f12cbfc1d981b7f32fde32ea99474c339cfc65f64045b3"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\01_选择性复核与知识图谱_原构图_zh_preview.png",
+    "destination": "modules\\01_framework\\figures\\01_选择性复核与知识图谱_原构图_zh_preview.png",
+    "source_sha256": "2dcef97310fb5194c6dfa01cbf56d5ccd446adc56663002af60be261f87ef7f6"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\02_YOLO机制与三阈值_原构图.pdf",
+    "destination": "modules\\01_framework\\figures\\02_YOLO机制与三阈值_原构图.pdf",
+    "source_sha256": "6ca313d95f562de0a4ec098998d159ea603ff010c3c5af019e7e061f362d6560"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\02_YOLO机制与三阈值_原构图.png",
+    "destination": "modules\\01_framework\\figures\\02_YOLO机制与三阈值_原构图.png",
+    "source_sha256": "ce22962eff08a77d5c6c30818be15ce4f94550f2179075e6d51daa1fea0afe9a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\02_YOLO机制与三阈值_原构图.svg",
+    "destination": "modules\\01_framework\\figures\\02_YOLO机制与三阈值_原构图.svg",
+    "source_sha256": "d60dae95eaa57656072a111b8093d64c000a1774f7c78238161c852019e60324"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\reference_layout_svg_20261103\\figures\\02_YOLO机制与三阈值_原构图_preview.png",
+    "destination": "modules\\01_framework\\figures\\02_YOLO机制与三阈值_原构图_preview.png",
+    "source_sha256": "84044eec2db0e2f9a77592dca4d8abdbe38aa1d44338fac0a9512bffe26e08e0"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\A_三阈值依据四联图.pdf",
+    "destination": "modules\\02_thresholds\\A_三阈值依据四联图.pdf",
+    "source_sha256": "67e920583b0d4eac5cb0a9549b7eef4a3fa20ecb0528cc5955574e4779889dad"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\A_三阈值依据四联图.png",
+    "destination": "modules\\02_thresholds\\A_三阈值依据四联图.png",
+    "source_sha256": "48dbbdafd135b1e50b79ae8537a7890636574747688795f4d5458e81fe9ca500"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\A_三阈值依据四联图.svg",
+    "destination": "modules\\02_thresholds\\A_三阈值依据四联图.svg",
+    "source_sha256": "a63843e1c48f96dffeb8695e8283e7d5c80d0849b2299586e237aa5b5094abab"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\A_三阈值依据四联图_preview.png",
+    "destination": "modules\\02_thresholds\\A_三阈值依据四联图_preview.png",
+    "source_sha256": "921c8c7bfd246d16a57549afd4e211be21dda8e77258982d1a4dc7ccf14d2ca4"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\B_组合阈值精度覆盖图.pdf",
+    "destination": "modules\\02_thresholds\\B_组合阈值精度覆盖图.pdf",
+    "source_sha256": "014ab7ca6270faf746247c84b6207b221f1e3f004520b20d2e23db26bdb8182a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\B_组合阈值精度覆盖图.png",
+    "destination": "modules\\02_thresholds\\B_组合阈值精度覆盖图.png",
+    "source_sha256": "b52e54e839f6ee1f26809864d8ef5e6a09f3b9929d1aae1c00d8af56257ad3df"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\B_组合阈值精度覆盖图.svg",
+    "destination": "modules\\02_thresholds\\B_组合阈值精度覆盖图.svg",
+    "source_sha256": "077c6c5a4dfeaa273a96cfb5639a134c810bbb46a7d238390a2e5f9640dc3005"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\B_组合阈值精度覆盖图_preview.png",
+    "destination": "modules\\02_thresholds\\B_组合阈值精度覆盖图_preview.png",
+    "source_sha256": "b4f6a9abbf8fb2068cefe9dc4534a975489e650a021468f909a70b135728e307"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\calibration.json",
+    "destination": "modules\\02_thresholds\\calibration.json",
+    "source_sha256": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\C_复核下界计数与调用对照.pdf",
+    "destination": "modules\\02_thresholds\\C_复核下界计数与调用对照.pdf",
+    "source_sha256": "0f82a3e599ab630cdacddb5f7ad914261ee99ce68cd2ad8e9fe0199ad5e8e753"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\C_复核下界计数与调用对照.png",
+    "destination": "modules\\02_thresholds\\C_复核下界计数与调用对照.png",
+    "source_sha256": "f8b3c42e94bef9a753807f8842d07af37878c9fb50f6003bd0575793b2a999e7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\C_复核下界计数与调用对照.svg",
+    "destination": "modules\\02_thresholds\\C_复核下界计数与调用对照.svg",
+    "source_sha256": "2b7e8d9c46041f29b334ef7de9f1c1caaa664964f3c4e3fc70bfeb978f36971c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\C_复核下界计数与调用对照_preview.png",
+    "destination": "modules\\02_thresholds\\C_复核下界计数与调用对照_preview.png",
+    "source_sha256": "980774ec4b43e359c1741afc38d077a72f273d70780f82503e73b86be2e7ba5c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\draw_figures.py",
+    "destination": "modules\\02_thresholds\\draw_figures.py",
+    "source_sha256": "43cd313165f3c682cf961804762322aa7f27361541560ff310db821a108036c7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\plot_data.csv",
+    "destination": "modules\\02_thresholds\\plot_data.csv",
+    "source_sha256": "8925e0ca6bd4948ac64306c49517b39db1e31ab0833542da67e2b7f7bf9b3f28"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\public_source.csv",
+    "destination": "modules\\02_thresholds\\public_source.csv",
+    "source_sha256": "6078ff277becbc91769fc3b4ad5651dfd59c76883b5495f87c1c041f93850df2"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\QA.json",
+    "destination": "modules\\02_thresholds\\QA.json",
+    "source_sha256": "da9c669d5b749af3e7c24a3049abd3c129ff45f00d415fea7b2da820dc706d95"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_comparison_design_20261103\\README_图件选择与口径.md",
+    "destination": "modules\\02_thresholds\\README_图件选择与口径.md",
+    "source_sha256": "444be1094c109e9931881006b21ce71022ea6334efd7db4430fc47def484e8d6"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\QA.json",
+    "destination": "modules\\03_quantitative\\QA.json",
+    "source_sha256": "1ac224730b36a87bd745d1bb48ecf92c4792049058472eace056e089aa301ba7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\README.md",
+    "destination": "modules\\03_quantitative\\README.md",
+    "source_sha256": "5f6131a88437d5c0a0a20d31912f0bea2425aa93ba4cfbfbd01866c8bb745e4a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\requirements.txt",
+    "destination": "modules\\03_quantitative\\requirements.txt",
+    "source_sha256": "25b27aa48e2b9db7ecbdac435c0c3b38934434eaf5c205aa8aa562aeac8be21f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\SHA256SUMS.json",
+    "destination": "modules\\03_quantitative\\SHA256SUMS.json",
+    "source_sha256": "e981c5a549615a374a90bb42ba581d80749bc49ddc5bd5d1ec1d4c799ec47069"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\data\\aggregate_values.json",
+    "destination": "modules\\03_quantitative\\data\\aggregate_values.json",
+    "source_sha256": "fcc37bf1cb027ff409975d91e26783e44b93e0a2b40d70451cfe9749df266241"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\data\\api_per_image.csv",
+    "destination": "modules\\03_quantitative\\data\\api_per_image.csv",
+    "source_sha256": "f867820f835e508e9208e7c2f4635a1e438bcb05b753c5ece15f9da2c1ec88ce"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\data\\api_requests.csv",
+    "destination": "modules\\03_quantitative\\data\\api_requests.csv",
+    "source_sha256": "8b8b18321873b4c3d438b1d054de8cfa08272aa9c123893829d8b71de392a7a5"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\data\\provenance.json",
+    "destination": "modules\\03_quantitative\\data\\provenance.json",
+    "source_sha256": "62128e514c1d12e3d3887d90624c406c3f6cb1a94dfa58466f3be2d02c7bf831"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\data\\risk_curve_points.csv",
+    "destination": "modules\\03_quantitative\\data\\risk_curve_points.csv",
+    "source_sha256": "de39703897f1906cc38aa23b4da8a739eea0bea9df4d3e95a345d15700eb0c1d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\data\\test400.csv",
+    "destination": "modules\\03_quantitative\\data\\test400.csv",
+    "source_sha256": "676b6a691b495e4fe8573dec4d5738297cd1f5381aed9bcb9caaf15a8c816e76"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F3_frontend.pdf",
+    "destination": "modules\\03_quantitative\\figures\\F3_frontend.pdf",
+    "source_sha256": "98cf45685db02b7b7ad71634644863f8f653d4298ff0611375c27f41d88b3651"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F3_frontend.png",
+    "destination": "modules\\03_quantitative\\figures\\F3_frontend.png",
+    "source_sha256": "a5b9c7c72d9ee2105670601701fc0564c84df04310d2954fb0100ef1308fad54"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F3_frontend.svg",
+    "destination": "modules\\03_quantitative\\figures\\F3_frontend.svg",
+    "source_sha256": "9592e6a232c2940fb7d0db419712ea99f22a47c7a017da3d012508d430c54014"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F4_thresholds.pdf",
+    "destination": "modules\\03_quantitative\\figures\\F4_thresholds.pdf",
+    "source_sha256": "5d38e3756ed65b56ba226ddb2fffed2ec9772fc5817a7a5dfd4be8e7b2aaee0b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F4_thresholds.png",
+    "destination": "modules\\03_quantitative\\figures\\F4_thresholds.png",
+    "source_sha256": "f055080a37dc41fd3592aa81ecb7bcfec3c1b8b6f77e474f8399fbf747e03dfd"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F4_thresholds.svg",
+    "destination": "modules\\03_quantitative\\figures\\F4_thresholds.svg",
+    "source_sha256": "03fc9419fe5ac73d090e14dcc32ec03c3b941edf97fdbfb9c0d946076468be9f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F5_test_confirmation.pdf",
+    "destination": "modules\\03_quantitative\\figures\\F5_test_confirmation.pdf",
+    "source_sha256": "b755f5cf4d78348b6e19bcebebdf23c7106bde7570612f85097de3393b9dae79"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F5_test_confirmation.png",
+    "destination": "modules\\03_quantitative\\figures\\F5_test_confirmation.png",
+    "source_sha256": "786fbb8a0f02db7565dbe5a240b417b71bf1239e023cf0004b0a62b3ef1f780c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F5_test_confirmation.svg",
+    "destination": "modules\\03_quantitative\\figures\\F5_test_confirmation.svg",
+    "source_sha256": "5bc63261a4be6e8da91583cedc3a54d7b9450071534d6e3d0ce3d10c7bcc8944"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F6_five_methods.pdf",
+    "destination": "modules\\03_quantitative\\figures\\F6_five_methods.pdf",
+    "source_sha256": "1e657688d45d384ad306269a047cf504ac8ad546bb99505ebfc6dfb52019d885"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F6_five_methods.png",
+    "destination": "modules\\03_quantitative\\figures\\F6_five_methods.png",
+    "source_sha256": "e3571fa9306841cb6c5b8a467ee9563d97c9871416fd4cfa175f668551851aa7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F6_five_methods.svg",
+    "destination": "modules\\03_quantitative\\figures\\F6_five_methods.svg",
+    "source_sha256": "d34148073c23bc00aea0e469942e9ab8ef5cc6b2bb134994892276e8694c2124"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F7_fixed_candidate_flow.pdf",
+    "destination": "modules\\03_quantitative\\figures\\F7_fixed_candidate_flow.pdf",
+    "source_sha256": "05c508be2819606a2e1ecf7d1eb404be963045590047e934ecf0715030a31cac"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F7_fixed_candidate_flow.png",
+    "destination": "modules\\03_quantitative\\figures\\F7_fixed_candidate_flow.png",
+    "source_sha256": "821b7fb32033244dbef68ed7432dd0774659fd8834739c6d601057a56b71275e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F7_fixed_candidate_flow.svg",
+    "destination": "modules\\03_quantitative\\figures\\F7_fixed_candidate_flow.svg",
+    "source_sha256": "a579bc2f0d5bc7e65e22f8c2d5e9e6c55842e58d0498e2e4a4c54144c055e589"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F8_api_resources.pdf",
+    "destination": "modules\\03_quantitative\\figures\\F8_api_resources.pdf",
+    "source_sha256": "8b141b0c9e46c8e5bacc28fcbb3afb45968c06369ea6a087366a32397219a215"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F8_api_resources.png",
+    "destination": "modules\\03_quantitative\\figures\\F8_api_resources.png",
+    "source_sha256": "7974cbd1d903c8729caedfa50239171d6e0f249f207fe9893deaebf52cd95dae"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\figures\\F8_api_resources.svg",
+    "destination": "modules\\03_quantitative\\figures\\F8_api_resources.svg",
+    "source_sha256": "aa262200fe4c2b24d8c692d5f9cb5e432f3d2a5f08de8725bc0cbf1b4632bc06"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\preview\\F3_frontend_preview.png",
+    "destination": "modules\\03_quantitative\\preview\\F3_frontend_preview.png",
+    "source_sha256": "34b66ec9c1d5346c550650a0ececc5c0816db970dbbf0f34810fc8cc1e3cab01"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\preview\\F4_thresholds_preview.png",
+    "destination": "modules\\03_quantitative\\preview\\F4_thresholds_preview.png",
+    "source_sha256": "02c4f73756361dd96018d5e2b39d32b4a67787e24f1b95fa198eae7393e6fd34"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\preview\\F5_test_confirmation_preview.png",
+    "destination": "modules\\03_quantitative\\preview\\F5_test_confirmation_preview.png",
+    "source_sha256": "5cfa48df8bf531417e290656fd0e387ed2d31bcd0c25e40826d2e4c030ec4f08"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\preview\\F6_five_methods_preview.png",
+    "destination": "modules\\03_quantitative\\preview\\F6_five_methods_preview.png",
+    "source_sha256": "4520a256389e4a9590731844977b9dd8cd4248bda7d177d119842fc08356d285"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\preview\\F7_fixed_candidate_flow_preview.png",
+    "destination": "modules\\03_quantitative\\preview\\F7_fixed_candidate_flow_preview.png",
+    "source_sha256": "0e6e18acb5fd25299b07b2d861d60c47f44768b6eff59b9c6aaf6977a0af779e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\preview\\F8_api_resources_preview.png",
+    "destination": "modules\\03_quantitative\\preview\\F8_api_resources_preview.png",
+    "source_sha256": "af61c4248238d527c05f5db45e61aed1b8a8b95e4534d5d1acca45525f3fe2ef"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\scripts\\draw_figures.py",
+    "destination": "modules\\03_quantitative\\scripts\\draw_figures.py",
+    "source_sha256": "728352419103625cc5303f7956072d3c5cc6926aa4d9ce8829254a62c8b9e1bb"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\AEI_results_20261030\\scripts\\extract_sources.py",
+    "destination": "modules\\03_quantitative\\scripts\\extract_sources.py",
+    "source_sha256": "d592f8e3d3f99476677055229c06734d7e9169b96e047ad3ec75e4d9272d39dd"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\draw_figures.py",
+    "destination": "modules\\04_selected\\draw_figures.py",
+    "source_sha256": "f390ff9a87bffbafbd4914cbff0c6c273415cc1e72bdda7b1d1aaa3b8282946a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\draw_kg_history_compact.py",
+    "destination": "modules\\04_selected\\draw_kg_history_compact.py",
+    "source_sha256": "16330312662c0ec9969e08ced4c3eb858c2fd6779994eeee56e8c908f9ffee54"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\draw_kg_history_nodes.py",
+    "destination": "modules\\04_selected\\draw_kg_history_nodes.py",
+    "source_sha256": "5e3eb11cc849827f53ac091c9ac0bc612fd4135e98cdacd47cd5605b19c092a6"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\QA.json",
+    "destination": "modules\\04_selected\\QA.json",
+    "source_sha256": "3f91e41b0879c8c34157f02d0069b69536795380297b1e0524e4052e0a6bd4a6"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\README_图注与解释.md",
+    "destination": "modules\\04_selected\\README_图注与解释.md",
+    "source_sha256": "c39af59865d00bee46af2b051fa17642b95273782efd3e8cbfffb15ee124665d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\aggregate_values.json",
+    "destination": "modules\\04_selected\\data\\aggregate_values.json",
+    "source_sha256": "fcc37bf1cb027ff409975d91e26783e44b93e0a2b40d70451cfe9749df266241"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\api_per_image.csv",
+    "destination": "modules\\04_selected\\data\\api_per_image.csv",
+    "source_sha256": "f867820f835e508e9208e7c2f4635a1e438bcb05b753c5ece15f9da2c1ec88ce"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\api_requests.csv",
+    "destination": "modules\\04_selected\\data\\api_requests.csv",
+    "source_sha256": "8b8b18321873b4c3d438b1d054de8cfa08272aa9c123893829d8b71de392a7a5"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\calibration.json",
+    "destination": "modules\\04_selected\\data\\calibration.json",
+    "source_sha256": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\derived_statistics.json",
+    "destination": "modules\\04_selected\\data\\derived_statistics.json",
+    "source_sha256": "af4b16a70036f5207567ed15ecfc14bf42fb352f4f930674078a0efaa8ec94c4"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\graph_node_revision_checks.json",
+    "destination": "modules\\04_selected\\data\\graph_node_revision_checks.json",
+    "source_sha256": "30361914332c38d5fce27987f53779e1c74458c8d0137ad720dd56cfb77ae4d9"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\graph_replay.json",
+    "destination": "modules\\04_selected\\data\\graph_replay.json",
+    "source_sha256": "d89acd4c046c314a3c7d0f5ee83ee022e500b5034591d1e0949530c56abbc887"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\data\\public_source.csv",
+    "destination": "modules\\04_selected\\data\\public_source.csv",
+    "source_sha256": "6078ff277becbc91769fc3b4ad5651dfd59c76883b5495f87c1c041f93850df2"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01b_KG保留历史节点版.pdf",
+    "destination": "modules\\04_selected\\figures\\01b_KG保留历史节点版.pdf",
+    "source_sha256": "a83df42192823f339993b5494b2a4a14d25b18e0faaac3d695e6b251427b6026"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01b_KG保留历史节点版.png",
+    "destination": "modules\\04_selected\\figures\\01b_KG保留历史节点版.png",
+    "source_sha256": "0bf1e3d03c6ee50ee53afc0d943fc5d859351f4cb9d6684e38dfad27e43afc70"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01b_KG保留历史节点版.svg",
+    "destination": "modules\\04_selected\\figures\\01b_KG保留历史节点版.svg",
+    "source_sha256": "7e3bbaf7b4f22f2353ffc3aafcae73c80555a24883dea43655a83bb755f7b174"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01b_KG保留历史节点版_preview.png",
+    "destination": "modules\\04_selected\\figures\\01b_KG保留历史节点版_preview.png",
+    "source_sha256": "c3ab7a1784b40f7d9417bc08f948e7e6fb8ff8c9d62b616eb14dc602f852786d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01c_KG历史节点缩小版.pdf",
+    "destination": "modules\\04_selected\\figures\\01c_KG历史节点缩小版.pdf",
+    "source_sha256": "7954ec1746627acf95a44e9286528a431f86d752fc9fc70252c054d97f5b9c7c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01c_KG历史节点缩小版.png",
+    "destination": "modules\\04_selected\\figures\\01c_KG历史节点缩小版.png",
+    "source_sha256": "4690cb4a4455c336d1b2eace54b22f85347c16c6b4f0b03bc0229feed107379b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01c_KG历史节点缩小版.svg",
+    "destination": "modules\\04_selected\\figures\\01c_KG历史节点缩小版.svg",
+    "source_sha256": "0c86466b0129f07e819f35815c0dde0f4ad9c7548b0ed3e11c1f612a1bc0e2df"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01c_KG历史节点缩小版_preview.png",
+    "destination": "modules\\04_selected\\figures\\01c_KG历史节点缩小版_preview.png",
+    "source_sha256": "da799bf4aadc5a14b6aaa4fdf3f0c4b3d20879c7ff8c6d3df8f936ef1f731cfa"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01_KG历史与当前状态.pdf",
+    "destination": "modules\\04_selected\\figures\\01_KG历史与当前状态.pdf",
+    "source_sha256": "9955f7a0b0b3555752cf53e77719e091c8d7da501662cacbd9945a24affc3658"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01_KG历史与当前状态.png",
+    "destination": "modules\\04_selected\\figures\\01_KG历史与当前状态.png",
+    "source_sha256": "0a09762c7dae8030cb591b6bcc7ac029d395e48374c623654a16fb21cec62439"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01_KG历史与当前状态.svg",
+    "destination": "modules\\04_selected\\figures\\01_KG历史与当前状态.svg",
+    "source_sha256": "fd3f677ea2f92de209da098454f2eece9162bb8bf24ff81d916671eabb32e523"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\01_KG历史与当前状态_preview.png",
+    "destination": "modules\\04_selected\\figures\\01_KG历史与当前状态_preview.png",
+    "source_sha256": "4dc7727ea3adef3132cbbec0a5f95f99722fddb2a122647909f2990b35bce8b5"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\02_阈值双轴与路由.pdf",
+    "destination": "modules\\04_selected\\figures\\02_阈值双轴与路由.pdf",
+    "source_sha256": "8cbeeceda88be6bda7f52fed903bcb90e5345540054865efeabc2ae0691d2320"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\02_阈值双轴与路由.png",
+    "destination": "modules\\04_selected\\figures\\02_阈值双轴与路由.png",
+    "source_sha256": "f63832dc49457fb11b07aadbe9a0093c1a1c55fb28b5c7e187a94233e1029522"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\02_阈值双轴与路由.svg",
+    "destination": "modules\\04_selected\\figures\\02_阈值双轴与路由.svg",
+    "source_sha256": "db0465a8e3b25c47099d85fd6306f4d81c800c69576a29643e91b300a8fd50e8"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\02_阈值双轴与路由_preview.png",
+    "destination": "modules\\04_selected\\figures\\02_阈值双轴与路由_preview.png",
+    "source_sha256": "fce393ac4186503f78602a29371b5fb0cfb6c77b5cc13d66aa9a79b576ec8761"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\03_整图精度与错误构成.pdf",
+    "destination": "modules\\04_selected\\figures\\03_整图精度与错误构成.pdf",
+    "source_sha256": "684c3512af07b6a4987435529f1efcc47cb1c5453e774823f11fd177d17679ff"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\03_整图精度与错误构成.png",
+    "destination": "modules\\04_selected\\figures\\03_整图精度与错误构成.png",
+    "source_sha256": "4f166138cd94f05ab4711dd09a194e7413b7e6cf77c1d2c4299f2151cf72f454"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\03_整图精度与错误构成.svg",
+    "destination": "modules\\04_selected\\figures\\03_整图精度与错误构成.svg",
+    "source_sha256": "39fec4cf94e5133690898888690ea6edd39537f3c33d56eeb2063dd944f5a6da"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\03_整图精度与错误构成_preview.png",
+    "destination": "modules\\04_selected\\figures\\03_整图精度与错误构成_preview.png",
+    "source_sha256": "df51a62d7e5c81274b43f17023055a7b0bad46b2674e9ac51b990e8e57d077e7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\04_API耗时与Token.pdf",
+    "destination": "modules\\04_selected\\figures\\04_API耗时与Token.pdf",
+    "source_sha256": "7bc3065b80440c166cddef573e332e8e053fbd7f1611c78aee1f1884417db8d4"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\04_API耗时与Token.png",
+    "destination": "modules\\04_selected\\figures\\04_API耗时与Token.png",
+    "source_sha256": "7aed973456b60dbd3f32b42e61e9f68aa5ae9ff7b4107e9e506110649217a6d3"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\04_API耗时与Token.svg",
+    "destination": "modules\\04_selected\\figures\\04_API耗时与Token.svg",
+    "source_sha256": "5da983bc55e30e8c280a0937f6266a5f88b2f2e9f6e912d221749a288738d6fb"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\selected_figures_20261103\\figures\\04_API耗时与Token_preview.png",
+    "destination": "modules\\04_selected\\figures\\04_API耗时与Token_preview.png",
+    "source_sha256": "443bed4f1f38f14b03e3361ea773455ae5ac39df8a108509e81594b546105f6d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\draw_color_masks.py",
+    "destination": "modules\\05_color_masks\\draw_color_masks.py",
+    "source_sha256": "23461809bba0b1fdb142b1482e2285b5fb5c0cb40df089824ca44e2b2e07fc26"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\evidence.json",
+    "destination": "modules\\05_color_masks\\evidence.json",
+    "source_sha256": "e454d5e29c515e04157e4e733daa5a5ca84bf7b244f12ec1d5dfa082c3ddb003"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I026_candidate_audit.csv",
+    "destination": "modules\\05_color_masks\\I026_candidate_audit.csv",
+    "source_sha256": "4ee671de08fc54e097035f420b1ec6e715f2cc22f914b4d4ddc0cc84e7c2a9f5"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I026_original.png",
+    "destination": "modules\\05_color_masks\\I026_original.png",
+    "source_sha256": "25c34d86250ddd2f2d09bf8b47e315b116e8221b3205f35dfd1e0f2773108515"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I026_三方法_彩色掩膜与局部放大.pdf",
+    "destination": "modules\\05_color_masks\\I026_三方法_彩色掩膜与局部放大.pdf",
+    "source_sha256": "d9ee3f5ca9b5716aa2ffd77a60791d7e4f67de50ba83c601823b71a34d00746b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I026_三方法_彩色掩膜与局部放大.png",
+    "destination": "modules\\05_color_masks\\I026_三方法_彩色掩膜与局部放大.png",
+    "source_sha256": "b0086df3416df00af882496cab3a57a25944c16eaff0072d16badb623b44be92"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I026_三方法_彩色掩膜与局部放大.svg",
+    "destination": "modules\\05_color_masks\\I026_三方法_彩色掩膜与局部放大.svg",
+    "source_sha256": "51ee5d6c3c91cf28eb1bf6417213f75c26fe88dec95d76e48414b8e03e22b069"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I026_三方法_彩色掩膜与局部放大_preview.png",
+    "destination": "modules\\05_color_masks\\I026_三方法_彩色掩膜与局部放大_preview.png",
+    "source_sha256": "aacc5ffbf1cba5f80ec3d202ab4091079129e36f3c19a5a3cf75ae9b7579798e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I045_candidate_audit.csv",
+    "destination": "modules\\05_color_masks\\I045_candidate_audit.csv",
+    "source_sha256": "78b6f46f747e28c38582b43745393b6bb5f7af044e06509365b7de0dd9779cf2"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I045_original.png",
+    "destination": "modules\\05_color_masks\\I045_original.png",
+    "source_sha256": "47104a7391095c6658f520d357b1fa23283a8973b1d77fda4ad88f2ff2e8fb49"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I045_三方法_彩色掩膜与局部放大.pdf",
+    "destination": "modules\\05_color_masks\\I045_三方法_彩色掩膜与局部放大.pdf",
+    "source_sha256": "41e037638069cdd3f17c1d61bd8149839a635e5eec41d0f207d566c2c43ecbf5"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I045_三方法_彩色掩膜与局部放大.png",
+    "destination": "modules\\05_color_masks\\I045_三方法_彩色掩膜与局部放大.png",
+    "source_sha256": "0fe61f897f086d4b444a60135defd583fcaf0deeed0aa8976bbf5b068b7d22ab"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I045_三方法_彩色掩膜与局部放大.svg",
+    "destination": "modules\\05_color_masks\\I045_三方法_彩色掩膜与局部放大.svg",
+    "source_sha256": "17252d11d7a25c0bfb960b314c0edc7657326ec11a784903ab76913607eb1b2f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\I045_三方法_彩色掩膜与局部放大_preview.png",
+    "destination": "modules\\05_color_masks\\I045_三方法_彩色掩膜与局部放大_preview.png",
+    "source_sha256": "570f99e22c65714c7756f173778e6b911967e5cf7502ac561bb7b9b934f5fa1b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\QA.json",
+    "destination": "modules\\05_color_masks\\QA.json",
+    "source_sha256": "2616157fed0e08e547a5e4f43bd0477c4e5de6b664340887616b9708c26dee29"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\source_records.json",
+    "destination": "modules\\05_color_masks\\source_records.json",
+    "source_sha256": "db3fd32ced6099849957072b57c2146794ac49e18bacaa939247956e203468eb"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\两场景三方法_彩色掩膜总览.pdf",
+    "destination": "modules\\05_color_masks\\两场景三方法_彩色掩膜总览.pdf",
+    "source_sha256": "7a57511a2db86cc71f6586c1c312b4bc079fbb7a63a2367505d3288dafdd955c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\两场景三方法_彩色掩膜总览.png",
+    "destination": "modules\\05_color_masks\\两场景三方法_彩色掩膜总览.png",
+    "source_sha256": "73a8d271fbd15775aabb8de800abad6f373f499e4e70d9bfa0648843acf0c471"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\两场景三方法_彩色掩膜总览.svg",
+    "destination": "modules\\05_color_masks\\两场景三方法_彩色掩膜总览.svg",
+    "source_sha256": "be5d7c654d962132483835e7678a904b0320f0055ac8c76b01247ca4f12e3d44"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\两场景三方法_彩色掩膜总览_preview.png",
+    "destination": "modules\\05_color_masks\\两场景三方法_彩色掩膜总览_preview.png",
+    "source_sha256": "24487ea367df17ae01867686d5bf55827c5518ca98f4d246216c250806c1440a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\color_mask_comparison_20261102\\图注与使用说明.md",
+    "destination": "modules\\05_color_masks\\图注与使用说明.md",
+    "source_sha256": "99eb5d093e942ca4fa38cbad7778d964b9a45eca296ff8baef2f5207814c037a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\draw_mechanisms.py",
+    "destination": "modules\\06_execution_contract\\draw_mechanisms.py",
+    "source_sha256": "727a2429e0f025a23c91dec8565e4cd8e1a76fd7b03bf1818348e00e07f2a0dd"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\QA.json",
+    "destination": "modules\\06_execution_contract\\QA.json",
+    "source_sha256": "ce705d3d6f3b40028d0b5a5c20cb5482c9118997e88cba06abb08c09bf523253"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\README_机制图校核.md",
+    "destination": "modules\\06_execution_contract\\README_机制图校核.md",
+    "source_sha256": "ce406e49500cc4f72c8f773c8b3f23a216905d4c3e359d4b1c12ddcc9eadcd82"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\source_audit.json",
+    "destination": "modules\\06_execution_contract\\source_audit.json",
+    "source_sha256": "44453ed8cadde1ff4f9be5a8bdd9363ea2b7a59fb0750496133c23cc49ae6edd"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\01_视觉复核与三层知识图谱.pdf",
+    "destination": "modules\\06_execution_contract\\figures\\01_视觉复核与三层知识图谱.pdf",
+    "source_sha256": "46fd56bbfc0e5d425f0b154ee8fa39e57575ffad8db0f08063d8d9f90aed593e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\01_视觉复核与三层知识图谱.png",
+    "destination": "modules\\06_execution_contract\\figures\\01_视觉复核与三层知识图谱.png",
+    "source_sha256": "3a89cc27cb1c640cd8b168c8f19e58abc9761b40b11170040130bc94bab8325f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\01_视觉复核与三层知识图谱.svg",
+    "destination": "modules\\06_execution_contract\\figures\\01_视觉复核与三层知识图谱.svg",
+    "source_sha256": "2c4f31295aa623cdb69306f8d0cd66f3196c8fa8b3e7f5a1ea532949c9484c61"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\02_YOLO候选生成与阈值路由.pdf",
+    "destination": "modules\\06_execution_contract\\figures\\02_YOLO候选生成与阈值路由.pdf",
+    "source_sha256": "615e69cc223929f6aa55ddb7f2e69bc8173680e30213cacaeb84926f5dca736b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\02_YOLO候选生成与阈值路由.png",
+    "destination": "modules\\06_execution_contract\\figures\\02_YOLO候选生成与阈值路由.png",
+    "source_sha256": "1b83e800aacc9a3bb6549c1bcf51d3f1acce79ec4910eb62dbfdba4227c10889"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\02_YOLO候选生成与阈值路由.svg",
+    "destination": "modules\\06_execution_contract\\figures\\02_YOLO候选生成与阈值路由.svg",
+    "source_sha256": "5b5781b67207885cc3c08ed3b168edf6391bcdca0c3b51a664e59e696203ca4a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\03_事件驱动知识状态与执行扩展.pdf",
+    "destination": "modules\\06_execution_contract\\figures\\03_事件驱动知识状态与执行扩展.pdf",
+    "source_sha256": "5d3eb9a36423e90ecf596c236b6cfdb29b6bf6c23b152011d016506cacaf6d4e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\03_事件驱动知识状态与执行扩展.png",
+    "destination": "modules\\06_execution_contract\\figures\\03_事件驱动知识状态与执行扩展.png",
+    "source_sha256": "b44f0605ab0844981a6748352aa4bcf55785ec5d31723c6d4a71303422e2e640"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\mechanism_svg_20261103\\figures\\03_事件驱动知识状态与执行扩展.svg",
+    "destination": "modules\\06_execution_contract\\figures\\03_事件驱动知识状态与执行扩展.svg",
+    "source_sha256": "3bc6f140a6a213c14ad8180b5e4d4968fe84bfbf1e3fa4d941b662c6ccb4cd51"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\api_per_image.csv",
+    "destination": "modules\\07_manuscript_support\\data\\api_per_image.csv",
+    "source_sha256": "8c6e0dee7141fe8158ed7bb941aa80bb842271c46fee036672ecb5a46d36f5df"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\api_requests.csv",
+    "destination": "modules\\07_manuscript_support\\data\\api_requests.csv",
+    "source_sha256": "827f2aeebd2c2a907d6bcf7be92472b319c79be26073391ae00ded7c5c17f485"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\box_comparison.csv",
+    "destination": "modules\\07_manuscript_support\\data\\box_comparison.csv",
+    "source_sha256": "80cfeab8d1f27b3f1498117100333da098296060e28fb1d545a618874c2fb09b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\cohort_overlap.json",
+    "destination": "modules\\07_manuscript_support\\data\\cohort_overlap.json",
+    "source_sha256": "e749c0a533fac5de539183defa789023e18b84b5edc1138599a48aa65b6f61fa"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\fixed_mask_fates.csv",
+    "destination": "modules\\07_manuscript_support\\data\\fixed_mask_fates.csv",
+    "source_sha256": "a9b12476f43b56782f6b3eded279f839a0c6ca91e3af79e2d91ee118ee5b1b87"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I006_p008_crop.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I006_p008_crop.jpg",
+    "source_sha256": "7dde0f2a37fdad1e908607fe4ee7dd659eda045aaaa4cd036d6e2fc2b8a8ba5c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I006_p008_full.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I006_p008_full.jpg",
+    "source_sha256": "a5020d9ac2856870d103f63b3ad0b87f9e8be44f185724b2d131c86bf31da1e5"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I009_p008_crop.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I009_p008_crop.jpg",
+    "source_sha256": "4d42102d1aad0f2fae2a5930305d8574e5af0140a199ea6b54f5d2a944f7fbb9"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I009_p008_full.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I009_p008_full.jpg",
+    "source_sha256": "727ada4a9460ee5201c8a07b6e7c5df75dc42cd74cb7af4409ad9858438c52c7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I011_p003_crop.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I011_p003_crop.jpg",
+    "source_sha256": "60638f7bea31307ad9f07b53ed155e4cc9d768d8c60e02b244c94ced6f888103"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I011_p003_full.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I011_p003_full.jpg",
+    "source_sha256": "487c9b526edbd49750535b00ab2e82680f9377208e284897b877162b89f76b6e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I026_original.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I026_original.jpg",
+    "source_sha256": "b102d2794f8ad10812f1d502176e20ae5fcbe597e24182f1e67821f712f9cf0a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I026_visualization.json",
+    "destination": "modules\\07_manuscript_support\\data\\I026_visualization.json",
+    "source_sha256": "a479d24132b0dff987f862f94f4a3b6eb221430e4cfbaffb1452318a7083e17f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I036_p031_crop.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I036_p031_crop.jpg",
+    "source_sha256": "64f1044f77f3992759f87eddc5ff61f3226d766b8f01b6f5af7fcbd74a44c1ac"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\I036_p031_full.jpg",
+    "destination": "modules\\07_manuscript_support\\data\\I036_p031_full.jpg",
+    "source_sha256": "587eb7fac604eb43295f50cb6c24c98b0dfd9390f4431aa35e936bc7865acef2"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\knowledge_sequences.json",
+    "destination": "modules\\07_manuscript_support\\data\\knowledge_sequences.json",
+    "source_sha256": "6038c04bfbeb299ea28431b1a84ba5c9b501e27790b274d3ec529ad0701924a1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\public_threshold_curve.csv",
+    "destination": "modules\\07_manuscript_support\\data\\public_threshold_curve.csv",
+    "source_sha256": "d1608ac046f743b56c735171ca5f5d106f908753333a0c6620a3bc9ffb27a57b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\representative_cases.json",
+    "destination": "modules\\07_manuscript_support\\data\\representative_cases.json",
+    "source_sha256": "7531661aa688119c2b67fd84e026ac5018e0e319c1850e87d6310376f10b57dc"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\risk_curve_points.csv",
+    "destination": "modules\\07_manuscript_support\\data\\risk_curve_points.csv",
+    "source_sha256": "5165e396f88738edae3e96ba0b8f3c5431afc09f8cc82ed165f974659586bd91"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\same60_candidates.csv",
+    "destination": "modules\\07_manuscript_support\\data\\same60_candidates.csv",
+    "source_sha256": "d95ad0922b6f99fd099372cf913ce7ffff3f764e1e4057d1c2076b99c516539c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\source_hashes.json",
+    "destination": "modules\\07_manuscript_support\\data\\source_hashes.json",
+    "source_sha256": "1e0a74190bb4dbef6ba359507340e4056f772b111e0b5171395dc3653976ec4a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\test400_candidates.csv",
+    "destination": "modules\\07_manuscript_support\\data\\test400_candidates.csv",
+    "source_sha256": "e07c14ae211b3f296664130156ae3606e3316d44af9fb36a8e36d331b9e8f9fb"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\data\\threshold_calibration.json",
+    "destination": "modules\\07_manuscript_support\\data\\threshold_calibration.json",
+    "source_sha256": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig01_framework.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig01_framework.pdf",
+    "source_sha256": "a1191005915da61fdd35ecfffb55294e72320613b77f26c663a183ecfdd16a1d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig01_framework.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig01_framework.png",
+    "source_sha256": "0641193176cecd273e05673c3623af7b2d6eefbec1f176a75551e42cd90b673c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig01_framework.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig01_framework.svg",
+    "source_sha256": "296d473991463b8cba01ccb32981430dfde225e0e6087aa03896fb66f1fb2da1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig01_framework_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig01_framework_preview.png",
+    "source_sha256": "f219488be147aa8e78e8c1fe330d43f7b36a2179b2cafd93705089e67cb27db3"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig02_routing.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig02_routing.pdf",
+    "source_sha256": "ef195678810ad3780b942d71f29f74cef1901c09e2bb802e515979ce3c4a1dda"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig02_routing.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig02_routing.png",
+    "source_sha256": "68e5e38ecbca954128fd7a6cd795b4cb3e7254aaa61c65c0ff3f79e0838b4b77"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig02_routing.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig02_routing.svg",
+    "source_sha256": "08cd8a8ec7554b2e60b8a3376c535875deec320bc24ec79e2d74d1c4d8c7b107"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig02_routing_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig02_routing_preview.png",
+    "source_sha256": "be9a5913f8c36aa194f0d56ba3b3ad060926d21bbc30547462b9f40facd4badd"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig03_knowledge.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig03_knowledge.pdf",
+    "source_sha256": "c235c0b6717e42edc1c87c35c90e650a4e298ac0b5c0a3c1b2519fee3d51ed23"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig03_knowledge.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig03_knowledge.png",
+    "source_sha256": "8e5d2503db8b3ff0a3f0dec91b2bf7c1c56ef59bdeb5de9003f46320356da1d4"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig03_knowledge.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig03_knowledge.svg",
+    "source_sha256": "3c29748708f0f28df93456197c6a08380bf0e49bf3d98fabfb64ca15062ce9a1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig03_knowledge_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig03_knowledge_preview.png",
+    "source_sha256": "fef4d5a74251d9f0aeb38abbe449a964d6fce2a03c961249758f092985589425"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig04_thresholds.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig04_thresholds.pdf",
+    "source_sha256": "13d5c48efd803dca98a70992c32a74454cf37152b4df1ff5527a01e7e93702cf"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig04_thresholds.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig04_thresholds.png",
+    "source_sha256": "65f9a89af7a193719eb1f8c8df09c4ab3229f5676bbd5bc56a9a995bfd498074"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig04_thresholds.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig04_thresholds.svg",
+    "source_sha256": "8af36a143015ea46897c7f79fdab5e5c2ee2ee5d8998233b4c342a427c24f410"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig04_thresholds_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig04_thresholds_preview.png",
+    "source_sha256": "af4e46e1f4ac96cfcc54d6e00c9013fea13e2d733b88bbddb4b6f6d284668e2e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig05_test400.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig05_test400.pdf",
+    "source_sha256": "622740a1a4621cd0c05922ba887059248b38add7931cb3cc345cb524aaa57894"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig05_test400.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig05_test400.png",
+    "source_sha256": "764a54ab943c8695b8c5c547b0d7a27f4a8f285627e759a6e153360fa46851d7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig05_test400.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig05_test400.svg",
+    "source_sha256": "2f658f6bd1fc84e4d6886fa51095a75542a24b0df027bcf3b3690ae7bf6cd0bb"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig05_test400_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig05_test400_preview.png",
+    "source_sha256": "631bf8ff6a4341f0375069412dda3eba35e8dcb19b7bc4c7380035a50a15e31d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig06_outputs.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig06_outputs.pdf",
+    "source_sha256": "9b1bbe2e4fd479ed0754b939879b5b224088df0a642f764038508048f2651f04"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig06_outputs.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig06_outputs.png",
+    "source_sha256": "a4c420de645ad953471f92ea3aae4ed1c016a9a4c645bd32cec35dd8113db145"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig06_outputs.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig06_outputs.svg",
+    "source_sha256": "c0c9478a564a6e00c1a3a0008c9fb330cede556387ba22f37ae8ef112cd1db58"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig06_outputs_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig06_outputs_preview.png",
+    "source_sha256": "740c71978fbefcde8b5d6877ef99dd60d9a6c07187ecf11a22461e90b6f046e1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig07_cases.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig07_cases.pdf",
+    "source_sha256": "c0e2e13b5b0cb166211ccd97ea4f323078cc6f6d7676f85f9022e08607220ec9"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig07_cases.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig07_cases.png",
+    "source_sha256": "f30af736e71441e2be69d1cd62fe255388150f4aacf9b6a7214c312c97044b26"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig07_cases.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig07_cases.svg",
+    "source_sha256": "c569c346c831f2bc591f746559f816faa23f17b2a6f8df33bf1dc7457e53ce79"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig07_cases_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig07_cases_preview.png",
+    "source_sha256": "7bb797a2b9969a236003c31ce5832dd3aa3644d9050f2a8edc13c394376c1019"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig08_I026.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig08_I026.pdf",
+    "source_sha256": "f760c3441c4f265c8e2a289140dc96cc698102dc093adf6f5722478766a0a5c1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig08_I026.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig08_I026.png",
+    "source_sha256": "3afa4f1abda23988582f68aabd64225b07f145bae721968924bf95b343f38a14"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig08_I026.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig08_I026.svg",
+    "source_sha256": "b4ee1b7ef79d810b96933b56594f0f31725b4be795a0b55a1e34a90112562c1d"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig08_I026_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig08_I026_preview.png",
+    "source_sha256": "7765391af5ff5ea8b0f4da8f34ee940c3bcdb66d3c6a4103cb03c9bd4bc897e1"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig09_resources.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig09_resources.pdf",
+    "source_sha256": "0c55a194f1259df090d903708a46cf1ede55ac5157d912f7d948f639b245afcd"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig09_resources.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig09_resources.png",
+    "source_sha256": "46d663f2845395de6d5d03ce75e8826f57335d74a8277ab8157cb0ebd00484db"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig09_resources.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig09_resources.svg",
+    "source_sha256": "910dd89b9b141c2373372f93c156c36e34f9a4706d08886d473b6544cdd9de36"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig09_resources_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig09_resources_preview.png",
+    "source_sha256": "68d0466333e15cca62089d847f067ac814e70383ce7cce0aaeb436f3c3cb937a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig10_RGB.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig10_RGB.pdf",
+    "source_sha256": "77f6a26fc7253393ddf618dd6587dddbc8ce0d22f55c87086d88d72d139e050b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig10_RGB.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig10_RGB.png",
+    "source_sha256": "4639d8ba69ad1b23b2896d9402b6600d9d6038c362bfbd68bb4e3b73550aa7b7"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig10_RGB.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig10_RGB.svg",
+    "source_sha256": "010ec1581016c7ddfa887b1f4caac51671e264c67e3a88d6538c6a9e43be6039"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig10_RGB_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig10_RGB_preview.png",
+    "source_sha256": "8e160dcd9352f2b7bf71d49092820ddfcbfe256ae9a84c3b7764ccd1d522cda3"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig11_states.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\fig11_states.pdf",
+    "source_sha256": "ba576f5f9cb2f78f9ceb10f58da2433cb0067d79d9bf539d655e3a540d559e77"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig11_states.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig11_states.png",
+    "source_sha256": "56e0013963c407b08194e9d54e28c9f61c647e633d0df2238cfb3f703b929b8e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig11_states.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\fig11_states.svg",
+    "source_sha256": "18d0da34a0629f2890558da4810163534fb9d406e5828020d3a142dde4e5c1fe"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\fig11_states_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\fig11_states_preview.png",
+    "source_sha256": "98e223978ee628c20f7a717e2c86948a77a5fcb093431c89f2e28cfbe173c5fc"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figB1_interface.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\figB1_interface.pdf",
+    "source_sha256": "69f02961a4f30e684f06e76a0f5fb659e5cf05d7a8860f3124f8da87b019d8a6"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figB1_interface.png",
+    "destination": "modules\\07_manuscript_support\\figures\\figB1_interface.png",
+    "source_sha256": "7eb733c5ab9b47729d7ec8f1b15415f2b7e15b78b37be7324beacb79f7bc6c4e"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figB1_interface.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\figB1_interface.svg",
+    "source_sha256": "9e14ae369b5218ce69955bd09c92f75722a46d6cd5260fce4f903f1b3f3d7580"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figB1_interface_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\figB1_interface_preview.png",
+    "source_sha256": "f721d5b14aa02fbf27d827ef529e8673e30864bb7d4614111d18bf4228df4e7f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figD1_same60_risk.pdf",
+    "destination": "modules\\07_manuscript_support\\figures\\figD1_same60_risk.pdf",
+    "source_sha256": "d7d38ca0486fad1ef7fa550df15eb657a6e79953545c24f2b72abab8a160b96c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figD1_same60_risk.png",
+    "destination": "modules\\07_manuscript_support\\figures\\figD1_same60_risk.png",
+    "source_sha256": "d2eb0bc932047f61f4d5e2e4d4e3466d9d45887113780ed6a23a591cb4e1cc71"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figD1_same60_risk.svg",
+    "destination": "modules\\07_manuscript_support\\figures\\figD1_same60_risk.svg",
+    "source_sha256": "d21b468a61eca2ca4cbccfc0fdfe05ccf868243539d0615576918c3aceaf641c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figures\\figD1_same60_risk_preview.png",
+    "destination": "modules\\07_manuscript_support\\figures\\figD1_same60_risk_preview.png",
+    "source_sha256": "f2519dc8fea0b20c04a103cd8dfa63589f8f70bd3c456102cf6f573c27a48304"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\make_figures.py",
+    "destination": "modules\\07_manuscript_support\\make_figures.py",
+    "source_sha256": "64d833095ee078ff6538e9d4051c54537d950bf0c5b252c428d532795469b19a"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\original_media\\image10.png",
+    "destination": "modules\\07_manuscript_support\\original_media\\image10.png",
+    "source_sha256": "9457f3153883463fa8e8196a65925da0b562f25dd9181c7be361cc7f31d59c25"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\original_media\\image12.png",
+    "destination": "modules\\07_manuscript_support\\original_media\\image12.png",
+    "source_sha256": "ddc709f106e0aa35e8fb8daeb4d40879a284eed9ba3e4007b9e0a4bb9efb5cfa"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\requirements.txt",
+    "destination": "modules\\07_manuscript_support\\requirements.txt",
+    "source_sha256": "edd4f675c915e35fdcc9274aac8d14f6644069bec9f914ddaa79253d4f397f03"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\literature review\\aei_figures_20261030\\figure_contract.md",
+    "destination": "modules\\07_manuscript_support\\figure_contract.md",
+    "source_sha256": "ca9c64017b14c551f8da996e6a3ae7aa389ae9565dd49603be34334105d0e8ec"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\single_val_manuscript_20261019\\analysis.json",
+    "destination": "modules\\08_risk_retention\\data\\val700_analysis.json",
+    "source_sha256": "30c89f6786567728163db2efacedd3905350f6da9b863e1b6985166988fbe9d0"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\ta80_revision_20261019\\test400.json",
+    "destination": "modules\\08_risk_retention\\data\\test400.json",
+    "source_sha256": "c8a6867257d775f419f7072970c5c7faf60b9d70cf1913343f0f0b75a47612ca"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\single_val_manuscript_20261019\\val700_candidates.csv",
+    "destination": "modules\\08_risk_retention\\data\\val700_candidates.csv",
+    "source_sha256": "55db78a3467840ebd94f795a7eb287a90ee59aa2380cd33f543d65fefc057a6f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\single_val_manuscript_20261019\\test_risk_coverage_curves.csv",
+    "destination": "modules\\08_risk_retention\\data\\test_risk_coverage_curves.csv",
+    "source_sha256": "7e103de0f934f559b5f81918a1412f3040db56fad9397ef1e448d634257011cb"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\artifacts\\single_val_manuscript_20261019\\val_risk_coverage_curves.csv",
+    "destination": "modules\\08_risk_retention\\data\\val_risk_coverage_curves.csv",
+    "source_sha256": "6fc0434e253bd76b2b82541b0863bf6f135ff5f6564bda76a5f6039bce3755d6"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\scripts\\plot_single_val_manuscript_20261019.py",
+    "destination": "modules\\08_risk_retention\\original_plot_source.py",
+    "source_sha256": "94736c3d72223c95d000a061753684a89d4126cad9c4d7e96510936e5f99f0fa"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\calibration.json",
+    "destination": "alternatives\\public_threshold_old_layout\\calibration.json",
+    "source_sha256": "58e94ab2942bc4c83443bb9446f63f41650cad813b5e467ab1e17a5d8a48897f"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\draw_figure4.py",
+    "destination": "alternatives\\public_threshold_old_layout\\draw_figure4.py",
+    "source_sha256": "302991ff5804c53e75116769805000608d759f7706870eb9d14e027e4f9cf34c"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\preview.png",
+    "destination": "alternatives\\public_threshold_old_layout\\preview.png",
+    "source_sha256": "f9d0a81c0839d54a5ab944e7b063012768d81b622faef957447a5e7cb8b7fb6b"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\public_source.csv",
+    "destination": "alternatives\\public_threshold_old_layout\\public_source.csv",
+    "source_sha256": "6078ff277becbc91769fc3b4ad5651dfd59c76883b5495f87c1c041f93850df2"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\QA.json",
+    "destination": "alternatives\\public_threshold_old_layout\\QA.json",
+    "source_sha256": "08c572ae578aaef01c4ad9b2a3e63aacb5ab65173304f1585d443aba676365ac"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\图4_简洁公开验证版.pdf",
+    "destination": "alternatives\\public_threshold_old_layout\\图4_简洁公开验证版.pdf",
+    "source_sha256": "aa209e16b1da46eebd3a43e9f62b98b88777aa96fb4ae3bd0a6e26bdf47d1db3"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\图4_简洁公开验证版.png",
+    "destination": "alternatives\\public_threshold_old_layout\\图4_简洁公开验证版.png",
+    "source_sha256": "e3e2d97a8ba89ca59b50a611d79515a335b618b7caefd794fb5068e324df7550"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\图4_简洁公开验证版.svg",
+    "destination": "alternatives\\public_threshold_old_layout\\图4_简洁公开验证版.svg",
+    "source_sha256": "198db96d90d52e67b7ec22ac6c45e1c6a6e5074327ba7c6eae066350dbd99d42"
+  },
+  {
+    "source": "C:\\Users\\12279\\Documents\\multiagent\\subprojects\\dynamic-waste-kg\\paper_experiments\\figure_packages\\F4_clean_public_20261102\\图注与数据口径.md",
+    "destination": "alternatives\\public_threshold_old_layout\\图注与数据口径.md",
+    "source_sha256": "a865498a1512d07489052818f1a37c9e4ff08cc50e3061f0803ad9c3905f5fa9"
+  }
+]
